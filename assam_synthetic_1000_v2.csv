@@ -1,0 +1,1001 @@
+household_id,head_name,district_name,village_name,village_code,water_source,sanitation_facility,water_storage,purification_method,waste_disposal,livestock_present,record_id,member_name,age,gender,symptoms,onset_date,attends_school_work,recent_travel,immunization_status,unsafe_water,poor_sanitation,symptom_score,contact_factor,waterborne_case
+AS-07-01-0001,Amitabh Gogoi,Barpeta,Barpeta Road,1,River,Community,Covered,None,Community Pit,0,1,Manju Bora,53,M,,2025-08-02,0,1,Partial,1,0,0,1,0
+AS-12-04-0001,Rupali Saikia,Lakhimpur,Narayanpur,4,Well,Toilet,Uncovered,None,Community Pit,0,2,Pradip Sharma,54,F,,2025-09-21,0,0,Up-to-date,1,0,0,0,0
+AS-07-05-0001,Anju Devi,Barpeta,Bhawanipur,5,Pond,Toilet,Covered,Filtered,Open Drain,0,3,Amitabh Gogoi,76,M,jaundice,2025-09-18,0,0,Up-to-date,1,0,1,0,1
+AS-08-03-0001,Indira Barman,Nalbari,Banekuchi,3,Tap,Toilet,Covered,Chlorinated,Open Drain,0,4,Anjana Pathak,35,M,,2025-09-23,0,0,Up-to-date,0,0,0,0,0
+AS-09-04-0001,Bimal Saikia,Cachar,Katigorah,4,Well,Toilet,Covered,Boiled,Community Pit,0,5,Chandana Barman,19,M,fever,2025-09-06,1,0,None,1,0,1,1,0
+AS-06-05-0001,Purnima Gogoi,Golaghat,Dergaon,5,River,Toilet,Covered,Filtered,Septic Tank,1,6,Kamalika Sharma,62,M,,2025-08-20,0,0,Partial,1,0,0,0,0
+AS-08-01-0001,Kalpana Phukan,Nalbari,Nalbari Town,1,Handpump,Open,Uncovered,Boiled,Community Pit,0,7,Kalpana Phukan,33,M,"abdominal cramps, bloody diarrhea, severe dehydration",2025-08-27,0,0,None,0,1,3,0,1
+AS-04-03-0001,Namita Pathak,Jorhat,Mariani,3,Handpump,Toilet,Covered,Boiled,Open Drain,0,8,Namita Pathak,13,M,,2025-08-14,1,0,Up-to-date,0,0,0,1,0
+AS-09-01-0001,Rekha Gogoi,Cachar,Silchar,1,Tap,Toilet,Covered,Boiled,Open Drain,1,9,Shanta Pegu,70,M,"jaundice, severe dehydration",2025-08-09,0,0,Partial,0,0,2,0,1
+AS-08-01-0002,Rina Borah,Nalbari,Nalbari Town,1,Tap,Open,Covered,Chlorinated,Open Drain,1,10,Lalita Kalita,76,M,fatigue,2025-08-01,0,0,None,0,1,1,0,0
+AS-02-05-0001,Gopal Roy,Dibrugarh,Lakwa,5,Tap,Community,Covered,Filtered,Open Drain,0,11,Ranjit Pathak,89,M,,2025-08-16,0,0,Up-to-date,0,0,0,0,0
+AS-02-03-0001,Ranjit Phukan,Dibrugarh,Dibrugarh Town,3,River,Community,Uncovered,Boiled,Open Drain,1,12,Rupam Roy,18,F,,2025-09-05,0,0,Unknown,1,0,0,0,0
+AS-04-03-0002,Anjana Saikia,Jorhat,Mariani,3,River,Toilet,Covered,Filtered,Open Drain,0,13,Anjana Saikia,52,M,"jaundice, nausea",2025-09-28,0,0,Up-to-date,1,0,2,0,1
+AS-02-01-0001,Bhaskar Dey,Dibrugarh,Nalapara,1,Pond,Open,Covered,Filtered,Burning,0,14,Pranjal Sarma,37,M,"abdominal cramps, fatigue",2025-08-28,1,0,Partial,1,1,2,1,0
+AS-08-01-0003,Jogen Dey,Nalbari,Nalbari Town,1,Handpump,Community,Uncovered,Boiled,Septic Tank,0,15,Anju Borah,70,F,"fever, watery diarrhea",2025-09-01,0,0,Up-to-date,0,0,2,0,1
+AS-07-03-0001,Rina Gogoi,Barpeta,Chenga,3,Handpump,Toilet,Covered,None,Open Drain,0,16,Raju Sharma,65,M,,2025-08-29,0,0,Up-to-date,0,0,0,0,0
+AS-03-03-0001,Kamal Devi,Nagaon,Kaliabor,3,Well,Toilet,Covered,Boiled,Community Pit,0,17,Madan Boro,20,F,"jaundice, nausea",2025-08-02,1,0,Partial,1,0,2,1,1
+AS-03-04-0001,Rina Nath,Nagaon,Hojai Town,4,Well,Toilet,Uncovered,Boiled,Septic Tank,0,18,Joya Gogoi,4,F,abdominal cramps,2025-08-17,1,0,Partial,1,0,1,1,0
+AS-10-03-0001,Kamalika Bora,Karimganj,Patharkandi,3,Tap,Toilet,Uncovered,Boiled,Septic Tank,0,19,Rupali Boro,52,F,watery diarrhea,2025-09-16,1,0,Up-to-date,0,0,1,1,1
+AS-05-02-0001,Rekha Boro,Sivasagar,Amguri,2,Well,Toilet,Covered,Filtered,Open Drain,1,20,Joya Dutta,59,F,"headache, nausea, vomiting",2025-08-28,0,0,Up-to-date,1,0,3,0,1
+AS-08-02-0001,Kalyani Devi,Nalbari,Tihu,2,Handpump,No facility,Covered,None,Septic Tank,0,21,Deepak Pathak,90,M,,2025-09-07,0,0,Up-to-date,0,1,0,0,0
+AS-11-04-0001,Rina Kalita,Sonitpur,Behali,4,Tap,No facility,Uncovered,Boiled,Community Pit,0,22,Bimal Medhi,37,M,,2025-09-14,0,0,Up-to-date,0,1,0,0,0
+AS-10-03-0002,Bimal Boro,Karimganj,Patharkandi,3,Tap,Toilet,Covered,Boiled,Open Drain,0,23,Rina Talukdar,60,F,headache,2025-09-06,0,0,Up-to-date,0,0,1,0,0
+AS-03-01-0001,Sangeeta Phukan,Nagaon,Dighalipukhuri,1,Handpump,Community,Covered,None,Septic Tank,1,24,Sangeeta Phukan,70,F,,2025-09-05,0,0,Up-to-date,0,0,0,0,0
+AS-02-02-0001,Ranjit Sharma,Dibrugarh,Chabua,2,River,Toilet,Uncovered,Filtered,Burning,1,25,Bibhash Pegu,50,F,vomiting,2025-08-29,0,0,Up-to-date,1,0,1,0,1
+AS-11-02-0001,Jogen Phukan,Sonitpur,Gohpur,2,Handpump,Community,Uncovered,None,Open Drain,1,26,Pranjal Boro,12,M,"abdominal cramps, bloody diarrhea",2025-09-02,0,0,None,0,0,2,0,1
+AS-06-03-0001,Namita Borah,Golaghat,Amritpur,3,River,Community,Uncovered,None,Septic Tank,0,27,Manju Barua,44,M,"abdominal cramps, severe dehydration",2025-08-21,1,0,None,1,0,2,1,1
+AS-13-01-0001,Mrinmoyee Borah,Dhubri,Dhubri Town,1,Well,Toilet,Covered,Boiled,Open Drain,0,28,Mrinmoyee Sharma,60,F,"abdominal cramps, headache, vomiting",2025-09-18,0,1,Up-to-date,1,0,3,1,1
+AS-06-01-0001,Shanta Gogoi,Golaghat,Golaghat Town,1,Tap,Community,Covered,None,Open Drain,0,29,Deepak Dey,52,F,"headache, jaundice",2025-08-05,0,0,Up-to-date,0,0,2,0,1
+AS-10-04-0001,Shanta Boro,Karimganj,Hasanpur,4,Tap,Toilet,Covered,None,Burning,1,30,Kalyani Roy,52,M,"fever, nausea, watery diarrhea",2025-08-23,0,0,None,0,0,3,0,1
+AS-15-04-0001,Nayan Rajkhowa,Hailakandi,Aunai,4,Tap,No facility,Covered,Chlorinated,Septic Tank,1,31,Nayan Sarma,75,M,,2025-09-18,0,0,Unknown,0,1,0,0,0
+AS-01-03-0001,Anju Dutta,Kamrup,Jalukbari,3,Tap,Open,Uncovered,Filtered,Burning,1,32,Amitabh Talukdar,83,M,,2025-08-13,0,0,Partial,0,1,0,0,0
+AS-10-02-0001,Madhuri Chetia,Karimganj,Badarpur,2,Handpump,Community,Uncovered,None,Open Drain,0,33,Madhuri Chakraborty,38,F,,2025-08-28,0,0,Up-to-date,0,0,0,0,0
+AS-09-01-0002,Bimal Boro,Cachar,Silchar,1,Handpump,Open,Uncovered,Boiled,Burning,0,34,Rina Rajkhowa,38,F,,2025-08-18,0,0,None,0,1,0,0,0
+AS-15-03-0001,Rupali Sharma,Hailakandi,Lala,3,Tap,Community,Covered,None,Open Drain,0,35,Lalita Talukdar,79,M,,2025-08-07,0,0,None,0,0,0,0,0
+AS-04-02-0001,Rupali Dey,Jorhat,Majuli,2,Handpump,Toilet,Covered,Filtered,Burning,0,36,Manju Chetia,19,F,,2025-08-29,1,0,Up-to-date,0,0,0,1,0
+AS-06-05-0002,Kalpana Sharma,Golaghat,Dergaon,5,Well,Toilet,Covered,None,Septic Tank,1,37,Anita Barman,52,M,,2025-09-04,0,0,Up-to-date,1,0,0,0,0
+AS-10-02-0002,Ranjit Dutta,Karimganj,Badarpur,2,River,Open,Uncovered,None,Septic Tank,1,38,Sangeeta Sharma,13,M,,2025-08-06,1,0,Up-to-date,1,1,0,1,0
+AS-14-05-0001,Amitabh Hazarika,Morigaon,Bhuragaon,5,Handpump,No facility,Covered,Chlorinated,Burning,1,39,Anju Deka,42,M,nausea,2025-09-22,1,1,Partial,0,1,1,1,0
+AS-05-04-0001,Anju Phukan,Sivasagar,Rangajan,4,Well,No facility,Covered,Filtered,Open Drain,0,40,Chandana Barman,77,F,"abdominal cramps, nausea, vomiting",2025-08-11,1,0,Up-to-date,1,1,3,1,1
+AS-11-03-0001,Sushil Barman,Sonitpur,Bhuragaon,3,Pond,Toilet,Covered,Boiled,Community Pit,0,41,Niranjan Pathak,23,F,,2025-09-17,0,0,Up-to-date,1,0,0,0,0
+AS-03-03-0002,Madan Devi,Nagaon,Kaliabor,3,Handpump,Community,Uncovered,None,Open Drain,1,42,Amitabh Bora,85,F,headache,2025-09-05,0,0,Partial,0,0,1,0,0
+AS-09-01-0003,Namita Devi,Cachar,Silchar,1,Tap,Community,Uncovered,Chlorinated,Community Pit,0,43,Namita Devi,50,M,fatigue,2025-09-15,0,0,Up-to-date,0,0,1,0,0
+AS-11-04-0002,Sushil Devi,Sonitpur,Behali,4,Tap,Toilet,Covered,Filtered,Open Drain,1,44,Manju Medhi,82,F,"nausea, watery diarrhea",2025-08-14,0,0,Partial,0,0,2,0,1
+AS-14-04-0001,Kamal Barman,Morigaon,Mayong,4,Handpump,Open,Covered,None,Septic Tank,0,45,Kabita Sharma,18,M,,2025-09-30,1,0,Up-to-date,0,1,0,1,0
+AS-14-05-0002,Deepak Boro,Morigaon,Bhuragaon,5,Handpump,Community,Covered,Chlorinated,Burning,1,46,Malati Dey,35,M,"fatigue, jaundice, nausea",2025-08-23,1,0,Partial,0,0,3,1,1
+AS-05-05-0001,Kamalika Barman,Sivasagar,Sivasagar Town,5,Well,Community,Covered,Boiled,Community Pit,0,47,Mitali Nath,9,M,,2025-09-23,1,0,Up-to-date,1,0,0,1,0
+AS-01-02-0001,Manju Dey,Kamrup,Guwahati North,2,Tap,Toilet,Covered,Filtered,Septic Tank,1,48,Kamal Hazarika,58,M,watery diarrhea,2025-09-08,0,0,Up-to-date,0,0,1,0,1
+AS-15-02-0001,Dipak Medhi,Hailakandi,Katlicherra,2,Pond,Toilet,Covered,None,Community Pit,0,49,Dipak Medhi,37,F,"fatigue, nausea, vomiting",2025-08-13,0,0,Up-to-date,1,0,3,0,1
+AS-04-02-0002,Pranjal Devi,Jorhat,Majuli,2,Tap,Open,Covered,None,Community Pit,0,50,Bibhash Saikia,15,M,,2025-08-24,1,0,None,0,1,0,1,0
+AS-02-04-0001,Rohit Gogoi,Dibrugarh,Tinisukia Gaon,4,Handpump,Community,Uncovered,Boiled,Open Drain,1,51,Soma Roy,19,M,abdominal cramps,2025-09-08,1,0,Unknown,0,0,1,1,0
+AS-10-02-0003,Hitesh Talukdar,Karimganj,Badarpur,2,Tap,Toilet,Covered,Filtered,Open Drain,0,52,Soma Gogoi,16,F,"fever, loss of appetite, vomiting",2025-08-18,1,0,Up-to-date,0,0,3,1,1
+AS-05-05-0002,Kalyani Gogoi,Sivasagar,Sivasagar Town,5,Handpump,Toilet,Covered,Boiled,Septic Tank,0,53,Raju Kalita,54,M,,2025-08-20,0,0,Up-to-date,0,0,0,0,0
+AS-01-04-0001,Deepak Medhi,Kamrup,Mirza,4,Tap,No facility,Covered,Filtered,Open Drain,0,54,Deepak Medhi,44,M,,2025-09-10,0,0,Up-to-date,0,1,0,0,0
+AS-11-05-0001,Anju Chakraborty,Sonitpur,Bamungaon,5,Tap,Toilet,Covered,Filtered,Septic Tank,0,55,Gopal Kalita,77,M,,2025-09-14,0,0,Up-to-date,0,0,0,0,0
+AS-13-04-0001,Gopal Chakraborty,Dhubri,Golakganj,4,River,Open,Covered,None,Community Pit,1,56,Joya Sharma,74,F,,2025-09-08,0,0,Up-to-date,1,1,0,0,0
+AS-11-02-0002,Shanta Kalita,Sonitpur,Gohpur,2,Tap,Open,Covered,None,Burning,0,57,Purnima Gogoi,17,F,,2025-08-21,1,0,Partial,0,1,0,1,0
+AS-02-05-0002,Hemanta Boro,Dibrugarh,Lakwa,5,Well,Open,Uncovered,Boiled,Community Pit,0,58,Sunil Rajkhowa,44,M,"headache, loss of appetite",2025-09-06,0,0,None,1,1,2,0,0
+AS-09-02-0001,Kalpana Sharma,Cachar,Lakhipur,2,Pond,No facility,Covered,Boiled,Open Drain,0,59,Rupam Hazarika,62,M,"fever, nausea",2025-09-08,0,0,Up-to-date,1,1,2,0,0
+AS-15-03-0002,Nayan Pathak,Hailakandi,Lala,3,River,Community,Uncovered,Boiled,Community Pit,1,60,Sushil Kalita,45,M,,2025-09-12,0,0,Up-to-date,1,0,0,0,0
+AS-06-04-0001,Anita Borah,Golaghat,Bokul,4,Tap,Toilet,Uncovered,Boiled,Community Pit,1,61,Anju Das,70,M,watery diarrhea,2025-08-26,0,0,Up-to-date,0,0,1,0,1
+AS-01-04-0002,Rina Talukdar,Kamrup,Mirza,4,Tap,Open,Covered,None,Community Pit,1,62,Sunil Borah,3,F,,2025-09-24,1,0,Partial,0,1,0,1,0
+AS-10-05-0001,Bimal Saikia,Karimganj,Barkhola,5,Handpump,Toilet,Uncovered,Boiled,Community Pit,1,63,Amitabh Pegu,12,M,vomiting,2025-09-23,0,0,Partial,0,0,1,0,1
+AS-11-02-0003,Malati Gogoi,Sonitpur,Gohpur,2,Well,Toilet,Uncovered,Boiled,Open Drain,1,64,Anjana Pegu,43,F,,2025-08-09,0,0,Up-to-date,1,0,0,0,0
+AS-12-01-0001,Kamal Gogoi,Lakhimpur,North Lakhimpur,1,Handpump,Toilet,Covered,None,Open Drain,1,65,Rekha Gogoi,86,M,,2025-09-01,0,1,Unknown,0,0,0,1,0
+AS-02-01-0002,Bimal Pegu,Dibrugarh,Nalapara,1,Tap,Toilet,Covered,Filtered,Open Drain,0,66,Purnima Sharma,13,F,"bloody diarrhea, nausea",2025-08-05,1,0,Up-to-date,0,0,2,1,1
+AS-09-04-0002,Indira Barua,Cachar,Katigorah,4,Handpump,Open,Uncovered,Filtered,Community Pit,1,67,Indira Barua,73,M,abdominal cramps,2025-08-12,0,0,Up-to-date,0,1,1,0,0
+AS-15-03-0003,Rina Devi,Hailakandi,Lala,3,Well,Toilet,Uncovered,Chlorinated,Community Pit,0,68,Mrinmoyee Barua,41,F,"vomiting, watery diarrhea",2025-09-03,0,0,Up-to-date,1,0,2,0,1
+AS-01-01-0001,Anjana Borah,Kamrup,Borbari,1,Tap,Open,Uncovered,Filtered,Burning,0,69,Dipak Saikia,27,M,watery diarrhea,2025-09-20,0,1,Unknown,0,1,1,1,1
+AS-01-01-0002,Lalita Sharma,Kamrup,Borbari,1,Handpump,No facility,Uncovered,Filtered,Septic Tank,0,70,Bimal Hazarika,48,M,,2025-09-19,0,0,Partial,0,1,0,0,0
+AS-08-04-0001,Kamal Hazarika,Nalbari,Moriya,4,Tap,Toilet,Covered,None,Community Pit,1,71,Chandana Barman,86,F,"abdominal cramps, watery diarrhea",2025-09-11,0,0,Up-to-date,0,0,2,0,1
+AS-03-01-0002,Niranjan Barman,Nagaon,Dighalipukhuri,1,Pond,Community,Covered,None,Septic Tank,1,72,Namita Nath,15,F,,2025-09-25,1,0,Partial,1,0,0,1,0
+AS-15-05-0001,Soma Das,Hailakandi,Haflong,5,Well,Toilet,Uncovered,Boiled,Open Drain,0,73,Kamalika Gogoi,62,F,,2025-08-02,0,0,Up-to-date,1,0,0,0,0
+AS-08-01-0004,Indira Rajkhowa,Nalbari,Nalbari Town,1,Handpump,Toilet,Uncovered,None,Septic Tank,0,74,Bhuban Sharma,56,F,,2025-09-26,0,0,Up-to-date,0,0,0,0,0
+AS-11-02-0004,Chandana Rajkhowa,Sonitpur,Gohpur,2,Tap,Toilet,Covered,None,Open Drain,1,75,Rohit Devi,51,M,severe dehydration,2025-09-09,0,0,Up-to-date,0,0,1,0,1
+AS-06-01-0002,Deepak Borah,Golaghat,Golaghat Town,1,Well,Toilet,Covered,None,Open Drain,1,76,Lalita Phukan,31,F,nausea,2025-09-07,0,1,Partial,1,0,1,1,0
+AS-05-01-0001,Jogen Saikia,Sivasagar,Nazira,1,Well,Open,Covered,None,Community Pit,0,77,Maya Boro,87,F,"headache, jaundice",2025-08-10,0,0,Up-to-date,1,1,2,0,1
+AS-02-03-0002,Anju Chetia,Dibrugarh,Dibrugarh Town,3,Pond,Community,Uncovered,Filtered,Burning,0,78,Kalpana Phukan,30,M,,2025-08-08,0,0,Partial,1,0,0,0,0
+AS-14-03-0001,Nayan Chakraborty,Morigaon,Laharighat,3,River,Community,Covered,Boiled,Community Pit,1,79,Purnima Rajkhowa,63,M,"fever, vomiting, watery diarrhea",2025-09-20,0,0,Up-to-date,1,0,3,0,1
+AS-15-05-0002,Bimal Barua,Hailakandi,Haflong,5,Tap,Open,Covered,Filtered,Community Pit,0,80,Sunil Pathak,9,M,,2025-08-20,1,0,None,0,1,0,1,0
+AS-09-05-0001,Chandana Barman,Cachar,Hailakandi Town,5,River,Toilet,Uncovered,Boiled,Community Pit,1,81,Chandana Barman,69,M,,2025-08-24,0,0,Up-to-date,1,0,0,0,0
+AS-05-01-0002,Lalita Saikia,Sivasagar,Nazira,1,Tap,Open,Covered,Filtered,Open Drain,0,82,Nayan Deka,69,M,,2025-09-22,0,0,None,0,1,0,0,0
+AS-07-01-0002,Mrinmoyee Chetia,Barpeta,Barpeta Road,1,Handpump,Community,Covered,Boiled,Community Pit,0,83,Amitabh Dey,53,M,"fever, vomiting",2025-09-25,0,0,Up-to-date,0,0,2,0,1
+AS-02-05-0003,Mitali Pathak,Dibrugarh,Lakwa,5,Well,Toilet,Covered,Boiled,Open Drain,1,84,Sangeeta Rajkhowa,40,M,"abdominal cramps, bloody diarrhea",2025-08-08,0,0,Partial,1,0,2,0,1
+AS-10-05-0002,Sushil Pathak,Karimganj,Barkhola,5,Handpump,No facility,Uncovered,Filtered,Open Drain,1,85,Hemanta Dey,72,F,,2025-09-26,0,0,Partial,0,1,0,0,0
+AS-15-04-0002,Kalyani Dey,Hailakandi,Aunai,4,Tap,Toilet,Covered,Filtered,Burning,1,86,Indira Pegu,20,M,,2025-09-19,0,0,Partial,0,0,0,0,0
+AS-15-01-0001,Shanta Talukdar,Hailakandi,Hailakandi Town,1,River,Open,Covered,Boiled,Open Drain,0,87,Shanta Talukdar,40,F,"fever, nausea, vomiting",2025-08-15,0,0,Partial,1,1,3,0,1
+AS-06-03-0002,Indira Dey,Golaghat,Amritpur,3,Handpump,No facility,Covered,None,Open Drain,0,88,Indira Dey,90,M,,2025-08-07,0,0,Up-to-date,0,1,0,0,0
+AS-07-01-0003,Maya Chakraborty,Barpeta,Barpeta Road,1,Handpump,Toilet,Uncovered,Boiled,Septic Tank,1,89,Maya Chakraborty,49,F,,2025-09-12,0,0,Up-to-date,0,0,0,0,0
+AS-09-02-0002,Deepak Sharma,Cachar,Lakhipur,2,Tap,Toilet,Uncovered,Boiled,Open Drain,1,90,Deepak Sharma,65,M,"abdominal cramps, jaundice",2025-08-25,1,0,Up-to-date,0,0,2,1,1
+AS-07-03-0002,Malati Pegu,Barpeta,Chenga,3,Well,Open,Uncovered,None,Open Drain,0,91,Anita Barua,27,F,severe dehydration,2025-08-01,0,0,Partial,1,1,1,0,1
+AS-08-03-0002,Hemanta Rajkhowa,Nalbari,Banekuchi,3,Well,Toilet,Uncovered,Filtered,Burning,1,92,Niranjan Dey,1,F,,2025-09-24,0,0,Up-to-date,1,0,0,0,0
+AS-01-03-0002,Lalita Saikia,Kamrup,Jalukbari,3,Well,Toilet,Covered,Boiled,Burning,1,93,Lalita Saikia,31,M,"headache, nausea",2025-08-17,0,0,Up-to-date,1,0,2,0,0
+AS-11-03-0002,Soma Rajkhowa,Sonitpur,Bhuragaon,3,Tap,Toilet,Covered,Boiled,Open Drain,0,94,Mrinmoyee Nath,59,M,"fever, nausea",2025-08-05,0,0,Partial,0,0,2,0,0
+AS-08-02-0002,Raju Pegu,Nalbari,Tihu,2,River,Community,Covered,Filtered,Burning,1,95,Purnima Sharma,41,M,abdominal cramps,2025-08-19,0,0,Partial,1,0,1,0,0
+AS-07-02-0001,Kalpana Pathak,Barpeta,Pathsala,2,River,Community,Uncovered,Boiled,Burning,0,96,Joya Bora,66,M,"bloody diarrhea, fever, jaundice, vomiting, watery diarrhea",2025-08-22,0,0,Up-to-date,1,0,5,0,1
+AS-03-03-0003,Hemanta Borah,Nagaon,Kaliabor,3,Handpump,Open,Uncovered,Boiled,Septic Tank,0,97,Niranjan Kalita,32,M,watery diarrhea,2025-08-21,1,0,None,0,1,1,1,1
+AS-06-03-0003,Kamal Rajkhowa,Golaghat,Amritpur,3,Tap,No facility,Uncovered,Boiled,Community Pit,0,98,Sangeeta Deka,57,F,,2025-08-21,0,0,Partial,0,1,0,0,0
+AS-01-02-0002,Chandana Kalita,Kamrup,Guwahati North,2,River,Open,Covered,None,Open Drain,0,99,Mrinmoyee Pathak,73,F,"abdominal cramps, jaundice",2025-08-31,0,0,Up-to-date,1,1,2,0,1
+AS-03-05-0001,Amitabh Phukan,Nagaon,Haibargaon,5,Well,Community,Covered,None,Open Drain,0,100,Malati Sharma,61,F,"fever, loss of appetite",2025-09-23,0,1,Partial,1,0,2,1,0
+AS-14-03-0002,Bimal Sharma,Morigaon,Laharighat,3,Well,Toilet,Covered,None,Open Drain,1,101,Raju Talukdar,75,M,,2025-08-26,1,0,Up-to-date,1,0,0,1,0
+AS-09-05-0002,Kamalika Chetia,Cachar,Hailakandi Town,5,Handpump,Community,Covered,None,Community Pit,1,102,Chandana Borah,78,F,,2025-08-15,0,0,Up-to-date,0,0,0,0,0
+AS-14-03-0003,Anita Borah,Morigaon,Laharighat,3,Tap,Toilet,Covered,Filtered,Open Drain,1,103,Pabitra Chakraborty,41,F,,2025-08-30,1,0,Up-to-date,0,0,0,1,0
+AS-02-01-0003,Maya Medhi,Dibrugarh,Nalapara,1,Pond,Toilet,Uncovered,Filtered,Open Drain,0,104,Dipak Sarma,83,M,,2025-08-25,0,1,Unknown,1,0,0,1,0
+AS-10-04-0002,Anju Hazarika,Karimganj,Hasanpur,4,Tap,Open,Covered,Filtered,Burning,1,105,Bhuban Bora,66,M,,2025-09-13,0,0,None,0,1,0,0,0
+AS-14-02-0001,Pranjal Bora,Morigaon,Jagiroad,2,Handpump,Toilet,Covered,Boiled,Septic Tank,0,106,Malati Das,1,F,abdominal cramps,2025-08-20,1,0,Up-to-date,0,0,1,1,0
+AS-06-02-0001,Madan Saikia,Golaghat,Sarupathar,2,Well,Toilet,Covered,Filtered,Burning,0,107,Anjana Deka,61,M,,2025-09-23,0,0,Up-to-date,1,0,0,0,0
+AS-12-05-0001,Madan Phukan,Lakhimpur,Ghilamara,5,Well,Toilet,Covered,None,Open Drain,0,108,Chandana Nath,56,F,jaundice,2025-08-11,0,0,Up-to-date,1,0,1,0,1
+AS-05-03-0001,Namita Phukan,Sivasagar,Gogamukh,3,Handpump,Community,Uncovered,None,Open Drain,0,109,Bhaskar Barua,68,F,,2025-09-23,0,0,Unknown,0,0,0,0,0
+AS-05-04-0002,Malati Borah,Sivasagar,Rangajan,4,Tap,Toilet,Covered,Filtered,Open Drain,0,110,Sushil Talukdar,1,M,"fever, vomiting",2025-08-29,1,0,Up-to-date,0,0,2,1,1
+AS-13-01-0002,Pradip Sarma,Dhubri,Dhubri Town,1,Tap,Open,Covered,None,Septic Tank,0,111,Bhaskar Kalita,40,F,vomiting,2025-08-06,0,0,Unknown,0,1,1,0,1
+AS-04-03-0003,Pabitra Pegu,Jorhat,Mariani,3,Handpump,Toilet,Covered,Filtered,Open Drain,1,112,Pabitra Pegu,28,M,,2025-09-27,0,0,None,0,0,0,0,0
+AS-07-02-0002,Deepak Rajkhowa,Barpeta,Pathsala,2,River,Open,Uncovered,Boiled,Open Drain,1,113,Kalpana Kalita,19,M,severe dehydration,2025-08-08,1,0,Partial,1,1,1,1,1
+AS-10-05-0003,Kamal Borah,Karimganj,Barkhola,5,Handpump,Toilet,Uncovered,Boiled,Open Drain,0,114,Anju Barua,34,F,"abdominal cramps, watery diarrhea",2025-08-25,0,0,Partial,0,0,2,0,1
+AS-15-05-0003,Soma Deka,Hailakandi,Haflong,5,River,Community,Covered,None,Burning,0,115,Mrinmoyee Bora,48,M,abdominal cramps,2025-08-03,0,0,Up-to-date,1,0,1,0,0
+AS-15-04-0003,Kalyani Das,Hailakandi,Aunai,4,Tap,Community,Covered,Filtered,Septic Tank,1,116,Kamalika Saikia,27,F,headache,2025-09-05,0,0,Up-to-date,0,0,1,0,0
+AS-13-04-0002,Dipak Sharma,Dhubri,Golakganj,4,Tap,Toilet,Covered,None,Burning,1,117,Hemanta Talukdar,30,M,,2025-08-13,0,0,Up-to-date,0,0,0,0,0
+AS-12-04-0002,Mitali Pathak,Lakhimpur,Narayanpur,4,Tap,Community,Covered,None,Septic Tank,0,118,Kalyani Boro,35,M,,2025-08-01,0,0,Up-to-date,0,0,0,0,0
+AS-02-02-0002,Deepak Borah,Dibrugarh,Chabua,2,Pond,Toilet,Covered,Chlorinated,Open Drain,0,119,Sangeeta Das,16,F,,2025-09-22,1,0,Up-to-date,1,0,0,1,0
+AS-06-01-0003,Purnima Barman,Golaghat,Golaghat Town,1,Handpump,Toilet,Covered,Boiled,Open Drain,0,120,Purnima Barman,16,M,,2025-08-02,0,0,None,0,0,0,0,0
+AS-02-01-0004,Niranjan Barua,Dibrugarh,Nalapara,1,Tap,Open,Covered,Filtered,Septic Tank,0,121,Malati Pathak,50,M,,2025-08-10,1,0,Unknown,0,1,0,1,0
+AS-11-05-0002,Ranjit Bora,Sonitpur,Bamungaon,5,Handpump,Toilet,Uncovered,Boiled,Septic Tank,1,122,Pradip Bora,30,F,abdominal cramps,2025-08-06,0,0,Up-to-date,0,0,1,0,0
+AS-01-04-0003,Madhuri Saikia,Kamrup,Mirza,4,River,Open,Uncovered,None,Community Pit,1,123,Indira Borah,11,F,"headache, vomiting",2025-09-26,1,0,None,1,1,2,1,1
+AS-05-04-0003,Bibhash Pegu,Sivasagar,Rangajan,4,Tap,Open,Uncovered,Chlorinated,Septic Tank,0,124,Kabita Pathak,56,M,,2025-08-12,0,0,Partial,0,1,0,0,0
+AS-08-04-0002,Kabita Chakraborty,Nalbari,Moriya,4,Tap,No facility,Covered,None,Community Pit,1,125,Pranjal Talukdar,63,F,"abdominal cramps, loss of appetite",2025-09-07,0,0,Unknown,0,1,2,0,0
+AS-05-05-0003,Anju Devi,Sivasagar,Sivasagar Town,5,River,Community,Covered,Boiled,Open Drain,0,126,Joya Gogoi,21,F,,2025-08-02,0,0,Up-to-date,1,0,0,0,0
+AS-09-02-0003,Anjana Pegu,Cachar,Lakhipur,2,Tap,Toilet,Covered,Boiled,Open Drain,1,127,Kalpana Kalita,74,F,jaundice,2025-09-15,1,0,Up-to-date,0,0,1,1,1
+AS-07-03-0003,Bibhash Dey,Barpeta,Chenga,3,Handpump,Toilet,Covered,None,Community Pit,1,128,Dipak Pathak,79,M,"fever, headache, jaundice, loss of appetite",2025-09-20,0,0,Up-to-date,0,0,4,0,1
+AS-12-01-0002,Rina Pegu,Lakhimpur,North Lakhimpur,1,Well,Community,Uncovered,Boiled,Burning,0,129,Ranjit Pathak,83,M,"abdominal cramps, severe dehydration, watery diarrhea",2025-08-24,0,0,Up-to-date,1,0,3,0,1
+AS-05-05-0004,Namita Talukdar,Sivasagar,Sivasagar Town,5,River,Community,Covered,Filtered,Septic Tank,1,130,Malati Nath,22,F,,2025-08-21,1,0,None,1,0,0,1,0
+AS-10-01-0001,Sushil Hazarika,Karimganj,Karimganj Town,1,Tap,Toilet,Covered,Filtered,Community Pit,1,131,Sushil Hazarika,18,M,,2025-09-26,0,0,Partial,0,0,0,0,0
+AS-02-03-0003,Jogen Saikia,Dibrugarh,Dibrugarh Town,3,Handpump,Toilet,Uncovered,None,Open Drain,0,132,Niranjan Borah,65,M,loss of appetite,2025-09-17,0,0,Partial,0,0,1,0,0
+AS-04-01-0001,Namita Kalita,Jorhat,Titabor,1,Handpump,Community,Covered,Filtered,Open Drain,0,133,Shanta Gogoi,11,M,vomiting,2025-08-02,1,0,Up-to-date,0,0,1,1,1
+AS-11-01-0001,Manju Pathak,Sonitpur,Tezpur,1,River,Toilet,Uncovered,None,Septic Tank,0,134,Ranjit Sharma,38,M,"bloody diarrhea, fever, severe dehydration",2025-09-28,0,0,None,1,0,3,0,1
+AS-03-04-0002,Rupali Borah,Nagaon,Hojai Town,4,Well,Toilet,Uncovered,Boiled,Septic Tank,1,135,Namita Pegu,47,F,,2025-09-25,0,0,Up-to-date,1,0,0,0,0
+AS-10-05-0004,Namita Nath,Karimganj,Barkhola,5,Tap,Community,Uncovered,Boiled,Burning,1,136,Sangeeta Hazarika,74,M,"abdominal cramps, bloody diarrhea",2025-09-15,0,0,Up-to-date,0,0,2,0,1
+AS-13-05-0001,Namita Medhi,Dhubri,Fakiragram,5,Pond,Open,Covered,Chlorinated,Open Drain,1,137,Indira Sarma,11,M,"abdominal cramps, loss of appetite",2025-09-25,1,0,None,1,1,2,1,0
+AS-05-02-0002,Joya Bora,Sivasagar,Amguri,2,Handpump,No facility,Uncovered,Boiled,Open Drain,1,138,Indira Barua,35,F,,2025-08-10,0,0,None,0,1,0,0,0
+AS-04-03-0004,Soma Sarma,Jorhat,Mariani,3,Pond,Toilet,Uncovered,Chlorinated,Open Drain,1,139,Pradip Kalita,56,M,,2025-08-10,0,0,None,1,0,0,0,0
+AS-05-04-0004,Amitabh Gogoi,Sivasagar,Rangajan,4,River,No facility,Covered,None,Community Pit,0,140,Amitabh Gogoi,67,M,"nausea, vomiting, watery diarrhea",2025-09-05,0,0,Unknown,1,1,3,0,1
+AS-14-04-0002,Gopal Saikia,Morigaon,Mayong,4,Well,Toilet,Uncovered,None,Septic Tank,0,141,Anjana Phukan,16,M,"abdominal cramps, bloody diarrhea",2025-08-16,1,0,Partial,1,0,2,1,1
+AS-02-02-0003,Indira Sharma,Dibrugarh,Chabua,2,River,Toilet,Covered,Boiled,Septic Tank,0,142,Amitabh Borah,3,F,,2025-08-04,0,0,Partial,1,0,0,0,0
+AS-04-03-0005,Bibhash Dey,Jorhat,Mariani,3,Handpump,Community,Uncovered,Chlorinated,Burning,0,143,Kalpana Gogoi,17,M,"fever, vomiting",2025-08-29,0,0,Up-to-date,0,0,2,0,1
+AS-12-05-0002,Kamalika Hazarika,Lakhimpur,Ghilamara,5,Handpump,Open,Uncovered,None,Community Pit,0,144,Namita Pegu,75,M,,2025-08-10,0,0,None,0,1,0,0,0
+AS-10-03-0003,Pabitra Barman,Karimganj,Patharkandi,3,Tap,Toilet,Uncovered,Filtered,Septic Tank,1,145,Pabitra Barman,37,M,,2025-08-28,0,0,Up-to-date,0,0,0,0,0
+AS-02-03-0004,Sushil Gogoi,Dibrugarh,Dibrugarh Town,3,Handpump,Open,Uncovered,Filtered,Open Drain,0,146,Indira Sarma,1,F,,2025-08-10,0,0,Partial,0,1,0,0,0
+AS-14-01-0001,Bhaskar Das,Morigaon,Morigaon Town,1,Well,Toilet,Covered,None,Open Drain,1,147,Rohit Medhi,15,F,"bloody diarrhea, fever, severe dehydration",2025-08-20,1,0,Unknown,1,0,3,1,1
+AS-15-05-0004,Hitesh Gogoi,Hailakandi,Haflong,5,River,Toilet,Uncovered,Filtered,Septic Tank,1,148,Niranjan Chetia,43,F,,2025-08-01,1,0,Partial,1,0,0,1,0
+AS-13-01-0003,Rohit Devi,Dhubri,Dhubri Town,1,Well,No facility,Uncovered,None,Septic Tank,0,149,Rohit Devi,64,F,"fever, nausea",2025-08-28,0,0,Partial,1,1,2,0,0
+AS-10-03-0004,Sangeeta Sharma,Karimganj,Patharkandi,3,Handpump,No facility,Covered,Boiled,Open Drain,0,150,Rekha Nath,51,M,"abdominal cramps, severe dehydration",2025-08-11,0,0,Partial,0,1,2,0,1
+AS-14-05-0003,Kalpana Chetia,Morigaon,Bhuragaon,5,Handpump,Open,Covered,Boiled,Open Drain,0,151,Niranjan Saikia,44,F,,2025-09-13,0,0,Partial,0,1,0,0,0
+AS-11-02-0005,Raju Sharma,Sonitpur,Gohpur,2,Pond,Open,Covered,None,Open Drain,1,152,Rupali Pegu,10,F,,2025-08-11,0,0,Partial,1,1,0,0,0
+AS-14-02-0002,Kamalika Sharma,Morigaon,Jagiroad,2,Handpump,Toilet,Covered,Filtered,Septic Tank,0,153,Rupam Sharma,81,M,"abdominal cramps, severe dehydration, watery diarrhea",2025-08-18,0,0,Partial,0,0,3,0,1
+AS-03-05-0002,Bimal Deka,Nagaon,Haibargaon,5,Well,Community,Covered,Boiled,Open Drain,1,154,Mitali Phukan,29,M,,2025-09-22,0,0,Up-to-date,1,0,0,0,0
+AS-01-05-0001,Bibhash Barua,Kamrup,Hajo,5,Tap,Toilet,Covered,Chlorinated,Open Drain,0,155,Bibhash Barua,35,M,,2025-08-16,0,0,Unknown,0,0,0,0,0
+AS-09-03-0001,Gopal Das,Cachar,Dholai,3,Handpump,Open,Uncovered,Boiled,Burning,0,156,Hitesh Sharma,13,M,fever,2025-09-04,1,0,Partial,0,1,1,1,0
+AS-08-05-0001,Madan Dey,Nalbari,Bhomoraguri,5,Tap,Toilet,Covered,Boiled,Burning,1,157,Sushil Rajkhowa,25,M,,2025-09-28,0,0,Unknown,0,0,0,0,0
+AS-07-02-0003,Raju Gogoi,Barpeta,Pathsala,2,Handpump,Open,Covered,Boiled,Open Drain,0,158,Purnima Barua,80,M,"nausea, vomiting, watery diarrhea",2025-09-02,0,0,Up-to-date,0,1,3,0,1
+AS-11-02-0006,Amitabh Boro,Sonitpur,Gohpur,2,River,Toilet,Uncovered,None,Burning,0,159,Shanta Phukan,41,M,"bloody diarrhea, nausea",2025-08-17,0,0,Up-to-date,1,0,2,0,1
+AS-08-01-0005,Madhuri Phukan,Nalbari,Nalbari Town,1,Well,No facility,Covered,Boiled,Community Pit,0,160,Deepak Deka,37,M,,2025-08-10,0,0,Partial,1,1,0,0,0
+AS-08-04-0003,Rohit Dey,Nalbari,Moriya,4,Well,Toilet,Covered,Chlorinated,Open Drain,0,161,Rohit Dey,71,M,,2025-09-24,0,0,Up-to-date,1,0,0,0,0
+AS-14-04-0003,Jogen Dutta,Morigaon,Mayong,4,Well,Open,Uncovered,None,Open Drain,0,162,Ranjit Bora,6,F,"severe dehydration, vomiting",2025-08-29,0,0,Unknown,1,1,2,0,1
+AS-04-01-0002,Rekha Chetia,Jorhat,Titabor,1,Tap,No facility,Covered,Chlorinated,Community Pit,0,163,Anjana Chetia,79,M,,2025-09-14,0,0,None,0,1,0,0,0
+AS-06-05-0003,Anju Sharma,Golaghat,Dergaon,5,Pond,Open,Covered,None,Community Pit,0,164,Purnima Gogoi,14,F,fever,2025-08-22,0,0,Partial,1,1,1,0,0
+AS-14-05-0004,Rina Deka,Morigaon,Bhuragaon,5,Handpump,Toilet,Uncovered,Chlorinated,Community Pit,0,165,Ranjit Barua,77,M,"abdominal cramps, bloody diarrhea",2025-08-09,0,0,None,0,0,2,0,1
+AS-03-05-0003,Kalyani Talukdar,Nagaon,Haibargaon,5,Handpump,Open,Covered,Filtered,Open Drain,0,166,Amitabh Phukan,75,F,,2025-09-05,0,0,None,0,1,0,0,0
+AS-07-04-0001,Amitabh Dey,Barpeta,Kalgachia,4,River,Community,Covered,Boiled,Septic Tank,0,167,Kalpana Gogoi,34,F,"bloody diarrhea, fever",2025-08-26,0,0,Up-to-date,1,0,2,0,1
+AS-10-04-0003,Mrinmoyee Boro,Karimganj,Hasanpur,4,Tap,Toilet,Covered,None,Community Pit,0,168,Dipak Hazarika,59,M,"bloody diarrhea, fever",2025-08-12,0,0,None,0,0,2,0,1
+AS-03-04-0003,Amitabh Gogoi,Nagaon,Hojai Town,4,Well,Toilet,Uncovered,None,Open Drain,0,169,Niranjan Pegu,12,M,,2025-09-20,0,0,None,1,0,0,0,0
+AS-14-02-0003,Lalita Sharma,Morigaon,Jagiroad,2,River,No facility,Covered,None,Open Drain,1,170,Joya Saikia,64,M,,2025-08-18,0,0,Partial,1,1,0,0,0
+AS-10-05-0005,Niranjan Nath,Karimganj,Barkhola,5,River,Open,Uncovered,None,Septic Tank,0,171,Chandana Talukdar,51,F,,2025-08-22,0,0,Partial,1,1,0,0,0
+AS-03-03-0004,Lalita Devi,Nagaon,Kaliabor,3,Handpump,Toilet,Covered,Filtered,Septic Tank,1,172,Bibhash Pathak,65,F,,2025-09-21,0,0,Up-to-date,0,0,0,0,0
+AS-12-04-0003,Anjana Pathak,Lakhimpur,Narayanpur,4,Tap,Open,Covered,Boiled,Burning,0,173,Anjana Pathak,19,M,,2025-08-01,1,0,Up-to-date,0,1,0,1,0
+AS-04-02-0003,Joya Devi,Jorhat,Majuli,2,River,No facility,Uncovered,None,Community Pit,1,174,Chandana Borah,67,M,"fever, severe dehydration",2025-08-06,0,0,None,1,1,2,0,1
+AS-12-04-0004,Rohit Phukan,Lakhimpur,Narayanpur,4,Tap,Toilet,Covered,Boiled,Burning,1,175,Ranjit Boro,73,M,,2025-08-07,0,0,Unknown,0,0,0,0,0
+AS-12-02-0001,Rina Gogoi,Lakhimpur,Bihpuria,2,River,Toilet,Uncovered,Boiled,Open Drain,0,176,Amitabh Borah,23,F,"fever, headache",2025-09-09,0,0,Partial,1,0,2,0,0
+AS-01-03-0003,Malati Sharma,Kamrup,Jalukbari,3,River,No facility,Covered,Boiled,Open Drain,0,177,Deepak Kalita,11,F,,2025-09-15,1,0,Partial,1,1,0,1,0
+AS-11-05-0003,Kabita Gogoi,Sonitpur,Bamungaon,5,Well,Toilet,Covered,Chlorinated,Septic Tank,1,178,Pabitra Barua,46,F,abdominal cramps,2025-09-28,0,0,Up-to-date,1,0,1,0,0
+AS-11-04-0003,Indira Rajkhowa,Sonitpur,Behali,4,Handpump,Toilet,Covered,None,Open Drain,0,179,Indira Dey,90,M,,2025-09-17,0,0,Up-to-date,0,0,0,0,0
+AS-09-03-0002,Anju Phukan,Cachar,Dholai,3,Well,Open,Covered,Boiled,Burning,0,180,Lalita Rajkhowa,8,M,fever,2025-09-08,1,1,Up-to-date,1,1,1,1,0
+AS-09-05-0003,Madan Das,Cachar,Hailakandi Town,5,River,Toilet,Uncovered,Filtered,Open Drain,1,181,Bimal Deka,21,M,,2025-09-11,1,0,Up-to-date,1,0,0,1,0
+AS-03-05-0004,Malati Dey,Nagaon,Haibargaon,5,River,No facility,Covered,Boiled,Open Drain,1,182,Indira Barman,90,F,nausea,2025-09-19,1,0,Unknown,1,1,1,1,0
+AS-05-05-0005,Nayan Sarma,Sivasagar,Sivasagar Town,5,Tap,Open,Covered,Filtered,Open Drain,0,183,Indira Bora,57,M,abdominal cramps,2025-08-17,0,1,Up-to-date,0,1,1,1,0
+AS-03-04-0004,Pabitra Rajkhowa,Nagaon,Hojai Town,4,Tap,Toilet,Covered,Boiled,Open Drain,1,184,Rupam Borah,47,M,vomiting,2025-08-13,0,0,None,0,0,1,0,1
+AS-06-04-0002,Nayan Chetia,Golaghat,Bokul,4,Well,Toilet,Covered,None,Burning,0,185,Kalyani Chetia,38,M,"headache, nausea",2025-09-24,0,0,Unknown,1,0,2,0,0
+AS-04-01-0003,Hitesh Barman,Jorhat,Titabor,1,Tap,No facility,Covered,None,Community Pit,1,186,Madhuri Pathak,36,M,,2025-08-03,0,0,Up-to-date,0,1,0,0,0
+AS-15-05-0005,Kalyani Borah,Hailakandi,Haflong,5,Well,Toilet,Covered,Filtered,Septic Tank,0,187,Kalyani Borah,56,M,,2025-09-18,0,1,None,1,0,0,1,0
+AS-13-05-0002,Sunil Roy,Dhubri,Fakiragram,5,River,Community,Covered,Filtered,Open Drain,1,188,Sunil Roy,44,F,"jaundice, watery diarrhea",2025-08-11,0,0,None,1,0,2,0,1
+AS-06-04-0003,Bibhash Sarma,Golaghat,Bokul,4,River,Toilet,Uncovered,None,Open Drain,0,189,Sushil Gogoi,28,F,,2025-09-18,0,0,Up-to-date,1,0,0,0,0
+AS-11-03-0003,Lalita Das,Sonitpur,Bhuragaon,3,Well,Toilet,Covered,None,Open Drain,1,190,Lalita Das,30,F,,2025-09-08,0,1,Up-to-date,1,0,0,1,0
+AS-08-04-0004,Sunil Dey,Nalbari,Moriya,4,River,Toilet,Covered,None,Septic Tank,1,191,Lalita Das,32,F,"headache, severe dehydration",2025-08-12,0,0,Up-to-date,1,0,2,0,1
+AS-09-05-0004,Kamalika Barman,Cachar,Hailakandi Town,5,Handpump,No facility,Covered,None,Community Pit,0,192,Anju Pathak,56,M,,2025-08-07,0,0,None,0,1,0,0,0
+AS-10-01-0002,Lalita Sharma,Karimganj,Karimganj Town,1,Handpump,Community,Covered,Filtered,Open Drain,0,193,Kalpana Pegu,4,F,,2025-08-06,0,0,Up-to-date,0,0,0,0,0
+AS-02-03-0005,Maya Gogoi,Dibrugarh,Dibrugarh Town,3,Handpump,Toilet,Uncovered,Boiled,Community Pit,0,194,Sushil Barman,34,M,"abdominal cramps, loss of appetite, nausea",2025-08-22,1,0,Up-to-date,0,0,3,1,0
+AS-06-02-0002,Bibhash Nath,Golaghat,Sarupathar,2,Well,Open,Covered,Filtered,Open Drain,0,195,Kamal Borah,26,M,,2025-08-08,1,0,Up-to-date,1,1,0,1,0
+AS-06-03-0004,Manju Hazarika,Golaghat,Amritpur,3,Handpump,Toilet,Covered,None,Septic Tank,1,196,Maya Gogoi,28,M,,2025-09-26,0,0,Unknown,0,0,0,0,0
+AS-13-01-0004,Rupam Dutta,Dhubri,Dhubri Town,1,River,Open,Covered,Chlorinated,Community Pit,0,197,Purnima Hazarika,12,F,,2025-09-21,1,0,Up-to-date,1,1,0,1,0
+AS-15-02-0002,Purnima Nath,Hailakandi,Katlicherra,2,Well,Toilet,Covered,Filtered,Burning,1,198,Madan Sharma,49,F,,2025-09-09,0,0,Partial,1,0,0,0,0
+AS-10-04-0004,Kalyani Chetia,Karimganj,Hasanpur,4,Handpump,Toilet,Covered,Filtered,Open Drain,1,199,Maya Saikia,65,F,"fever, vomiting",2025-09-30,0,1,Up-to-date,0,0,2,1,1
+AS-09-05-0005,Niranjan Deka,Cachar,Hailakandi Town,5,Pond,No facility,Covered,Filtered,Septic Tank,0,200,Maya Chakraborty,76,M,severe dehydration,2025-08-27,0,0,Up-to-date,1,1,1,0,1
+AS-12-02-0002,Pradip Kalita,Lakhimpur,Bihpuria,2,Well,Toilet,Covered,None,Community Pit,1,201,Mitali Barman,8,M,,2025-08-04,0,0,Up-to-date,1,0,0,0,0
+AS-05-01-0003,Sunil Barman,Sivasagar,Nazira,1,Well,Toilet,Covered,Boiled,Septic Tank,0,202,Malati Das,86,M,,2025-09-25,0,0,Partial,1,0,0,0,0
+AS-01-03-0004,Kamal Dey,Kamrup,Jalukbari,3,Well,Community,Uncovered,Boiled,Burning,0,203,Raju Rajkhowa,46,F,"fever, headache",2025-08-12,0,0,Partial,1,0,2,0,0
+AS-14-02-0004,Kabita Dutta,Morigaon,Jagiroad,2,Handpump,Toilet,Uncovered,Boiled,Open Drain,0,204,Pabitra Dutta,38,F,,2025-09-11,0,0,Partial,0,0,0,0,0
+AS-03-05-0005,Sushil Bora,Nagaon,Haibargaon,5,Pond,Toilet,Covered,None,Open Drain,0,205,Pabitra Nath,49,M,,2025-09-15,0,0,Partial,1,0,0,0,0
+AS-14-03-0004,Ranjit Sharma,Morigaon,Laharighat,3,Handpump,Open,Covered,Filtered,Open Drain,1,206,Shanta Devi,28,M,,2025-08-31,0,0,None,0,1,0,0,0
+AS-02-04-0002,Nayan Bora,Dibrugarh,Tinisukia Gaon,4,River,Open,Covered,None,Community Pit,0,207,Malati Bora,9,F,,2025-08-01,1,0,Up-to-date,1,1,0,1,0
+AS-13-02-0001,Rina Dey,Dhubri,Gauripur,2,Tap,Open,Covered,Chlorinated,Septic Tank,0,208,Kamal Rajkhowa,17,F,,2025-08-14,1,0,Up-to-date,0,1,0,1,0
+AS-10-05-0006,Anjana Deka,Karimganj,Barkhola,5,Well,Toilet,Covered,Filtered,Community Pit,0,209,Anju Devi,68,F,"abdominal cramps, severe dehydration",2025-08-02,0,0,Unknown,1,0,2,0,1
+AS-15-05-0006,Sangeeta Nath,Hailakandi,Haflong,5,River,Open,Covered,Filtered,Open Drain,0,210,Shanta Borah,24,F,"nausea, vomiting, watery diarrhea",2025-09-07,0,0,Partial,1,1,3,0,1
+AS-03-01-0003,Sunil Chakraborty,Nagaon,Dighalipukhuri,1,Handpump,Toilet,Covered,Filtered,Open Drain,1,211,Sunil Chakraborty,89,F,,2025-08-01,0,0,Up-to-date,0,0,0,0,0
+AS-05-04-0005,Bhuban Barua,Sivasagar,Rangajan,4,Handpump,Community,Covered,Filtered,Open Drain,0,212,Bhuban Barua,4,M,,2025-09-22,0,0,Partial,0,0,0,0,0
+AS-05-03-0002,Amitabh Pegu,Sivasagar,Gogamukh,3,Well,Toilet,Uncovered,Boiled,Community Pit,0,213,Mrinmoyee Boro,31,M,,2025-09-12,0,1,None,1,0,0,1,0
+AS-11-02-0007,Bibhash Borah,Sonitpur,Gohpur,2,Tap,Community,Uncovered,Filtered,Septic Tank,1,214,Kamal Phukan,57,M,"bloody diarrhea, vomiting",2025-08-23,0,0,Partial,0,0,2,0,1
+AS-05-03-0003,Madan Deka,Sivasagar,Gogamukh,3,Tap,Open,Covered,Boiled,Burning,0,215,Mitali Gogoi,63,F,"severe dehydration, watery diarrhea",2025-09-21,0,0,None,0,1,2,0,1
+AS-10-03-0005,Niranjan Sharma,Karimganj,Patharkandi,3,Handpump,No facility,Uncovered,Boiled,Open Drain,0,216,Mrinmoyee Medhi,57,M,,2025-08-25,0,0,Up-to-date,0,1,0,0,0
+AS-01-01-0003,Madhuri Sarma,Kamrup,Borbari,1,Handpump,Toilet,Covered,Filtered,Septic Tank,0,217,Raju Saikia,19,M,,2025-08-13,1,1,Up-to-date,0,0,0,1,0
+AS-05-02-0003,Bibhash Rajkhowa,Sivasagar,Amguri,2,Tap,No facility,Covered,Filtered,Septic Tank,0,218,Dipak Borah,63,M,,2025-08-10,0,0,None,0,1,0,0,0
+AS-06-05-0004,Kalpana Barua,Golaghat,Dergaon,5,Tap,Open,Uncovered,Filtered,Open Drain,0,219,Soma Barman,12,M,,2025-08-29,0,1,Up-to-date,0,1,0,1,0
+AS-13-04-0003,Niranjan Sharma,Dhubri,Golakganj,4,Tap,Open,Uncovered,Boiled,Septic Tank,1,220,Jogen Chakraborty,84,F,"abdominal cramps, bloody diarrhea",2025-09-07,0,0,Unknown,0,1,2,0,1
+AS-03-02-0001,Amitabh Chetia,Nagaon,Samaguri,2,Well,Toilet,Covered,Filtered,Septic Tank,0,221,Amitabh Chetia,61,F,bloody diarrhea,2025-09-27,0,0,Partial,1,0,1,0,1
+AS-05-05-0006,Kamalika Hazarika,Sivasagar,Sivasagar Town,5,Well,Community,Covered,None,Septic Tank,1,222,Bhaskar Sharma,65,M,,2025-08-24,0,0,Partial,1,0,0,0,0
+AS-01-02-0003,Bhaskar Borah,Kamrup,Guwahati North,2,Tap,Toilet,Covered,Boiled,Open Drain,0,223,Pradip Saikia,90,F,,2025-08-15,0,0,Unknown,0,0,0,0,0
+AS-14-02-0005,Ranjit Gogoi,Morigaon,Jagiroad,2,Handpump,Community,Uncovered,None,Community Pit,1,224,Soma Pegu,22,F,,2025-09-18,1,0,Up-to-date,0,0,0,1,0
+AS-07-05-0002,Sunil Sarma,Barpeta,Bhawanipur,5,Pond,Community,Covered,Chlorinated,Community Pit,0,225,Madan Pegu,43,F,abdominal cramps,2025-09-19,0,0,Partial,1,0,1,0,0
+AS-04-04-0001,Bhuban Chakraborty,Jorhat,Dergaon,4,Well,Community,Uncovered,Boiled,Open Drain,0,226,Bibhash Deka,23,M,,2025-08-08,1,0,None,1,0,0,1,0
+AS-05-04-0006,Manju Gogoi,Sivasagar,Rangajan,4,Handpump,Toilet,Covered,None,Septic Tank,0,227,Ranjit Kalita,13,F,,2025-09-03,1,0,Unknown,0,0,0,1,0
+AS-11-03-0004,Shanta Sharma,Sonitpur,Bhuragaon,3,Well,Toilet,Covered,None,Septic Tank,0,228,Pabitra Deka,59,M,watery diarrhea,2025-08-05,0,0,Partial,1,0,1,0,1
+AS-04-01-0004,Kalyani Devi,Jorhat,Titabor,1,Tap,Toilet,Covered,Chlorinated,Community Pit,0,229,Bhuban Hazarika,54,M,,2025-08-12,0,0,None,0,0,0,0,0
+AS-07-01-0004,Indira Saikia,Barpeta,Barpeta Road,1,Well,Toilet,Uncovered,Boiled,Septic Tank,1,230,Jogen Pegu,30,F,"fever, nausea",2025-09-20,0,0,Up-to-date,1,0,2,0,0
+AS-15-05-0007,Madan Talukdar,Hailakandi,Haflong,5,River,Open,Covered,Filtered,Open Drain,0,231,Niranjan Hazarika,60,F,,2025-09-17,0,0,Up-to-date,1,1,0,0,0
+AS-15-01-0002,Joya Pegu,Hailakandi,Hailakandi Town,1,Handpump,Community,Uncovered,Boiled,Septic Tank,0,232,Joya Pegu,17,F,"fever, headache",2025-09-09,0,0,None,0,0,2,0,0
+AS-03-01-0004,Lalita Nath,Nagaon,Dighalipukhuri,1,Well,Toilet,Covered,None,Community Pit,1,233,Rupam Boro,86,M,,2025-08-02,0,0,Up-to-date,1,0,0,0,0
+AS-08-04-0005,Sushil Dey,Nalbari,Moriya,4,Handpump,Toilet,Uncovered,Boiled,Open Drain,0,234,Lalita Pathak,71,F,,2025-08-16,0,1,Up-to-date,0,0,0,1,0
+AS-06-03-0005,Purnima Barman,Golaghat,Amritpur,3,River,Open,Uncovered,Chlorinated,Burning,0,235,Kabita Das,56,F,,2025-09-23,0,0,Up-to-date,1,1,0,0,0
+AS-12-05-0003,Joya Bora,Lakhimpur,Ghilamara,5,Well,Toilet,Uncovered,Boiled,Community Pit,0,236,Anjana Bora,60,M,"nausea, vomiting",2025-09-17,1,0,Partial,1,0,2,1,1
+AS-01-05-0002,Kalyani Pegu,Kamrup,Hajo,5,Handpump,Toilet,Covered,None,Open Drain,1,237,Kalyani Pegu,17,F,,2025-08-06,1,1,None,0,0,0,1,0
+AS-09-05-0006,Pranjal Borah,Cachar,Hailakandi Town,5,Handpump,Open,Covered,None,Community Pit,1,238,Rohit Saikia,50,M,nausea,2025-09-15,0,0,None,0,1,1,0,0
+AS-03-02-0002,Rupali Bora,Nagaon,Samaguri,2,Pond,Toilet,Covered,None,Septic Tank,0,239,Rupali Bora,67,F,,2025-08-08,0,0,None,1,0,0,0,0
+AS-03-01-0005,Gopal Chakraborty,Nagaon,Dighalipukhuri,1,River,No facility,Uncovered,Filtered,Community Pit,0,240,Gopal Chakraborty,54,M,,2025-09-10,0,0,Up-to-date,1,1,0,0,0
+AS-15-02-0003,Maya Phukan,Hailakandi,Katlicherra,2,Well,Toilet,Covered,Filtered,Community Pit,0,241,Madan Chetia,76,M,,2025-09-24,0,0,Partial,1,0,0,0,0
+AS-14-03-0005,Indira Devi,Morigaon,Laharighat,3,Well,Community,Uncovered,None,Community Pit,1,242,Soma Pegu,35,F,abdominal cramps,2025-09-25,0,0,Up-to-date,1,0,1,0,0
+AS-06-02-0003,Indira Sharma,Golaghat,Sarupathar,2,Handpump,Community,Uncovered,Boiled,Open Drain,0,243,Dipak Saikia,56,M,"vomiting, watery diarrhea",2025-09-08,0,0,Up-to-date,0,0,2,0,1
+AS-08-01-0006,Dipak Chetia,Nalbari,Nalbari Town,1,Well,Toilet,Uncovered,Boiled,Burning,0,244,Pranjal Dutta,11,M,,2025-08-21,1,0,Up-to-date,1,0,0,1,0
+AS-08-03-0003,Pabitra Boro,Nalbari,Banekuchi,3,Well,Toilet,Covered,Boiled,Open Drain,0,245,Pabitra Chetia,25,F,nausea,2025-09-18,0,0,Partial,1,0,1,0,0
+AS-08-04-0006,Rupam Sarma,Nalbari,Moriya,4,Handpump,Toilet,Covered,Chlorinated,Community Pit,0,246,Rina Medhi,79,M,"fever, vomiting, watery diarrhea",2025-09-19,0,0,Partial,0,0,3,0,1
+AS-02-05-0004,Nayan Gogoi,Dibrugarh,Lakwa,5,Handpump,Open,Covered,Chlorinated,Open Drain,0,247,Pradip Rajkhowa,72,M,"abdominal cramps, headache, nausea",2025-09-07,0,0,None,0,1,3,0,0
+AS-07-05-0003,Bhaskar Dey,Barpeta,Bhawanipur,5,Tap,Toilet,Covered,Chlorinated,Septic Tank,0,248,Sushil Sarma,73,M,nausea,2025-09-26,0,0,Up-to-date,0,0,1,0,0
+AS-14-04-0004,Jogen Dey,Morigaon,Mayong,4,Handpump,Toilet,Covered,Filtered,Community Pit,0,249,Bibhash Roy,19,M,,2025-08-20,1,0,Up-to-date,0,0,0,1,0
+AS-02-04-0003,Madan Dutta,Dibrugarh,Tinisukia Gaon,4,Well,Community,Covered,Boiled,Burning,1,250,Kalpana Nath,74,M,"fever, headache",2025-08-18,0,0,None,1,0,2,0,0
+AS-05-05-0007,Rupali Pathak,Sivasagar,Sivasagar Town,5,Well,Toilet,Covered,Chlorinated,Community Pit,1,251,Rupali Pathak,75,F,watery diarrhea,2025-09-18,0,0,Up-to-date,1,0,1,0,1
+AS-15-04-0004,Pabitra Barua,Hailakandi,Aunai,4,River,Toilet,Covered,Boiled,Community Pit,1,252,Namita Borah,74,F,,2025-08-06,0,0,Up-to-date,1,0,0,0,0
+AS-10-01-0003,Chandana Talukdar,Karimganj,Karimganj Town,1,Well,Community,Covered,Boiled,Open Drain,0,253,Deepak Deka,45,M,watery diarrhea,2025-08-18,0,0,None,1,0,1,0,1
+AS-06-04-0004,Ranjit Dey,Golaghat,Bokul,4,Handpump,No facility,Uncovered,Boiled,Community Pit,1,254,Manju Sarma,48,M,,2025-09-17,0,0,Up-to-date,0,1,0,0,0
+AS-15-02-0004,Niranjan Sarma,Hailakandi,Katlicherra,2,River,Open,Covered,Boiled,Open Drain,0,255,Namita Rajkhowa,13,F,"fever, jaundice, nausea, vomiting",2025-08-17,1,0,Partial,1,1,4,1,1
+AS-11-04-0004,Kalyani Gogoi,Sonitpur,Behali,4,Well,Community,Uncovered,Boiled,Community Pit,1,256,Manju Chetia,66,M,"bloody diarrhea, watery diarrhea",2025-08-21,0,0,Unknown,1,0,2,0,1
+AS-12-04-0005,Rupali Chakraborty,Lakhimpur,Narayanpur,4,Tap,Community,Covered,Filtered,Community Pit,1,257,Manju Dey,1,M,,2025-08-10,0,0,Unknown,0,0,0,0,0
+AS-15-04-0005,Malati Sarma,Hailakandi,Aunai,4,Handpump,Toilet,Covered,Boiled,Community Pit,0,258,Nayan Pegu,10,M,"abdominal cramps, bloody diarrhea",2025-09-20,0,0,None,0,0,2,0,1
+AS-14-04-0005,Bimal Boro,Morigaon,Mayong,4,Pond,Toilet,Uncovered,Boiled,Community Pit,0,259,Mrinmoyee Chetia,66,F,,2025-08-07,0,0,Up-to-date,1,0,0,0,0
+AS-08-04-0007,Indira Barman,Nalbari,Moriya,4,Handpump,Community,Covered,Filtered,Community Pit,1,260,Indira Hazarika,15,F,,2025-08-21,0,0,Up-to-date,0,0,0,0,0
+AS-04-01-0005,Pradip Saikia,Jorhat,Titabor,1,Well,Community,Covered,Filtered,Community Pit,0,261,Sushil Sharma,50,F,"abdominal cramps, headache, loss of appetite",2025-09-23,0,0,Partial,1,0,3,0,0
+AS-15-04-0006,Kamal Devi,Hailakandi,Aunai,4,Handpump,Open,Uncovered,None,Septic Tank,0,262,Sunil Kalita,78,F,"abdominal cramps, fever",2025-08-04,0,0,Up-to-date,0,1,2,0,0
+AS-08-05-0002,Joya Talukdar,Nalbari,Bhomoraguri,5,Tap,No facility,Covered,None,Open Drain,1,263,Malati Rajkhowa,8,F,,2025-08-31,0,0,None,0,1,0,0,0
+AS-05-03-0004,Rupam Deka,Sivasagar,Gogamukh,3,Handpump,Open,Covered,Boiled,Open Drain,1,264,Kamal Kalita,84,F,,2025-08-29,0,0,Up-to-date,0,1,0,0,0
+AS-12-05-0004,Gopal Gogoi,Lakhimpur,Ghilamara,5,Well,Open,Uncovered,Filtered,Community Pit,1,265,Rina Barman,27,F,,2025-09-10,0,0,None,1,1,0,0,0
+AS-15-02-0005,Rupali Phukan,Hailakandi,Katlicherra,2,River,Toilet,Covered,Boiled,Open Drain,1,266,Soma Gogoi,88,M,,2025-09-09,1,0,Partial,1,0,0,1,0
+AS-05-02-0004,Hemanta Medhi,Sivasagar,Amguri,2,Handpump,Open,Covered,Boiled,Open Drain,1,267,Hemanta Medhi,19,F,,2025-08-01,1,0,None,0,1,0,1,0
+AS-14-05-0005,Rupali Gogoi,Morigaon,Bhuragaon,5,Handpump,Toilet,Covered,Chlorinated,Community Pit,1,268,Anita Chetia,15,F,,2025-08-10,1,0,None,0,0,0,1,0
+AS-15-04-0007,Pabitra Nath,Hailakandi,Aunai,4,River,Open,Covered,Filtered,Community Pit,0,269,Kabita Pathak,1,M,,2025-09-25,0,1,Up-to-date,1,1,0,1,0
+AS-08-04-0008,Purnima Phukan,Nalbari,Moriya,4,Handpump,No facility,Covered,Boiled,Community Pit,0,270,Lalita Deka,1,F,,2025-08-23,0,0,Partial,0,1,0,0,0
+AS-08-03-0004,Mitali Saikia,Nalbari,Banekuchi,3,Handpump,No facility,Uncovered,None,Open Drain,0,271,Rohit Borah,67,F,,2025-09-05,0,0,Up-to-date,0,1,0,0,0
+AS-04-01-0006,Sunil Chakraborty,Jorhat,Titabor,1,River,Community,Covered,None,Burning,0,272,Lalita Chakraborty,60,M,"nausea, vomiting, watery diarrhea",2025-09-27,0,0,Up-to-date,1,0,3,0,1
+AS-14-04-0006,Rekha Sharma,Morigaon,Mayong,4,Tap,Toilet,Covered,Filtered,Open Drain,1,273,Anju Dey,38,F,watery diarrhea,2025-08-11,1,0,Up-to-date,0,0,1,1,1
+AS-11-03-0005,Rupali Medhi,Sonitpur,Bhuragaon,3,Tap,Toilet,Uncovered,Filtered,Community Pit,0,274,Rupali Nath,12,F,"nausea, severe dehydration, watery diarrhea",2025-08-18,1,0,Up-to-date,0,0,3,1,1
+AS-02-02-0004,Niranjan Sharma,Dibrugarh,Chabua,2,Tap,Toilet,Covered,Boiled,Open Drain,1,275,Anju Roy,12,M,,2025-09-11,1,0,Up-to-date,0,0,0,1,0
+AS-10-05-0007,Bhuban Chakraborty,Karimganj,Barkhola,5,Well,Toilet,Covered,Boiled,Open Drain,0,276,Joya Talukdar,57,F,jaundice,2025-08-14,1,0,Up-to-date,1,0,1,1,1
+AS-12-01-0003,Manju Medhi,Lakhimpur,North Lakhimpur,1,Tap,No facility,Covered,Boiled,Open Drain,1,277,Hitesh Devi,22,F,,2025-09-20,0,0,Unknown,0,1,0,0,0
+AS-02-05-0005,Niranjan Das,Dibrugarh,Lakwa,5,Well,No facility,Covered,Boiled,Burning,1,278,Sunil Barua,31,F,fever,2025-09-05,0,0,Unknown,1,1,1,0,0
+AS-12-01-0004,Joya Nath,Lakhimpur,North Lakhimpur,1,Handpump,Toilet,Covered,Chlorinated,Open Drain,0,279,Malati Sharma,8,F,,2025-09-01,1,0,Up-to-date,0,0,0,1,0
+AS-11-05-0004,Madan Pathak,Sonitpur,Bamungaon,5,River,Toilet,Covered,Boiled,Septic Tank,0,280,Niranjan Deka,81,F,,2025-09-13,0,0,Partial,1,0,0,0,0
+AS-10-01-0004,Bibhash Saikia,Karimganj,Karimganj Town,1,Tap,Community,Uncovered,None,Open Drain,0,281,Bibhash Saikia,22,F,"abdominal cramps, bloody diarrhea, fever, jaundice",2025-09-02,1,0,Up-to-date,0,0,4,1,1
+AS-07-02-0004,Pabitra Sharma,Barpeta,Pathsala,2,Handpump,Toilet,Uncovered,Boiled,Open Drain,1,282,Madhuri Das,24,M,nausea,2025-08-09,0,0,None,0,0,1,0,0
+AS-10-01-0005,Kalyani Deka,Karimganj,Karimganj Town,1,Tap,Toilet,Covered,None,Septic Tank,0,283,Rupali Dutta,16,F,,2025-08-30,0,0,Partial,0,0,0,0,0
+AS-07-03-0004,Sunil Chakraborty,Barpeta,Chenga,3,Handpump,Open,Covered,Filtered,Open Drain,1,284,Chandana Medhi,49,F,,2025-08-06,0,0,None,0,1,0,0,0
+AS-05-03-0005,Madhuri Pegu,Sivasagar,Gogamukh,3,Handpump,Open,Covered,Filtered,Open Drain,0,285,Madhuri Pegu,9,M,"fever, severe dehydration",2025-09-20,1,0,None,0,1,2,1,1
+AS-14-03-0006,Mitali Chakraborty,Morigaon,Laharighat,3,Tap,No facility,Covered,Boiled,Open Drain,0,286,Anjana Phukan,77,F,,2025-09-15,0,1,Up-to-date,0,1,0,1,0
+AS-14-01-0002,Maya Dutta,Morigaon,Morigaon Town,1,Pond,Toilet,Covered,Filtered,Community Pit,1,287,Hitesh Sharma,40,F,,2025-08-01,0,0,Up-to-date,1,0,0,0,0
+AS-13-01-0005,Rupam Nath,Dhubri,Dhubri Town,1,Handpump,Open,Covered,Boiled,Septic Tank,0,288,Manju Sharma,73,M,,2025-08-11,0,1,Up-to-date,0,1,0,1,0
+AS-06-02-0004,Joya Borah,Golaghat,Sarupathar,2,Tap,Toilet,Covered,Boiled,Community Pit,0,289,Deepak Borah,76,M,,2025-09-16,1,1,Up-to-date,0,0,0,1,0
+AS-06-05-0005,Sangeeta Chakraborty,Golaghat,Dergaon,5,Well,Toilet,Covered,Filtered,Burning,1,290,Rupali Chakraborty,80,F,,2025-08-10,0,0,Partial,1,0,0,0,0
+AS-04-05-0001,Kamalika Barman,Jorhat,Charaideo,5,Handpump,No facility,Uncovered,Filtered,Community Pit,0,291,Anita Saikia,77,F,,2025-09-24,0,0,Up-to-date,0,1,0,0,0
+AS-12-02-0003,Kalpana Saikia,Lakhimpur,Bihpuria,2,Well,Toilet,Covered,Filtered,Community Pit,1,292,Rekha Sharma,90,F,,2025-08-30,0,0,Partial,1,0,0,0,0
+AS-09-04-0003,Dipak Dey,Cachar,Katigorah,4,River,Toilet,Covered,None,Open Drain,0,293,Lalita Rajkhowa,55,F,"abdominal cramps, fever, jaundice, severe dehydration, vomiting",2025-08-19,0,0,Unknown,1,0,5,0,1
+AS-09-02-0004,Anita Sharma,Cachar,Lakhipur,2,Handpump,Toilet,Covered,None,Community Pit,0,294,Malati Gogoi,13,F,"abdominal cramps, bloody diarrhea, fever, headache",2025-08-05,1,0,Up-to-date,0,0,4,1,1
+AS-10-03-0006,Kalyani Chetia,Karimganj,Patharkandi,3,Well,Open,Covered,None,Community Pit,1,295,Kalyani Kalita,20,F,"fever, vomiting",2025-09-11,0,1,Up-to-date,1,1,2,1,1
+AS-05-03-0006,Anjana Phukan,Sivasagar,Gogamukh,3,Well,Toilet,Covered,Boiled,Open Drain,0,296,Gopal Chakraborty,56,M,,2025-08-13,0,0,Partial,1,0,0,0,0
+AS-14-02-0006,Kamalika Borah,Morigaon,Jagiroad,2,Well,Community,Covered,Filtered,Open Drain,1,297,Pabitra Saikia,71,M,abdominal cramps,2025-08-24,0,0,None,1,0,1,0,0
+AS-02-04-0004,Bimal Barua,Dibrugarh,Tinisukia Gaon,4,Well,Toilet,Uncovered,None,Open Drain,1,298,Rekha Roy,7,F,jaundice,2025-08-04,1,0,Up-to-date,1,0,1,1,1
+AS-10-04-0005,Kamalika Pegu,Karimganj,Hasanpur,4,Pond,Toilet,Uncovered,None,Open Drain,1,299,Purnima Hazarika,87,F,,2025-09-06,0,0,Up-to-date,1,0,0,0,0
+AS-02-02-0005,Namita Chakraborty,Dibrugarh,Chabua,2,Well,Open,Covered,Boiled,Community Pit,1,300,Joya Phukan,73,M,,2025-08-12,1,0,None,1,1,0,1,0
+AS-02-01-0005,Sunil Medhi,Dibrugarh,Nalapara,1,Well,Toilet,Uncovered,Filtered,Open Drain,1,301,Pranjal Chetia,19,M,"headache, nausea, vomiting",2025-09-15,0,0,Unknown,1,0,3,0,1
+AS-03-01-0006,Madan Nath,Nagaon,Dighalipukhuri,1,River,Toilet,Covered,Chlorinated,Community Pit,1,302,Niranjan Saikia,77,M,,2025-08-09,0,0,Partial,1,0,0,0,0
+AS-15-05-0008,Ranjit Roy,Hailakandi,Haflong,5,Handpump,Toilet,Covered,Filtered,Open Drain,1,303,Mrinmoyee Gogoi,19,F,,2025-08-04,1,0,Unknown,0,0,0,1,0
+AS-06-01-0004,Niranjan Dutta,Golaghat,Golaghat Town,1,River,Toilet,Uncovered,Boiled,Septic Tank,0,304,Raju Deka,56,M,,2025-09-07,0,0,Partial,1,0,0,0,0
+AS-10-04-0006,Bibhash Chetia,Karimganj,Hasanpur,4,Pond,Toilet,Covered,Filtered,Community Pit,0,305,Madan Barua,5,F,,2025-08-14,1,0,None,1,0,0,1,0
+AS-02-03-0006,Namita Roy,Dibrugarh,Dibrugarh Town,3,Tap,No facility,Covered,None,Open Drain,1,306,Manju Talukdar,80,F,,2025-08-24,0,0,Partial,0,1,0,0,0
+AS-09-05-0007,Jogen Rajkhowa,Cachar,Hailakandi Town,5,River,Toilet,Uncovered,Filtered,Community Pit,0,307,Mrinmoyee Sharma,38,F,fever,2025-08-01,0,0,Up-to-date,1,0,1,0,0
+AS-03-02-0003,Lalita Talukdar,Nagaon,Samaguri,2,Well,Open,Uncovered,Filtered,Open Drain,1,308,Indira Kalita,12,F,,2025-08-25,1,0,Up-to-date,1,1,0,1,0
+AS-03-05-0006,Maya Saikia,Nagaon,Haibargaon,5,Tap,Community,Covered,None,Open Drain,1,309,Kamal Saikia,28,M,,2025-09-04,0,0,Up-to-date,0,0,0,0,0
+AS-05-02-0005,Anita Sharma,Sivasagar,Amguri,2,River,Community,Uncovered,Boiled,Septic Tank,1,310,Rekha Borah,77,M,,2025-08-04,0,0,Up-to-date,1,0,0,0,0
+AS-02-01-0006,Kalyani Dey,Dibrugarh,Nalapara,1,Tap,Toilet,Uncovered,Filtered,Community Pit,1,311,Jogen Devi,74,M,"fever, nausea",2025-08-22,0,0,Up-to-date,0,0,2,0,0
+AS-12-05-0005,Bhuban Sharma,Lakhimpur,Ghilamara,5,Well,Toilet,Covered,None,Open Drain,1,312,Kamal Hazarika,11,F,,2025-08-13,1,0,Partial,1,0,0,1,0
+AS-05-03-0007,Manju Medhi,Sivasagar,Gogamukh,3,Tap,Toilet,Uncovered,Chlorinated,Community Pit,1,313,Mrinmoyee Gogoi,23,M,,2025-09-03,0,0,None,0,0,0,0,0
+AS-06-03-0006,Bibhash Nath,Golaghat,Amritpur,3,Well,Open,Covered,Chlorinated,Burning,0,314,Lalita Chakraborty,36,F,"abdominal cramps, fever, jaundice, watery diarrhea",2025-08-24,0,0,Up-to-date,1,1,4,0,1
+AS-10-04-0007,Shanta Kalita,Karimganj,Hasanpur,4,River,Open,Uncovered,None,Burning,1,315,Namita Chakraborty,73,F,,2025-09-26,0,0,None,1,1,0,0,0
+AS-13-04-0004,Purnima Kalita,Dhubri,Golakganj,4,Tap,Toilet,Covered,Filtered,Community Pit,1,316,Bimal Gogoi,48,M,,2025-09-29,0,0,Partial,0,0,0,0,0
+AS-09-03-0003,Bhaskar Saikia,Cachar,Dholai,3,Tap,No facility,Covered,Filtered,Open Drain,1,317,Kamal Borah,47,F,,2025-08-17,1,0,Up-to-date,0,1,0,1,0
+AS-02-01-0007,Pradip Gogoi,Dibrugarh,Nalapara,1,Handpump,Community,Covered,Filtered,Open Drain,0,318,Gopal Devi,82,F,,2025-09-01,1,0,Partial,0,0,0,1,0
+AS-03-04-0005,Shanta Hazarika,Nagaon,Hojai Town,4,River,Community,Covered,Boiled,Community Pit,1,319,Hemanta Hazarika,21,M,headache,2025-08-06,1,0,None,1,0,1,1,0
+AS-01-01-0004,Ranjit Medhi,Kamrup,Borbari,1,Handpump,Open,Uncovered,Filtered,Burning,0,320,Chandana Hazarika,23,F,,2025-09-19,0,0,Partial,0,1,0,0,0
+AS-09-04-0004,Ranjit Gogoi,Cachar,Katigorah,4,Tap,Open,Covered,Boiled,Community Pit,1,321,Rekha Sharma,88,M,,2025-09-12,0,0,Up-to-date,0,1,0,0,0
+AS-14-02-0007,Mitali Roy,Morigaon,Jagiroad,2,Well,Community,Covered,Filtered,Community Pit,1,322,Malati Hazarika,17,M,,2025-08-10,1,0,Up-to-date,1,0,0,1,0
+AS-04-04-0002,Bhaskar Saikia,Jorhat,Dergaon,4,River,Toilet,Covered,Boiled,Community Pit,1,323,Kalyani Nath,60,F,,2025-09-26,0,0,Up-to-date,1,0,0,0,0
+AS-14-02-0008,Bibhash Borah,Morigaon,Jagiroad,2,Tap,Toilet,Covered,Boiled,Open Drain,0,324,Bibhash Borah,46,F,,2025-08-07,0,0,Up-to-date,0,0,0,0,0
+AS-10-02-0004,Rohit Barua,Karimganj,Badarpur,2,Tap,Open,Uncovered,None,Septic Tank,0,325,Rohit Barua,10,F,,2025-09-25,1,1,Partial,0,1,0,1,0
+AS-02-01-0008,Bibhash Phukan,Dibrugarh,Nalapara,1,Tap,Open,Covered,None,Open Drain,0,326,Bibhash Dutta,53,F,,2025-09-05,0,0,None,0,1,0,0,0
+AS-10-02-0005,Shanta Pegu,Karimganj,Badarpur,2,Well,Toilet,Covered,None,Septic Tank,1,327,Nayan Kalita,67,F,,2025-08-12,1,0,Up-to-date,1,0,0,1,0
+AS-05-04-0007,Kamal Saikia,Sivasagar,Rangajan,4,Well,Community,Uncovered,None,Septic Tank,1,328,Soma Das,84,M,,2025-09-28,0,0,Up-to-date,1,0,0,0,0
+AS-01-03-0005,Pradip Dutta,Kamrup,Jalukbari,3,Tap,Open,Uncovered,None,Open Drain,0,329,Ranjit Roy,87,F,"bloody diarrhea, fever",2025-09-08,0,0,Up-to-date,0,1,2,0,1
+AS-01-05-0003,Malati Barua,Kamrup,Hajo,5,Handpump,Open,Uncovered,Filtered,Burning,1,330,Hitesh Hazarika,19,F,,2025-08-21,0,0,Partial,0,1,0,0,0
+AS-01-01-0005,Bhuban Pathak,Kamrup,Borbari,1,Handpump,Toilet,Covered,Boiled,Open Drain,1,331,Anita Kalita,19,F,"abdominal cramps, bloody diarrhea, jaundice, watery diarrhea",2025-09-30,1,1,Up-to-date,0,0,4,1,1
+AS-13-03-0001,Kamalika Dey,Dhubri,Bilasipara,3,River,Toilet,Uncovered,Boiled,Open Drain,1,332,Shanta Pegu,81,F,,2025-09-16,0,0,Up-to-date,1,0,0,0,0
+AS-15-02-0006,Bhuban Devi,Hailakandi,Katlicherra,2,Handpump,Open,Covered,Chlorinated,Community Pit,0,333,Shanta Barman,54,F,"severe dehydration, watery diarrhea",2025-08-24,0,0,Partial,0,1,2,0,1
+AS-05-05-0008,Pranjal Rajkhowa,Sivasagar,Sivasagar Town,5,River,No facility,Uncovered,Boiled,Burning,0,334,Deepak Dey,40,F,fever,2025-08-14,0,0,None,1,1,1,0,0
+AS-10-01-0006,Rupali Saikia,Karimganj,Karimganj Town,1,Tap,Community,Uncovered,Boiled,Burning,1,335,Kamal Gogoi,57,M,,2025-08-08,0,0,Up-to-date,0,0,0,0,0
+AS-01-03-0006,Bhaskar Gogoi,Kamrup,Jalukbari,3,River,Community,Uncovered,None,Open Drain,0,336,Bhaskar Gogoi,51,M,,2025-08-20,0,0,Unknown,1,0,0,0,0
+AS-11-01-0002,Namita Sarma,Sonitpur,Tezpur,1,Well,Toilet,Uncovered,Chlorinated,Open Drain,1,337,Shanta Gogoi,44,M,"jaundice, severe dehydration",2025-08-04,0,0,Partial,1,0,2,0,1
+AS-15-01-0003,Amitabh Kalita,Hailakandi,Hailakandi Town,1,Tap,Open,Covered,Filtered,Septic Tank,1,338,Amitabh Kalita,77,F,,2025-08-07,0,0,Up-to-date,0,1,0,0,0
+AS-06-03-0007,Sushil Hazarika,Golaghat,Amritpur,3,Handpump,Toilet,Covered,None,Community Pit,0,339,Ranjit Sarma,12,F,"abdominal cramps, headache, vomiting",2025-08-08,1,0,Up-to-date,0,0,3,1,1
+AS-02-03-0007,Bhaskar Kalita,Dibrugarh,Dibrugarh Town,3,Pond,Toilet,Covered,Chlorinated,Open Drain,0,340,Kamalika Bora,58,F,"jaundice, severe dehydration",2025-08-17,0,0,Up-to-date,1,0,2,0,1
+AS-12-01-0005,Lalita Sharma,Lakhimpur,North Lakhimpur,1,Tap,Toilet,Uncovered,None,Open Drain,1,341,Kamal Medhi,6,M,,2025-09-25,1,0,Up-to-date,0,0,0,1,0
+AS-08-01-0007,Amitabh Deka,Nalbari,Nalbari Town,1,Well,Toilet,Covered,None,Community Pit,0,342,Joya Barman,79,M,"abdominal cramps, fever, headache",2025-09-05,0,0,Up-to-date,1,0,3,0,0
+AS-08-02-0003,Joya Dey,Nalbari,Tihu,2,Well,Toilet,Covered,Boiled,Open Drain,0,343,Shanta Sarma,3,F,,2025-08-12,0,0,Up-to-date,1,0,0,0,0
+AS-05-01-0004,Raju Phukan,Sivasagar,Nazira,1,Well,Community,Uncovered,Chlorinated,Burning,0,344,Deepak Saikia,55,F,loss of appetite,2025-08-07,0,0,Up-to-date,1,0,1,0,0
+AS-14-02-0009,Niranjan Sharma,Morigaon,Jagiroad,2,Tap,Community,Covered,Filtered,Open Drain,1,345,Mitali Sarma,47,M,"bloody diarrhea, fever, nausea, watery diarrhea",2025-08-14,0,0,Up-to-date,0,0,4,0,1
+AS-08-03-0005,Gopal Chetia,Nalbari,Banekuchi,3,River,Community,Uncovered,Boiled,Community Pit,0,346,Gopal Chetia,84,F,"bloody diarrhea, severe dehydration",2025-08-01,0,0,Partial,1,0,2,0,1
+AS-15-02-0007,Kamalika Chetia,Hailakandi,Katlicherra,2,Handpump,Open,Uncovered,Chlorinated,Septic Tank,1,347,Bimal Bora,47,F,,2025-08-15,0,0,None,0,1,0,0,0
+AS-15-01-0004,Kamalika Medhi,Hailakandi,Hailakandi Town,1,River,Open,Covered,None,Burning,0,348,Mrinmoyee Das,26,M,"bloody diarrhea, watery diarrhea",2025-08-03,0,0,Partial,1,1,2,0,1
+AS-02-04-0005,Sunil Hazarika,Dibrugarh,Tinisukia Gaon,4,River,Community,Uncovered,None,Open Drain,1,349,Pranjal Borah,40,F,"nausea, vomiting, watery diarrhea",2025-08-02,1,0,Unknown,1,0,3,1,1
+AS-15-02-0008,Amitabh Barua,Hailakandi,Katlicherra,2,Tap,Toilet,Covered,None,Burning,1,350,Indira Das,54,M,,2025-08-23,0,0,Up-to-date,0,0,0,0,0
+AS-01-01-0006,Sunil Chakraborty,Kamrup,Borbari,1,Tap,Community,Covered,Filtered,Open Drain,1,351,Pranjal Sarma,65,F,jaundice,2025-09-18,0,0,Up-to-date,0,0,1,0,1
+AS-05-01-0005,Ranjit Saikia,Sivasagar,Nazira,1,Handpump,Community,Covered,Filtered,Community Pit,0,352,Bibhash Kalita,66,F,,2025-08-19,0,0,Up-to-date,0,0,0,0,0
+AS-10-04-0008,Anjana Sharma,Karimganj,Hasanpur,4,River,Community,Covered,Boiled,Open Drain,0,353,Amitabh Borah,84,M,,2025-08-29,0,0,Up-to-date,1,0,0,0,0
+AS-06-02-0005,Hemanta Barua,Golaghat,Sarupathar,2,Tap,Open,Covered,Filtered,Community Pit,0,354,Mrinmoyee Chakraborty,28,F,,2025-08-24,1,0,Up-to-date,0,1,0,1,0
+AS-04-04-0003,Madhuri Hazarika,Jorhat,Dergaon,4,Well,Open,Uncovered,None,Open Drain,1,355,Rupam Dutta,65,F,vomiting,2025-08-04,0,0,Up-to-date,1,1,1,0,1
+AS-10-05-0008,Rupam Bora,Karimganj,Barkhola,5,Well,Community,Uncovered,Filtered,Burning,0,356,Mitali Gogoi,53,M,,2025-08-06,0,0,Up-to-date,1,0,0,0,0
+AS-01-05-0004,Maya Dey,Kamrup,Hajo,5,Handpump,No facility,Covered,Boiled,Burning,0,357,Maya Dey,1,M,,2025-09-17,0,0,Up-to-date,0,1,0,0,0
+AS-04-04-0004,Anjana Chetia,Jorhat,Dergaon,4,Well,Toilet,Uncovered,Boiled,Burning,1,358,Chandana Saikia,59,F,fever,2025-08-17,1,0,Up-to-date,1,0,1,1,0
+AS-03-01-0007,Anju Nath,Nagaon,Dighalipukhuri,1,River,Community,Uncovered,Boiled,Open Drain,0,359,Rupali Bora,14,F,"fever, jaundice",2025-09-27,0,0,Up-to-date,1,0,2,0,1
+AS-05-01-0006,Soma Nath,Sivasagar,Nazira,1,Handpump,Toilet,Uncovered,Boiled,Open Drain,1,360,Madan Gogoi,70,F,vomiting,2025-09-26,0,0,Up-to-date,0,0,1,0,1
+AS-01-04-0004,Rina Gogoi,Kamrup,Mirza,4,Handpump,No facility,Uncovered,Boiled,Open Drain,1,361,Anita Talukdar,82,F,,2025-09-22,0,1,Partial,0,1,0,1,0
+AS-15-04-0008,Mitali Barua,Hailakandi,Aunai,4,Handpump,Open,Covered,Boiled,Open Drain,0,362,Joya Deka,71,M,,2025-09-12,0,1,Up-to-date,0,1,0,1,0
+AS-03-01-0008,Bimal Pegu,Nagaon,Dighalipukhuri,1,Tap,No facility,Uncovered,None,Open Drain,1,363,Anju Roy,60,F,"bloody diarrhea, fever, vomiting",2025-08-07,0,0,Partial,0,1,3,0,1
+AS-08-05-0003,Anjana Nath,Nalbari,Bhomoraguri,5,Tap,Toilet,Covered,Boiled,Community Pit,0,364,Nayan Roy,8,M,,2025-09-11,1,1,Partial,0,0,0,1,0
+AS-13-05-0003,Niranjan Kalita,Dhubri,Fakiragram,5,Tap,Toilet,Uncovered,Boiled,Septic Tank,0,365,Niranjan Das,65,F,,2025-09-23,0,0,None,0,0,0,0,0
+AS-09-02-0005,Soma Dutta,Cachar,Lakhipur,2,Handpump,Open,Uncovered,Filtered,Community Pit,1,366,Chandana Sharma,20,M,,2025-08-30,1,0,Up-to-date,0,1,0,1,0
+AS-07-02-0005,Anju Dutta,Barpeta,Pathsala,2,Tap,Toilet,Uncovered,None,Burning,0,367,Deepak Saikia,65,M,headache,2025-09-23,0,1,Partial,0,0,1,1,0
+AS-07-02-0006,Kalpana Chakraborty,Barpeta,Pathsala,2,River,Open,Covered,None,Septic Tank,1,368,Rupali Boro,90,F,,2025-08-11,0,0,Unknown,1,1,0,0,0
+AS-13-03-0002,Chandana Kalita,Dhubri,Bilasipara,3,Well,Community,Covered,Boiled,Burning,0,369,Manju Gogoi,90,F,bloody diarrhea,2025-09-04,0,0,Partial,1,0,1,0,1
+AS-05-04-0008,Kamalika Barman,Sivasagar,Rangajan,4,Handpump,Open,Covered,Boiled,Septic Tank,0,370,Pabitra Nath,17,M,,2025-09-06,0,0,Up-to-date,0,1,0,0,0
+AS-11-04-0005,Kabita Medhi,Sonitpur,Behali,4,River,Open,Covered,None,Open Drain,0,371,Mitali Dey,74,F,"bloody diarrhea, fever",2025-09-25,1,0,Up-to-date,1,1,2,1,1
+AS-04-01-0007,Bhaskar Sarma,Jorhat,Titabor,1,Tap,Toilet,Uncovered,Filtered,Septic Tank,0,372,Bhaskar Sarma,90,M,vomiting,2025-08-05,0,0,Up-to-date,0,0,1,0,1
+AS-15-05-0009,Chandana Nath,Hailakandi,Haflong,5,Tap,Toilet,Covered,Chlorinated,Burning,1,373,Bhaskar Talukdar,4,M,,2025-08-30,1,0,Up-to-date,0,0,0,1,0
+AS-12-02-0004,Purnima Boro,Lakhimpur,Bihpuria,2,Handpump,Toilet,Covered,Filtered,Community Pit,0,374,Raju Barua,24,M,"fever, loss of appetite",2025-09-01,0,1,Partial,0,0,2,1,0
+AS-04-05-0002,Raju Chetia,Jorhat,Charaideo,5,Well,Open,Covered,Filtered,Septic Tank,0,375,Anjana Nath,85,M,"severe dehydration, watery diarrhea",2025-08-23,0,0,Up-to-date,1,1,2,0,1
+AS-10-03-0007,Rohit Kalita,Karimganj,Patharkandi,3,River,Toilet,Uncovered,Boiled,Open Drain,1,376,Mrinmoyee Roy,86,M,"nausea, watery diarrhea",2025-09-28,0,0,None,1,0,2,0,1
+AS-06-03-0008,Namita Phukan,Golaghat,Amritpur,3,River,Community,Uncovered,None,Open Drain,1,377,Madan Bora,35,M,,2025-09-10,0,0,None,1,0,0,0,0
+AS-06-03-0009,Nayan Barua,Golaghat,Amritpur,3,Well,Toilet,Uncovered,Filtered,Septic Tank,0,378,Gopal Sharma,65,M,"abdominal cramps, jaundice",2025-08-05,1,0,Up-to-date,1,0,2,1,1
+AS-05-01-0007,Nayan Borah,Sivasagar,Nazira,1,Well,Toilet,Covered,Boiled,Septic Tank,1,379,Sunil Talukdar,62,F,,2025-08-01,0,0,Up-to-date,1,0,0,0,0
+AS-06-04-0005,Pranjal Nath,Golaghat,Bokul,4,Handpump,Toilet,Uncovered,Filtered,Open Drain,1,380,Pranjal Nath,46,M,"abdominal cramps, fever",2025-08-27,0,0,None,0,0,2,0,0
+AS-11-03-0006,Lalita Devi,Sonitpur,Bhuragaon,3,Well,Open,Covered,Filtered,Community Pit,0,381,Pranjal Sharma,87,M,,2025-08-16,0,0,Unknown,1,1,0,0,0
+AS-10-03-0008,Chandana Boro,Karimganj,Patharkandi,3,River,Toilet,Uncovered,None,Septic Tank,1,382,Kamal Medhi,28,F,,2025-08-11,0,0,Up-to-date,1,0,0,0,0
+AS-11-01-0003,Indira Chetia,Sonitpur,Tezpur,1,Handpump,No facility,Uncovered,Chlorinated,Open Drain,0,383,Rina Barua,88,M,,2025-09-04,0,0,Partial,0,1,0,0,0
+AS-06-01-0005,Deepak Barman,Golaghat,Golaghat Town,1,Tap,Community,Covered,Filtered,Septic Tank,0,384,Deepak Barman,28,F,,2025-08-09,0,0,Partial,0,0,0,0,0
+AS-05-01-0008,Anjana Das,Sivasagar,Nazira,1,River,Community,Covered,None,Septic Tank,0,385,Rupali Sharma,78,M,loss of appetite,2025-09-14,0,0,Up-to-date,1,0,1,0,0
+AS-11-03-0007,Purnima Saikia,Sonitpur,Bhuragaon,3,Tap,Community,Covered,Boiled,Burning,1,386,Kabita Barua,45,F,,2025-09-23,0,0,Unknown,0,0,0,0,0
+AS-09-05-0008,Bhaskar Dey,Cachar,Hailakandi Town,5,Tap,Open,Covered,None,Open Drain,1,387,Kamalika Sharma,12,F,,2025-08-05,1,0,Up-to-date,0,1,0,1,0
+AS-15-05-0010,Sangeeta Das,Hailakandi,Haflong,5,Tap,Toilet,Covered,Filtered,Septic Tank,0,388,Kalpana Pegu,80,M,jaundice,2025-08-14,0,0,None,0,0,1,0,1
+AS-06-02-0006,Bibhash Kalita,Golaghat,Sarupathar,2,Well,Open,Uncovered,Filtered,Community Pit,1,389,Chandana Sharma,37,M,,2025-08-14,0,0,Up-to-date,1,1,0,0,0
+AS-06-04-0006,Ranjit Phukan,Golaghat,Bokul,4,River,Open,Covered,Filtered,Open Drain,0,390,Mitali Sarma,7,F,,2025-09-02,1,0,Up-to-date,1,1,0,1,0
+AS-03-01-0009,Soma Das,Nagaon,Dighalipukhuri,1,Well,Community,Uncovered,Filtered,Burning,0,391,Rekha Devi,26,M,,2025-08-13,0,0,Partial,1,0,0,0,0
+AS-09-02-0006,Nayan Roy,Cachar,Lakhipur,2,Well,Toilet,Covered,Filtered,Community Pit,1,392,Nayan Roy,60,F,"abdominal cramps, bloody diarrhea, fever",2025-08-19,0,0,Up-to-date,1,0,3,0,1
+AS-09-05-0009,Joya Gogoi,Cachar,Hailakandi Town,5,Handpump,Toilet,Uncovered,Boiled,Community Pit,0,393,Pranjal Bora,61,M,,2025-09-05,0,0,Up-to-date,0,0,0,0,0
+AS-02-03-0008,Shanta Borah,Dibrugarh,Dibrugarh Town,3,Tap,Open,Covered,None,Open Drain,1,394,Shanta Borah,45,F,"fever, severe dehydration",2025-09-16,0,0,Up-to-date,0,1,2,0,1
+AS-04-02-0004,Manju Medhi,Jorhat,Majuli,2,Well,Toilet,Covered,None,Septic Tank,0,395,Lalita Rajkhowa,54,M,severe dehydration,2025-09-04,0,0,Up-to-date,1,0,1,0,1
+AS-07-02-0007,Niranjan Boro,Barpeta,Pathsala,2,Handpump,Toilet,Uncovered,Filtered,Open Drain,1,396,Bibhash Saikia,28,M,"abdominal cramps, vomiting, watery diarrhea",2025-08-10,0,0,Partial,0,0,3,0,1
+AS-15-01-0005,Amitabh Medhi,Hailakandi,Hailakandi Town,1,Tap,Community,Covered,None,Community Pit,1,397,Pabitra Sharma,76,F,,2025-09-26,0,0,Up-to-date,0,0,0,0,0
+AS-02-02-0006,Sunil Kalita,Dibrugarh,Chabua,2,River,Community,Covered,Chlorinated,Community Pit,0,398,Niranjan Saikia,86,F,fever,2025-09-02,0,0,Partial,1,0,1,0,0
+AS-08-01-0008,Madan Chetia,Nalbari,Nalbari Town,1,Handpump,Toilet,Uncovered,Chlorinated,Septic Tank,0,399,Kabita Pathak,43,M,,2025-09-21,0,0,Up-to-date,0,0,0,0,0
+AS-07-03-0005,Rekha Kalita,Barpeta,Chenga,3,Tap,Toilet,Uncovered,None,Community Pit,1,400,Bhuban Das,80,F,,2025-09-01,0,0,Up-to-date,0,0,0,0,0
+AS-13-03-0003,Amitabh Barua,Dhubri,Bilasipara,3,Well,Toilet,Covered,Filtered,Open Drain,1,401,Rupali Boro,74,F,abdominal cramps,2025-08-16,0,0,None,1,0,1,0,0
+AS-12-04-0006,Anjana Barman,Lakhimpur,Narayanpur,4,Tap,Open,Covered,Filtered,Burning,1,402,Hemanta Medhi,45,M,"severe dehydration, watery diarrhea",2025-08-05,1,0,Partial,0,1,2,1,1
+AS-14-01-0003,Kabita Bora,Morigaon,Morigaon Town,1,Tap,No facility,Covered,Filtered,Open Drain,1,403,Niranjan Saikia,25,M,abdominal cramps,2025-08-09,1,0,Up-to-date,0,1,1,1,0
+AS-04-01-0008,Malati Roy,Jorhat,Titabor,1,Pond,Toilet,Uncovered,Filtered,Community Pit,0,404,Anju Sarma,61,F,,2025-09-13,0,0,Unknown,1,0,0,0,0
+AS-03-02-0004,Raju Deka,Nagaon,Samaguri,2,Pond,Toilet,Covered,Filtered,Open Drain,0,405,Sushil Medhi,19,F,"abdominal cramps, headache, jaundice",2025-08-27,1,0,Up-to-date,1,0,3,1,1
+AS-02-01-0009,Hitesh Chakraborty,Dibrugarh,Nalapara,1,Well,No facility,Covered,Filtered,Community Pit,0,406,Nayan Rajkhowa,73,M,,2025-08-13,0,0,Up-to-date,1,1,0,0,0
+AS-02-03-0009,Lalita Barua,Dibrugarh,Dibrugarh Town,3,Handpump,Community,Covered,Chlorinated,Community Pit,0,407,Bhaskar Gogoi,32,F,,2025-08-19,0,0,Partial,0,0,0,0,0
+AS-11-05-0005,Malati Dutta,Sonitpur,Bamungaon,5,Handpump,Toilet,Covered,Boiled,Open Drain,0,408,Kabita Kalita,89,F,"bloody diarrhea, vomiting",2025-08-24,0,0,Up-to-date,0,0,2,0,1
+AS-10-04-0009,Anita Devi,Karimganj,Hasanpur,4,Handpump,Community,Uncovered,None,Open Drain,1,409,Madan Chakraborty,78,M,,2025-08-30,1,0,Up-to-date,0,0,0,1,0
+AS-08-04-0009,Purnima Dey,Nalbari,Moriya,4,River,Community,Uncovered,None,Open Drain,0,410,Dipak Devi,20,M,"abdominal cramps, jaundice, nausea",2025-08-14,0,0,Unknown,1,0,3,0,1
+AS-07-04-0002,Madhuri Pegu,Barpeta,Kalgachia,4,Tap,Toilet,Covered,None,Burning,1,411,Madhuri Pegu,39,F,,2025-09-02,1,0,Up-to-date,0,0,0,1,0
+AS-04-01-0009,Joya Saikia,Jorhat,Titabor,1,Tap,Toilet,Uncovered,None,Open Drain,0,412,Mrinmoyee Deka,17,F,,2025-09-10,0,0,Unknown,0,0,0,0,0
+AS-14-05-0006,Hitesh Pathak,Morigaon,Bhuragaon,5,River,Open,Covered,Filtered,Open Drain,0,413,Chandana Gogoi,72,F,"bloody diarrhea, fever, jaundice",2025-09-11,0,0,Up-to-date,1,1,3,0,1
+AS-05-02-0006,Deepak Gogoi,Sivasagar,Amguri,2,Handpump,Community,Covered,Filtered,Community Pit,0,414,Lalita Bora,82,M,,2025-08-12,0,0,Partial,0,0,0,0,0
+AS-11-05-0006,Soma Phukan,Sonitpur,Bamungaon,5,Pond,Toilet,Uncovered,None,Open Drain,1,415,Mrinmoyee Roy,47,F,,2025-08-15,0,0,Unknown,1,0,0,0,0
+AS-09-03-0004,Rupali Borah,Cachar,Dholai,3,Handpump,No facility,Uncovered,Boiled,Open Drain,1,416,Mitali Roy,36,M,"fever, severe dehydration, watery diarrhea",2025-08-02,0,0,Partial,0,1,3,0,1
+AS-10-02-0006,Joya Kalita,Karimganj,Badarpur,2,Pond,Toilet,Uncovered,Boiled,Open Drain,1,417,Mrinmoyee Hazarika,31,M,"nausea, vomiting",2025-08-09,0,0,Unknown,1,0,2,0,1
+AS-01-02-0004,Anjana Devi,Kamrup,Guwahati North,2,Well,Toilet,Uncovered,None,Septic Tank,1,418,Bimal Borah,37,F,,2025-09-24,0,1,Up-to-date,1,0,0,1,0
+AS-13-01-0006,Amitabh Barua,Dhubri,Dhubri Town,1,Handpump,Community,Uncovered,None,Open Drain,0,419,Kamal Medhi,13,M,"nausea, vomiting, watery diarrhea",2025-09-05,0,1,Up-to-date,0,0,3,1,1
+AS-03-01-0010,Rekha Rajkhowa,Nagaon,Dighalipukhuri,1,Well,Toilet,Covered,None,Burning,0,420,Rohit Phukan,39,F,"fever, nausea",2025-08-28,0,0,Up-to-date,1,0,2,0,0
+AS-06-02-0007,Namita Sharma,Golaghat,Sarupathar,2,Handpump,Toilet,Covered,Filtered,Septic Tank,0,421,Namita Sharma,10,M,"abdominal cramps, severe dehydration",2025-08-10,0,0,Unknown,0,0,2,0,1
+AS-08-04-0010,Niranjan Gogoi,Nalbari,Moriya,4,Handpump,Community,Covered,None,Open Drain,0,422,Niranjan Gogoi,24,F,,2025-09-21,0,0,Unknown,0,0,0,0,0
+AS-06-05-0006,Gopal Dutta,Golaghat,Dergaon,5,Tap,Toilet,Uncovered,Boiled,Open Drain,0,423,Deepak Gogoi,71,M,"fever, headache, watery diarrhea",2025-08-09,0,0,Up-to-date,0,0,3,0,1
+AS-03-02-0005,Namita Das,Nagaon,Samaguri,2,Well,Open,Covered,None,Open Drain,0,424,Namita Barua,35,M,,2025-08-10,0,0,None,1,1,0,0,0
+AS-08-03-0006,Maya Dey,Nalbari,Banekuchi,3,Tap,Community,Uncovered,None,Open Drain,0,425,Joya Sarma,66,M,,2025-09-14,0,0,Up-to-date,0,0,0,0,0
+AS-05-03-0008,Hemanta Gogoi,Sivasagar,Gogamukh,3,Handpump,Toilet,Covered,None,Community Pit,0,426,Pranjal Rajkhowa,25,M,,2025-09-27,0,0,Up-to-date,0,0,0,0,0
+AS-10-04-0010,Manju Sharma,Karimganj,Hasanpur,4,Handpump,Toilet,Covered,None,Community Pit,1,427,Mitali Saikia,76,M,"jaundice, nausea, vomiting",2025-09-28,0,0,Up-to-date,0,0,3,0,1
+AS-04-02-0005,Manju Pegu,Jorhat,Majuli,2,Pond,Toilet,Uncovered,Boiled,Community Pit,1,428,Mrinmoyee Borah,6,F,,2025-09-05,0,0,Partial,1,0,0,0,0
+AS-08-01-0009,Anita Dey,Nalbari,Nalbari Town,1,Tap,Toilet,Covered,None,Open Drain,0,429,Anju Saikia,22,F,,2025-09-17,1,0,Up-to-date,0,0,0,1,0
+AS-05-05-0009,Amitabh Barua,Sivasagar,Sivasagar Town,5,Well,Open,Uncovered,None,Open Drain,0,430,Sangeeta Rajkhowa,3,F,,2025-09-18,1,0,Up-to-date,1,1,0,1,0
+AS-06-01-0006,Joya Sharma,Golaghat,Golaghat Town,1,Tap,Toilet,Uncovered,Chlorinated,Septic Tank,0,431,Joya Pegu,63,F,"headache, jaundice, nausea",2025-09-22,0,0,Up-to-date,0,0,3,0,1
+AS-13-02-0002,Jogen Borah,Dhubri,Gauripur,2,Handpump,No facility,Covered,None,Open Drain,1,432,Jogen Borah,53,M,"nausea, vomiting",2025-08-22,0,0,Partial,0,1,2,0,1
+AS-10-03-0009,Madan Saikia,Karimganj,Patharkandi,3,Tap,Community,Covered,Boiled,Community Pit,1,433,Niranjan Borah,32,F,,2025-08-15,0,0,Unknown,0,0,0,0,0
+AS-01-01-0007,Bibhash Medhi,Kamrup,Borbari,1,Handpump,Toilet,Covered,Boiled,Burning,1,434,Kamalika Sarma,31,M,jaundice,2025-09-10,0,0,Partial,0,0,1,0,1
+AS-10-03-0010,Kamal Sharma,Karimganj,Patharkandi,3,Handpump,Toilet,Uncovered,Chlorinated,Community Pit,0,435,Bibhash Pathak,40,F,,2025-08-10,0,0,Up-to-date,0,0,0,0,0
+AS-03-02-0006,Bimal Sharma,Nagaon,Samaguri,2,Handpump,Open,Covered,Filtered,Community Pit,0,436,Lalita Chetia,51,F,abdominal cramps,2025-08-01,1,0,None,0,1,1,1,0
+AS-06-04-0007,Gopal Bora,Golaghat,Bokul,4,Tap,No facility,Uncovered,None,Septic Tank,1,437,Joya Das,20,F,,2025-08-13,1,0,None,0,1,0,1,0
+AS-15-01-0006,Ranjit Sarma,Hailakandi,Hailakandi Town,1,River,Toilet,Uncovered,Filtered,Septic Tank,0,438,Lalita Gogoi,18,M,severe dehydration,2025-08-22,0,0,Partial,1,0,1,0,1
+AS-01-01-0008,Soma Boro,Kamrup,Borbari,1,River,Community,Covered,Boiled,Open Drain,0,439,Madhuri Talukdar,73,M,watery diarrhea,2025-09-03,0,0,Partial,1,0,1,0,1
+AS-04-01-0010,Jogen Sharma,Jorhat,Titabor,1,Handpump,Toilet,Covered,Boiled,Septic Tank,1,440,Namita Sarma,5,F,"abdominal cramps, nausea",2025-08-17,1,0,Partial,0,0,2,1,0
+AS-08-01-0010,Nayan Rajkhowa,Nalbari,Nalbari Town,1,River,Open,Covered,Filtered,Open Drain,0,441,Maya Rajkhowa,33,F,,2025-09-16,0,0,Up-to-date,1,1,0,0,0
+AS-14-02-0010,Chandana Medhi,Morigaon,Jagiroad,2,Handpump,Toilet,Uncovered,Filtered,Community Pit,1,442,Chandana Medhi,31,F,severe dehydration,2025-08-04,0,0,Up-to-date,0,0,1,0,1
+AS-15-04-0009,Bhuban Devi,Hailakandi,Aunai,4,Tap,Toilet,Covered,None,Burning,1,443,Rohit Barua,63,F,fever,2025-08-06,0,1,Up-to-date,0,0,1,1,0
+AS-06-01-0007,Anita Borah,Golaghat,Golaghat Town,1,Well,Toilet,Covered,Filtered,Septic Tank,1,444,Rina Das,26,M,,2025-09-21,0,0,Partial,1,0,0,0,0
+AS-01-02-0005,Bimal Gogoi,Kamrup,Guwahati North,2,Tap,Toilet,Uncovered,None,Open Drain,0,445,Kalpana Dey,33,F,abdominal cramps,2025-08-24,0,0,Up-to-date,0,0,1,0,0
+AS-02-01-0010,Anita Roy,Dibrugarh,Nalapara,1,Tap,Open,Uncovered,Chlorinated,Open Drain,0,446,Anita Roy,25,F,,2025-08-14,0,0,Partial,0,1,0,0,0
+AS-13-01-0007,Kabita Borah,Dhubri,Dhubri Town,1,River,Toilet,Uncovered,None,Open Drain,0,447,Deepak Hazarika,35,M,"abdominal cramps, bloody diarrhea",2025-08-23,0,0,Partial,1,0,2,0,1
+AS-03-03-0005,Bibhash Saikia,Nagaon,Kaliabor,3,Handpump,Open,Uncovered,Boiled,Open Drain,1,448,Shanta Roy,47,M,,2025-09-14,0,0,Unknown,0,1,0,0,0
+AS-10-02-0007,Pranjal Medhi,Karimganj,Badarpur,2,Well,Open,Covered,Filtered,Open Drain,1,449,Madhuri Medhi,63,F,,2025-08-02,0,0,None,1,1,0,0,0
+AS-11-01-0004,Nayan Barman,Sonitpur,Tezpur,1,Well,Open,Covered,Filtered,Community Pit,1,450,Kamal Borah,79,M,,2025-08-11,0,0,Up-to-date,1,1,0,0,0
+AS-10-04-0011,Rupali Chetia,Karimganj,Hasanpur,4,Handpump,Toilet,Covered,Filtered,Burning,1,451,Bhaskar Phukan,56,M,"abdominal cramps, loss of appetite",2025-08-04,0,0,Partial,0,0,2,0,0
+AS-04-04-0005,Malati Nath,Jorhat,Dergaon,4,Well,Toilet,Covered,Filtered,Burning,0,452,Gopal Pathak,82,F,,2025-09-17,1,0,Up-to-date,1,0,0,1,0
+AS-03-03-0006,Gopal Devi,Nagaon,Kaliabor,3,Tap,Toilet,Covered,None,Septic Tank,1,453,Sushil Rajkhowa,10,M,,2025-08-05,0,0,Up-to-date,0,0,0,0,0
+AS-08-01-0011,Maya Pegu,Nalbari,Nalbari Town,1,Tap,Toilet,Uncovered,Boiled,Burning,0,454,Madhuri Gogoi,47,F,"abdominal cramps, fatigue, jaundice",2025-08-22,0,0,Up-to-date,0,0,3,0,1
+AS-09-05-0010,Bibhash Kalita,Cachar,Hailakandi Town,5,Tap,Toilet,Uncovered,None,Community Pit,0,455,Soma Deka,49,M,fever,2025-09-18,0,0,Unknown,0,0,1,0,0
+AS-03-03-0007,Raju Dutta,Nagaon,Kaliabor,3,Handpump,Community,Covered,Filtered,Open Drain,0,456,Kalyani Talukdar,19,M,,2025-08-10,1,0,Unknown,0,0,0,1,0
+AS-12-04-0007,Bhuban Sharma,Lakhimpur,Narayanpur,4,Tap,Toilet,Uncovered,Filtered,Community Pit,0,457,Kalyani Chakraborty,43,F,,2025-08-18,0,0,None,0,0,0,0,0
+AS-03-04-0006,Pabitra Borah,Nagaon,Hojai Town,4,River,Open,Covered,Filtered,Septic Tank,0,458,Madhuri Nath,46,F,"abdominal cramps, nausea, vomiting",2025-08-26,0,0,Up-to-date,1,1,3,0,1
+AS-13-02-0003,Sangeeta Medhi,Dhubri,Gauripur,2,Handpump,Toilet,Uncovered,None,Open Drain,1,459,Sangeeta Medhi,75,M,headache,2025-08-08,0,0,Up-to-date,0,0,1,0,0
+AS-09-02-0007,Mrinmoyee Nath,Cachar,Lakhipur,2,River,Toilet,Covered,Filtered,Burning,1,460,Nayan Dey,27,M,"abdominal cramps, fever, nausea",2025-08-07,0,0,Partial,1,0,3,0,0
+AS-15-03-0004,Bibhash Deka,Hailakandi,Lala,3,Well,Toilet,Covered,Filtered,Open Drain,0,461,Pradip Borah,18,F,"headache, jaundice",2025-09-30,0,0,Up-to-date,1,0,2,0,1
+AS-13-01-0008,Anju Pegu,Dhubri,Dhubri Town,1,Well,Open,Covered,Filtered,Community Pit,0,462,Anju Pegu,54,M,,2025-09-12,0,0,Up-to-date,1,1,0,0,0
+AS-04-03-0006,Kabita Sharma,Jorhat,Mariani,3,Handpump,Toilet,Uncovered,None,Open Drain,0,463,Anju Borah,13,M,"nausea, severe dehydration",2025-08-15,0,0,None,0,0,2,0,1
+AS-08-05-0004,Kalyani Borah,Nalbari,Bhomoraguri,5,Tap,No facility,Covered,Filtered,Community Pit,0,464,Bhuban Das,48,M,fever,2025-09-20,0,0,Unknown,0,1,1,0,0
+AS-06-05-0007,Joya Pathak,Golaghat,Dergaon,5,River,Open,Uncovered,Boiled,Community Pit,0,465,Kamal Borah,10,F,,2025-08-30,1,0,Partial,1,1,0,1,0
+AS-13-03-0004,Mitali Deka,Dhubri,Bilasipara,3,Handpump,Toilet,Uncovered,Boiled,Open Drain,0,466,Pranjal Devi,48,F,"nausea, vomiting, watery diarrhea",2025-08-25,0,0,Up-to-date,0,0,3,0,1
+AS-15-01-0007,Soma Dutta,Hailakandi,Hailakandi Town,1,Well,Toilet,Covered,Boiled,Community Pit,0,467,Anju Barua,47,M,,2025-09-21,0,0,Partial,1,0,0,0,0
+AS-11-03-0008,Anita Gogoi,Sonitpur,Bhuragaon,3,Tap,Toilet,Covered,None,Open Drain,0,468,Anjana Barua,14,F,,2025-09-13,1,0,Unknown,0,0,0,1,0
+AS-10-03-0011,Rohit Saikia,Karimganj,Patharkandi,3,Well,Toilet,Covered,None,Community Pit,1,469,Sunil Barua,60,F,"jaundice, nausea",2025-09-01,0,0,Up-to-date,1,0,2,0,1
+AS-09-01-0004,Kamal Borah,Cachar,Silchar,1,River,No facility,Covered,Boiled,Burning,1,470,Rohit Pathak,89,F,,2025-09-21,0,0,Up-to-date,1,1,0,0,0
+AS-06-03-0010,Dipak Kalita,Golaghat,Amritpur,3,River,No facility,Uncovered,Boiled,Septic Tank,0,471,Lalita Dutta,73,M,,2025-08-31,0,0,Up-to-date,1,1,0,0,0
+AS-03-03-0008,Niranjan Boro,Nagaon,Kaliabor,3,Handpump,No facility,Covered,None,Septic Tank,1,472,Bhaskar Borah,36,F,,2025-09-07,0,0,Up-to-date,0,1,0,0,0
+AS-08-03-0007,Sushil Hazarika,Nalbari,Banekuchi,3,Well,Community,Covered,None,Open Drain,1,473,Jogen Hazarika,26,M,"abdominal cramps, headache",2025-08-10,0,0,Up-to-date,1,0,2,0,0
+AS-03-01-0011,Rohit Kalita,Nagaon,Dighalipukhuri,1,River,Community,Covered,Filtered,Septic Tank,0,474,Rohit Rajkhowa,56,M,"abdominal cramps, jaundice, nausea",2025-09-13,0,0,Up-to-date,1,0,3,0,1
+AS-09-01-0005,Pabitra Das,Cachar,Silchar,1,Tap,Toilet,Uncovered,Filtered,Open Drain,1,475,Niranjan Dutta,54,F,,2025-08-11,0,0,Up-to-date,0,0,0,0,0
+AS-05-01-0009,Amitabh Borah,Sivasagar,Nazira,1,Handpump,Community,Covered,Filtered,Community Pit,0,476,Anjana Gogoi,74,F,,2025-09-15,0,0,Up-to-date,0,0,0,0,0
+AS-05-05-0010,Maya Boro,Sivasagar,Sivasagar Town,5,Tap,Open,Covered,None,Open Drain,0,477,Rupam Boro,51,M,"bloody diarrhea, fever",2025-09-12,1,1,Up-to-date,0,1,2,1,1
+AS-11-05-0007,Namita Pegu,Sonitpur,Bamungaon,5,Well,Toilet,Covered,None,Community Pit,1,478,Kamalika Barua,90,M,,2025-08-27,0,0,Partial,1,0,0,0,0
+AS-09-01-0006,Bimal Boro,Cachar,Silchar,1,Pond,Open,Covered,None,Septic Tank,0,479,Sangeeta Dutta,70,M,abdominal cramps,2025-08-23,0,0,Up-to-date,1,1,1,0,0
+AS-09-04-0005,Shanta Hazarika,Cachar,Katigorah,4,River,Open,Uncovered,Filtered,Open Drain,1,480,Bibhash Kalita,67,F,,2025-08-17,0,0,Partial,1,1,0,0,0
+AS-15-05-0011,Madhuri Pegu,Hailakandi,Haflong,5,Well,Community,Covered,Boiled,Septic Tank,0,481,Ranjit Boro,86,M,,2025-09-14,0,0,Partial,1,0,0,0,0
+AS-13-03-0005,Jogen Sarma,Dhubri,Bilasipara,3,Well,Open,Covered,None,Open Drain,1,482,Jogen Sarma,6,F,,2025-08-23,0,0,Up-to-date,1,1,0,0,0
+AS-01-04-0005,Rupam Borah,Kamrup,Mirza,4,Handpump,Toilet,Covered,Boiled,Community Pit,1,483,Malati Rajkhowa,58,M,,2025-09-19,0,1,None,0,0,0,1,0
+AS-15-01-0008,Rupali Das,Hailakandi,Hailakandi Town,1,Handpump,Open,Covered,Boiled,Open Drain,1,484,Madan Saikia,3,M,,2025-09-23,1,0,Up-to-date,0,1,0,1,0
+AS-01-01-0009,Nayan Sharma,Kamrup,Borbari,1,River,Toilet,Covered,Chlorinated,Open Drain,1,485,Rupali Sarma,16,M,"fever, watery diarrhea",2025-08-22,0,0,Up-to-date,1,0,2,0,1
+AS-10-02-0008,Kamal Chetia,Karimganj,Badarpur,2,Handpump,Toilet,Covered,Filtered,Community Pit,0,486,Kamal Chetia,67,M,"fever, watery diarrhea",2025-09-28,0,0,Up-to-date,0,0,2,0,1
+AS-02-02-0007,Kalpana Dutta,Dibrugarh,Chabua,2,Well,Toilet,Uncovered,Boiled,Open Drain,1,487,Mitali Dey,86,F,"abdominal cramps, bloody diarrhea, jaundice",2025-08-21,0,0,Partial,1,0,3,0,1
+AS-01-02-0006,Jogen Phukan,Kamrup,Guwahati North,2,Tap,Toilet,Covered,None,Open Drain,0,488,Deepak Talukdar,7,F,"fever, nausea",2025-08-31,1,0,Partial,0,0,2,1,0
+AS-07-01-0005,Purnima Deka,Barpeta,Barpeta Road,1,Tap,Toilet,Covered,None,Open Drain,0,489,Madhuri Nath,66,M,,2025-08-29,0,0,Up-to-date,0,0,0,0,0
+AS-13-05-0004,Pradip Devi,Dhubri,Fakiragram,5,Well,Toilet,Covered,Boiled,Open Drain,1,490,Anjana Barman,14,M,,2025-09-24,1,0,Up-to-date,1,0,0,1,0
+AS-09-01-0007,Malati Gogoi,Cachar,Silchar,1,River,Toilet,Covered,None,Septic Tank,1,491,Malati Chakraborty,9,F,,2025-09-05,1,0,None,1,0,0,1,0
+AS-03-03-0009,Kabita Sharma,Nagaon,Kaliabor,3,Well,Community,Uncovered,Filtered,Open Drain,0,492,Kamalika Saikia,39,F,,2025-08-27,0,0,Unknown,1,0,0,0,0
+AS-05-02-0007,Pabitra Talukdar,Sivasagar,Amguri,2,Tap,No facility,Covered,None,Open Drain,0,493,Kalpana Deka,90,M,"abdominal cramps, fever, headache, severe dehydration",2025-08-23,0,0,Up-to-date,0,1,4,0,1
+AS-03-05-0007,Namita Dutta,Nagaon,Haibargaon,5,Tap,Toilet,Covered,None,Burning,1,494,Sushil Pathak,20,F,"bloody diarrhea, headache, severe dehydration",2025-08-22,0,0,Partial,0,0,3,0,1
+AS-02-05-0006,Bhuban Chetia,Dibrugarh,Lakwa,5,Well,Open,Uncovered,Filtered,Septic Tank,1,495,Malati Sharma,55,M,"bloody diarrhea, nausea",2025-09-24,0,0,Up-to-date,1,1,2,0,1
+AS-15-04-0010,Hitesh Phukan,Hailakandi,Aunai,4,Tap,Toilet,Uncovered,Boiled,Open Drain,1,496,Hitesh Phukan,29,F,,2025-08-17,0,0,Up-to-date,0,0,0,0,0
+AS-08-03-0008,Rohit Sarma,Nalbari,Banekuchi,3,Handpump,Toilet,Covered,Boiled,Community Pit,0,497,Anjana Sharma,49,M,watery diarrhea,2025-08-11,0,0,Up-to-date,0,0,1,0,1
+AS-10-04-0012,Shanta Medhi,Karimganj,Hasanpur,4,River,Toilet,Uncovered,Chlorinated,Open Drain,1,498,Lalita Barua,50,M,,2025-09-01,0,0,Partial,1,0,0,0,0
+AS-11-04-0006,Kabita Devi,Sonitpur,Behali,4,Tap,No facility,Covered,Chlorinated,Community Pit,1,499,Kabita Devi,22,F,,2025-08-10,1,0,Up-to-date,0,1,0,1,0
+AS-11-05-0008,Pradip Borah,Sonitpur,Bamungaon,5,Tap,Toilet,Covered,Chlorinated,Open Drain,0,500,Pradip Deka,38,F,fever,2025-08-15,0,0,Up-to-date,0,0,1,0,0
+AS-01-04-0006,Lalita Borah,Kamrup,Mirza,4,Handpump,Community,Covered,Boiled,Community Pit,1,501,Anjana Phukan,15,M,,2025-09-12,0,0,Up-to-date,0,0,0,0,0
+AS-12-04-0008,Raju Chetia,Lakhimpur,Narayanpur,4,Tap,Community,Uncovered,Boiled,Open Drain,0,502,Joya Chakraborty,60,F,"abdominal cramps, nausea",2025-08-20,0,0,Up-to-date,0,0,2,0,0
+AS-12-04-0009,Shanta Chetia,Lakhimpur,Narayanpur,4,Tap,Open,Uncovered,None,Septic Tank,1,503,Rina Gogoi,31,M,,2025-09-16,0,0,Partial,0,1,0,0,0
+AS-14-03-0007,Jogen Nath,Morigaon,Laharighat,3,Tap,Toilet,Covered,None,Open Drain,1,504,Madan Dutta,30,F,,2025-09-03,0,0,Up-to-date,0,0,0,0,0
+AS-13-05-0005,Pabitra Dey,Dhubri,Fakiragram,5,Well,Community,Covered,None,Septic Tank,0,505,Shanta Sharma,28,F,,2025-08-12,0,0,Partial,1,0,0,0,0
+AS-08-02-0004,Anjana Medhi,Nalbari,Tihu,2,River,Community,Covered,Filtered,Open Drain,1,506,Maya Devi,11,M,"abdominal cramps, nausea",2025-09-11,0,0,None,1,0,2,0,0
+AS-08-05-0005,Deepak Phukan,Nalbari,Bhomoraguri,5,Tap,Community,Covered,Boiled,Community Pit,0,507,Deepak Phukan,37,M,"bloody diarrhea, headache",2025-09-11,0,0,Up-to-date,0,0,2,0,1
+AS-15-02-0009,Rupali Pathak,Hailakandi,Katlicherra,2,Handpump,Toilet,Covered,None,Open Drain,0,508,Dipak Hazarika,59,M,,2025-08-31,0,0,Unknown,0,0,0,0,0
+AS-15-02-0010,Kamal Nath,Hailakandi,Katlicherra,2,River,No facility,Covered,Boiled,Open Drain,1,509,Mrinmoyee Deka,81,F,,2025-08-14,0,0,Up-to-date,1,1,0,0,0
+AS-04-01-0011,Sunil Gogoi,Jorhat,Titabor,1,Handpump,Toilet,Covered,Filtered,Open Drain,1,510,Sunil Gogoi,81,M,,2025-09-29,0,0,Up-to-date,0,0,0,0,0
+AS-01-03-0007,Mitali Barman,Kamrup,Jalukbari,3,Tap,Toilet,Covered,Filtered,Community Pit,0,511,Dipak Sharma,78,F,,2025-08-01,0,1,Up-to-date,0,0,0,1,0
+AS-11-04-0007,Jogen Bora,Sonitpur,Behali,4,Well,Community,Covered,Filtered,Open Drain,0,512,Deepak Barman,42,M,,2025-08-10,1,0,Up-to-date,1,0,0,1,0
+AS-04-03-0007,Pranjal Roy,Jorhat,Mariani,3,River,No facility,Covered,None,Community Pit,0,513,Amitabh Hazarika,7,F,,2025-08-14,1,0,Up-to-date,1,1,0,1,0
+AS-06-03-0011,Pabitra Pegu,Golaghat,Amritpur,3,Tap,Toilet,Uncovered,Filtered,Open Drain,1,514,Rohit Gogoi,36,F,"fever, loss of appetite",2025-09-03,1,0,Unknown,0,0,2,1,0
+AS-10-04-0013,Nayan Boro,Karimganj,Hasanpur,4,Handpump,Open,Uncovered,Boiled,Open Drain,0,515,Manju Dey,31,F,,2025-09-02,0,0,Up-to-date,0,1,0,0,0
+AS-08-04-0011,Deepak Barua,Nalbari,Moriya,4,River,Community,Covered,None,Open Drain,1,516,Anita Saikia,69,M,,2025-08-20,0,0,Up-to-date,1,0,0,0,0
+AS-10-05-0009,Deepak Pegu,Karimganj,Barkhola,5,Well,Toilet,Covered,None,Community Pit,0,517,Rohit Chetia,35,M,headache,2025-08-15,0,0,Up-to-date,1,0,1,0,0
+AS-08-04-0012,Anjana Bora,Nalbari,Moriya,4,Handpump,No facility,Covered,Boiled,Community Pit,0,518,Kalyani Chetia,12,M,nausea,2025-09-10,1,0,Unknown,0,1,1,1,0
+AS-15-03-0005,Amitabh Chetia,Hailakandi,Lala,3,Handpump,Toilet,Covered,Filtered,Open Drain,1,519,Malati Sharma,36,M,"abdominal cramps, jaundice, watery diarrhea",2025-08-20,0,1,Up-to-date,0,0,3,1,1
+AS-03-05-0008,Gopal Talukdar,Nagaon,Haibargaon,5,Pond,Community,Covered,None,Community Pit,0,520,Kabita Deka,40,M,abdominal cramps,2025-09-13,0,0,Up-to-date,1,0,1,0,0
+AS-13-03-0006,Dipak Devi,Dhubri,Bilasipara,3,Handpump,Community,Covered,Filtered,Open Drain,0,521,Dipak Rajkhowa,38,M,,2025-09-22,1,0,Partial,0,0,0,1,0
+AS-10-01-0007,Deepak Borah,Karimganj,Karimganj Town,1,Tap,Open,Uncovered,Boiled,Community Pit,1,522,Nayan Gogoi,87,M,"abdominal cramps, fatigue, nausea",2025-09-04,0,0,Up-to-date,0,1,3,0,0
+AS-09-05-0011,Gopal Medhi,Cachar,Hailakandi Town,5,Handpump,Toilet,Covered,Boiled,Community Pit,1,523,Pranjal Phukan,15,F,"nausea, vomiting, watery diarrhea",2025-08-10,0,0,None,0,0,3,0,1
+AS-08-01-0012,Bhuban Chetia,Nalbari,Nalbari Town,1,Tap,Open,Covered,Boiled,Burning,0,524,Madhuri Borah,84,F,,2025-09-10,0,0,Up-to-date,0,1,0,0,0
+AS-14-01-0004,Gopal Borah,Morigaon,Morigaon Town,1,Handpump,Open,Uncovered,None,Burning,1,525,Kamal Gogoi,20,M,,2025-09-24,0,0,Up-to-date,0,1,0,0,0
+AS-15-05-0012,Anju Barman,Hailakandi,Haflong,5,River,Open,Covered,Boiled,Septic Tank,0,526,Maya Bora,44,F,,2025-08-30,0,1,Partial,1,1,0,1,0
+AS-13-01-0009,Madhuri Saikia,Dhubri,Dhubri Town,1,River,Toilet,Uncovered,Chlorinated,Community Pit,0,527,Nayan Gogoi,37,M,"bloody diarrhea, watery diarrhea",2025-09-03,0,0,Up-to-date,1,0,2,0,1
+AS-13-05-0006,Kalyani Devi,Dhubri,Fakiragram,5,Handpump,Community,Covered,Filtered,Open Drain,1,528,Shanta Sarma,14,M,,2025-08-06,1,0,Up-to-date,0,0,0,1,0
+AS-05-05-0011,Soma Pegu,Sivasagar,Sivasagar Town,5,Pond,Open,Covered,Boiled,Septic Tank,0,529,Kalpana Devi,78,M,"jaundice, nausea, watery diarrhea",2025-09-08,0,0,Unknown,1,1,3,0,1
+AS-13-03-0007,Pranjal Sharma,Dhubri,Bilasipara,3,Tap,Community,Uncovered,Boiled,Community Pit,0,530,Namita Pegu,31,M,"abdominal cramps, loss of appetite, vomiting",2025-09-01,0,0,Partial,0,0,3,0,1
+AS-11-05-0009,Rupam Chetia,Sonitpur,Bamungaon,5,Handpump,Toilet,Uncovered,None,Open Drain,0,531,Rupam Chetia,55,F,,2025-08-23,0,0,Up-to-date,0,0,0,0,0
+AS-06-03-0012,Shanta Gogoi,Golaghat,Amritpur,3,Handpump,Open,Covered,Boiled,Community Pit,0,532,Chandana Sharma,53,M,,2025-09-06,0,0,Up-to-date,0,1,0,0,0
+AS-13-05-0007,Rohit Pathak,Dhubri,Fakiragram,5,Tap,Toilet,Uncovered,Filtered,Community Pit,0,533,Joya Sharma,82,F,"abdominal cramps, bloody diarrhea, severe dehydration",2025-08-07,0,0,None,0,0,3,0,1
+AS-10-02-0009,Kabita Nath,Karimganj,Badarpur,2,River,Community,Covered,None,Community Pit,1,534,Kabita Nath,8,M,,2025-08-03,1,0,Up-to-date,1,0,0,1,0
+AS-11-04-0008,Mitali Gogoi,Sonitpur,Behali,4,Tap,Toilet,Covered,Boiled,Open Drain,1,535,Mitali Gogoi,39,F,,2025-09-30,0,0,None,0,0,0,0,0
+AS-01-02-0007,Rupali Saikia,Kamrup,Guwahati North,2,Handpump,Toilet,Covered,Filtered,Community Pit,0,536,Madhuri Sarma,75,M,vomiting,2025-08-04,0,0,Up-to-date,0,0,1,0,1
+AS-08-03-0009,Anita Roy,Nalbari,Banekuchi,3,Tap,Open,Covered,None,Community Pit,1,537,Shanta Hazarika,78,F,"jaundice, nausea, watery diarrhea",2025-09-04,0,0,Up-to-date,0,1,3,0,1
+AS-09-03-0005,Nayan Das,Cachar,Dholai,3,Well,Toilet,Uncovered,Filtered,Community Pit,0,538,Hemanta Barman,10,F,"abdominal cramps, severe dehydration",2025-08-22,0,0,Up-to-date,1,0,2,0,1
+AS-06-03-0013,Mrinmoyee Borah,Golaghat,Amritpur,3,Handpump,Toilet,Covered,Filtered,Community Pit,1,539,Madan Saikia,62,M,,2025-08-20,0,0,Up-to-date,0,0,0,0,0
+AS-14-04-0007,Gopal Hazarika,Morigaon,Mayong,4,Handpump,Community,Covered,Chlorinated,Burning,1,540,Chandana Hazarika,29,F,headache,2025-08-24,0,0,Up-to-date,0,0,1,0,0
+AS-01-05-0005,Soma Talukdar,Kamrup,Hajo,5,Tap,No facility,Covered,Filtered,Open Drain,0,541,Soma Talukdar,65,M,"bloody diarrhea, fever",2025-08-28,0,0,Up-to-date,0,1,2,0,1
+AS-10-03-0012,Jogen Saikia,Karimganj,Patharkandi,3,River,Open,Uncovered,Boiled,Community Pit,0,542,Purnima Talukdar,10,M,,2025-09-03,1,0,Up-to-date,1,1,0,1,0
+AS-12-04-0010,Madan Bora,Lakhimpur,Narayanpur,4,Tap,Open,Uncovered,None,Open Drain,1,543,Joya Das,79,M,"fever, nausea",2025-09-29,0,0,Partial,0,1,2,0,0
+AS-10-01-0008,Manju Hazarika,Karimganj,Karimganj Town,1,Handpump,Community,Uncovered,Chlorinated,Community Pit,1,544,Bhaskar Deka,77,M,"abdominal cramps, vomiting",2025-09-06,0,0,Partial,0,0,2,0,1
+AS-13-03-0008,Sangeeta Rajkhowa,Dhubri,Bilasipara,3,River,Open,Covered,Chlorinated,Open Drain,1,545,Anjana Das,21,M,,2025-08-30,0,0,Up-to-date,1,1,0,0,0
+AS-12-04-0011,Rekha Sharma,Lakhimpur,Narayanpur,4,Tap,Open,Covered,Filtered,Community Pit,0,546,Shanta Bora,52,M,"bloody diarrhea, watery diarrhea",2025-08-10,0,0,Up-to-date,0,1,2,0,1
+AS-11-01-0005,Sangeeta Chakraborty,Sonitpur,Tezpur,1,Well,Open,Covered,None,Open Drain,1,547,Sangeeta Chakraborty,69,F,"abdominal cramps, bloody diarrhea, watery diarrhea",2025-09-12,0,0,Up-to-date,1,1,3,0,1
+AS-04-05-0003,Bimal Roy,Jorhat,Charaideo,5,Tap,Open,Uncovered,None,Septic Tank,0,548,Anita Kalita,81,F,"bloody diarrhea, watery diarrhea",2025-09-21,0,0,Up-to-date,0,1,2,0,1
+AS-07-02-0008,Purnima Sharma,Barpeta,Pathsala,2,Well,Community,Covered,Filtered,Open Drain,1,549,Bhaskar Medhi,24,M,"jaundice, watery diarrhea",2025-08-31,0,0,None,1,0,2,0,1
+AS-01-05-0006,Jogen Sharma,Kamrup,Hajo,5,Tap,Toilet,Covered,Filtered,Burning,1,550,Anita Das,27,M,"abdominal cramps, bloody diarrhea, nausea",2025-08-31,0,0,Unknown,0,0,3,0,1
+AS-06-04-0008,Nayan Roy,Golaghat,Bokul,4,Handpump,Toilet,Uncovered,Chlorinated,Burning,1,551,Bhaskar Nath,79,F,,2025-08-28,0,1,Up-to-date,0,0,0,1,0
+AS-15-01-0009,Kalpana Saikia,Hailakandi,Hailakandi Town,1,Tap,Toilet,Uncovered,None,Open Drain,0,552,Joya Deka,46,M,,2025-09-03,0,0,None,0,0,0,0,0
+AS-03-03-0010,Maya Saikia,Nagaon,Kaliabor,3,Handpump,Community,Uncovered,Chlorinated,Open Drain,0,553,Pradip Barman,74,M,"abdominal cramps, vomiting, watery diarrhea",2025-09-30,0,0,Up-to-date,0,0,3,0,1
+AS-06-04-0009,Purnima Roy,Golaghat,Bokul,4,Handpump,No facility,Covered,None,Open Drain,1,554,Purnima Roy,55,F,,2025-08-02,0,0,None,0,1,0,0,0
+AS-05-02-0008,Dipak Dey,Sivasagar,Amguri,2,Handpump,Toilet,Uncovered,Boiled,Septic Tank,0,555,Sangeeta Dutta,65,F,,2025-08-12,0,0,Up-to-date,0,0,0,0,0
+AS-12-03-0001,Bibhash Devi,Lakhimpur,Dhakuakhana,3,Handpump,No facility,Uncovered,Boiled,Septic Tank,1,556,Joya Rajkhowa,33,F,"bloody diarrhea, fever",2025-09-02,0,0,Up-to-date,0,1,2,0,1
+AS-14-02-0011,Malati Nath,Morigaon,Jagiroad,2,River,Toilet,Uncovered,None,Open Drain,1,557,Rina Sarma,26,F,"nausea, vomiting",2025-09-21,0,0,Up-to-date,1,0,2,0,1
+AS-10-02-0010,Kamal Barua,Karimganj,Badarpur,2,Handpump,Toilet,Covered,None,Open Drain,0,558,Hitesh Medhi,37,F,"abdominal cramps, fever",2025-09-02,0,0,None,0,0,2,0,0
+AS-04-03-0008,Kalpana Medhi,Jorhat,Mariani,3,Handpump,Community,Covered,Filtered,Septic Tank,1,559,Dipak Dutta,25,M,,2025-09-27,1,0,None,0,0,0,1,0
+AS-13-02-0004,Ranjit Boro,Dhubri,Gauripur,2,River,Open,Covered,Boiled,Open Drain,0,560,Ranjit Boro,70,F,watery diarrhea,2025-09-12,0,0,Up-to-date,1,1,1,0,1
+AS-10-01-0009,Maya Boro,Karimganj,Karimganj Town,1,Tap,Toilet,Uncovered,Filtered,Open Drain,0,561,Rupam Das,23,F,"abdominal cramps, fever, headache",2025-08-02,0,0,Up-to-date,0,0,3,0,0
+AS-07-02-0009,Rekha Chakraborty,Barpeta,Pathsala,2,Well,Toilet,Uncovered,Boiled,Open Drain,1,562,Soma Sharma,3,M,,2025-09-25,0,0,Up-to-date,1,0,0,0,0
+AS-07-01-0006,Raju Gogoi,Barpeta,Barpeta Road,1,Tap,Toilet,Covered,Boiled,Open Drain,1,563,Sangeeta Pegu,55,M,bloody diarrhea,2025-09-08,1,0,Up-to-date,0,0,1,1,1
+AS-05-03-0009,Jogen Chetia,Sivasagar,Gogamukh,3,Tap,Toilet,Covered,Filtered,Septic Tank,0,564,Dipak Nath,70,M,"vomiting, watery diarrhea",2025-09-07,0,0,Up-to-date,0,0,2,0,1
+AS-07-05-0004,Rupam Sharma,Barpeta,Bhawanipur,5,Handpump,No facility,Covered,Filtered,Community Pit,0,565,Rupam Sharma,36,M,"abdominal cramps, jaundice, nausea",2025-08-21,0,0,Up-to-date,0,1,3,0,1
+AS-04-02-0006,Anju Roy,Jorhat,Majuli,2,Tap,Toilet,Covered,None,Open Drain,1,566,Rupam Phukan,57,F,,2025-09-28,0,0,Up-to-date,0,0,0,0,0
+AS-01-01-0010,Kamalika Borah,Kamrup,Borbari,1,Tap,No facility,Covered,Boiled,Septic Tank,0,567,Raju Medhi,54,F,"jaundice, watery diarrhea",2025-09-10,0,0,Partial,0,1,2,0,1
+AS-07-01-0007,Pranjal Saikia,Barpeta,Barpeta Road,1,Pond,Open,Covered,None,Open Drain,1,568,Nayan Talukdar,46,M,,2025-09-20,1,0,Up-to-date,1,1,0,1,0
+AS-04-04-0006,Madan Barman,Jorhat,Dergaon,4,Handpump,No facility,Covered,Boiled,Open Drain,0,569,Soma Nath,30,M,,2025-08-12,0,0,Up-to-date,0,1,0,0,0
+AS-09-04-0006,Anju Saikia,Cachar,Katigorah,4,Pond,Community,Uncovered,Filtered,Septic Tank,0,570,Rekha Phukan,21,F,"nausea, severe dehydration",2025-08-15,1,0,None,1,0,2,1,1
+AS-06-03-0014,Bhaskar Gogoi,Golaghat,Amritpur,3,Well,No facility,Uncovered,Boiled,Open Drain,1,571,Rupali Chakraborty,52,M,"fever, vomiting, watery diarrhea",2025-09-22,0,1,Up-to-date,1,1,3,1,1
+AS-11-05-0010,Niranjan Chakraborty,Sonitpur,Bamungaon,5,Tap,No facility,Covered,None,Community Pit,1,572,Deepak Rajkhowa,42,F,,2025-09-08,0,0,Partial,0,1,0,0,0
+AS-03-05-0009,Niranjan Phukan,Nagaon,Haibargaon,5,Well,Community,Covered,Boiled,Community Pit,1,573,Niranjan Phukan,17,F,"abdominal cramps, jaundice, watery diarrhea",2025-09-26,1,0,Up-to-date,1,0,3,1,1
+AS-12-05-0006,Rekha Devi,Lakhimpur,Ghilamara,5,Tap,Open,Covered,None,Septic Tank,1,574,Rekha Devi,80,M,,2025-08-30,0,0,Up-to-date,0,1,0,0,0
+AS-04-05-0004,Dipak Kalita,Jorhat,Charaideo,5,Well,Toilet,Covered,None,Septic Tank,0,575,Dipak Kalita,88,M,fever,2025-08-19,0,0,Up-to-date,1,0,1,0,0
+AS-11-03-0009,Kamalika Borah,Sonitpur,Bhuragaon,3,Handpump,Community,Uncovered,Chlorinated,Open Drain,1,576,Bimal Devi,83,M,,2025-09-14,1,0,Up-to-date,0,0,0,1,0
+AS-08-02-0005,Madan Bora,Nalbari,Tihu,2,Tap,Community,Uncovered,None,Septic Tank,1,577,Mitali Borah,86,F,,2025-09-17,0,0,None,0,0,0,0,0
+AS-12-01-0006,Kalpana Bora,Lakhimpur,North Lakhimpur,1,Handpump,Toilet,Covered,None,Community Pit,1,578,Anju Devi,16,M,severe dehydration,2025-09-11,0,0,None,0,0,1,0,1
+AS-01-01-0011,Rupam Chetia,Kamrup,Borbari,1,River,Open,Uncovered,Filtered,Open Drain,0,579,Rupam Chetia,59,F,,2025-08-29,0,0,Unknown,1,1,0,0,0
+AS-14-01-0005,Pradip Kalita,Morigaon,Morigaon Town,1,Handpump,Toilet,Covered,None,Community Pit,0,580,Bhaskar Das,90,F,"abdominal cramps, bloody diarrhea, jaundice",2025-08-18,0,0,Partial,0,0,3,0,1
+AS-11-03-0010,Ranjit Hazarika,Sonitpur,Bhuragaon,3,Handpump,Toilet,Covered,Filtered,Open Drain,0,581,Maya Dutta,19,F,,2025-08-18,1,0,Partial,0,0,0,1,0
+AS-04-02-0007,Purnima Gogoi,Jorhat,Majuli,2,Tap,Open,Covered,Boiled,Community Pit,0,582,Hitesh Chakraborty,80,F,"headache, vomiting, watery diarrhea",2025-09-29,0,0,Up-to-date,0,1,3,0,1
+AS-11-02-0008,Malati Deka,Sonitpur,Gohpur,2,Well,Community,Uncovered,Boiled,Septic Tank,0,583,Sangeeta Medhi,68,F,,2025-09-16,0,0,Unknown,1,0,0,0,0
+AS-08-03-0010,Hitesh Barman,Nalbari,Banekuchi,3,Well,No facility,Covered,Chlorinated,Septic Tank,0,584,Rina Hazarika,63,M,,2025-08-11,0,0,None,1,1,0,0,0
+AS-14-04-0008,Kamalika Phukan,Morigaon,Mayong,4,Tap,Toilet,Covered,Boiled,Open Drain,0,585,Bhaskar Boro,63,M,,2025-08-04,0,0,Unknown,0,0,0,0,0
+AS-02-04-0006,Jogen Dutta,Dibrugarh,Tinisukia Gaon,4,Tap,No facility,Covered,Boiled,Community Pit,1,586,Anita Nath,66,M,nausea,2025-09-28,1,1,Partial,0,1,1,1,0
+AS-12-02-0005,Anju Talukdar,Lakhimpur,Bihpuria,2,Handpump,Toilet,Covered,Boiled,Community Pit,0,587,Mrinmoyee Phukan,45,F,,2025-09-29,0,0,Partial,0,0,0,0,0
+AS-07-03-0006,Anita Boro,Barpeta,Chenga,3,Tap,Toilet,Covered,Filtered,Septic Tank,0,588,Madhuri Barman,62,F,,2025-08-08,0,0,Partial,0,0,0,0,0
+AS-15-03-0006,Madan Saikia,Hailakandi,Lala,3,Tap,Community,Covered,None,Open Drain,0,589,Anita Dutta,34,M,"abdominal cramps, jaundice, nausea, vomiting",2025-09-23,0,0,None,0,0,4,0,1
+AS-04-01-0012,Sangeeta Borah,Jorhat,Titabor,1,Handpump,Community,Covered,Boiled,Community Pit,0,590,Deepak Hazarika,4,F,"abdominal cramps, bloody diarrhea, fever",2025-08-13,0,0,Partial,0,0,3,0,1
+AS-01-01-0012,Sangeeta Sharma,Kamrup,Borbari,1,Tap,Open,Covered,Boiled,Community Pit,0,591,Rekha Chetia,9,M,"fatigue, fever",2025-08-02,1,0,Partial,0,1,2,1,0
+AS-04-01-0013,Gopal Deka,Jorhat,Titabor,1,Tap,Open,Covered,Chlorinated,Burning,1,592,Rekha Gogoi,51,M,,2025-08-23,0,0,Up-to-date,0,1,0,0,0
+AS-07-03-0007,Mitali Nath,Barpeta,Chenga,3,Tap,Open,Covered,Boiled,Open Drain,0,593,Mitali Nath,14,M,nausea,2025-08-03,1,1,None,0,1,1,1,0
+AS-08-03-0011,Bhaskar Nath,Nalbari,Banekuchi,3,Tap,Toilet,Covered,Boiled,Burning,0,594,Kabita Sarma,26,F,,2025-08-24,0,0,Partial,0,0,0,0,0
+AS-14-04-0009,Lalita Dey,Morigaon,Mayong,4,Tap,Community,Uncovered,None,Burning,1,595,Rina Talukdar,25,M,,2025-09-13,1,0,Partial,0,0,0,1,0
+AS-07-03-0008,Deepak Deka,Barpeta,Chenga,3,Handpump,Toilet,Covered,None,Septic Tank,1,596,Gopal Talukdar,5,F,,2025-09-27,1,0,Up-to-date,0,0,0,1,0
+AS-07-04-0003,Mrinmoyee Bora,Barpeta,Kalgachia,4,Well,Toilet,Uncovered,None,Septic Tank,1,597,Rupali Hazarika,11,M,"abdominal cramps, bloody diarrhea",2025-09-19,1,0,Up-to-date,1,0,2,1,1
+AS-02-01-0011,Indira Hazarika,Dibrugarh,Nalapara,1,Well,Open,Covered,Boiled,Open Drain,0,598,Bhuban Dutta,34,M,"nausea, vomiting, watery diarrhea",2025-08-12,0,0,Unknown,1,1,3,0,1
+AS-10-05-0010,Gopal Pathak,Karimganj,Barkhola,5,Well,Toilet,Uncovered,None,Open Drain,1,599,Hitesh Talukdar,11,M,"fever, nausea, watery diarrhea",2025-08-28,1,0,Up-to-date,1,0,3,1,1
+AS-05-04-0009,Joya Talukdar,Sivasagar,Rangajan,4,Tap,Community,Uncovered,Boiled,Open Drain,0,600,Joya Talukdar,66,F,"abdominal cramps, nausea",2025-08-09,0,0,None,0,0,2,0,0
+AS-14-02-0012,Kabita Sharma,Morigaon,Jagiroad,2,River,Toilet,Uncovered,Boiled,Burning,1,601,Shanta Bora,40,M,,2025-08-06,0,0,Up-to-date,1,0,0,0,0
+AS-01-05-0007,Bimal Gogoi,Kamrup,Hajo,5,River,Toilet,Covered,None,Open Drain,0,602,Sunil Chakraborty,55,F,,2025-08-29,1,0,Partial,1,0,0,1,0
+AS-10-03-0013,Bhaskar Bora,Karimganj,Patharkandi,3,Tap,Open,Uncovered,Boiled,Community Pit,0,603,Rekha Dey,42,M,,2025-08-19,0,0,Unknown,0,1,0,0,0
+AS-08-02-0006,Madhuri Rajkhowa,Nalbari,Tihu,2,Pond,No facility,Covered,None,Community Pit,1,604,Amitabh Pegu,23,F,"jaundice, nausea, watery diarrhea",2025-09-27,0,0,Up-to-date,1,1,3,0,1
+AS-11-04-0009,Jogen Chetia,Sonitpur,Behali,4,Tap,Open,Covered,Boiled,Burning,0,605,Hitesh Roy,48,F,"nausea, watery diarrhea",2025-08-10,0,0,Up-to-date,0,1,2,0,1
+AS-07-04-0004,Ranjit Talukdar,Barpeta,Kalgachia,4,Pond,Community,Covered,Filtered,Open Drain,1,606,Ranjit Talukdar,18,F,bloody diarrhea,2025-08-29,1,0,Partial,1,0,1,1,1
+AS-06-01-0008,Kamalika Saikia,Golaghat,Golaghat Town,1,Handpump,Toilet,Covered,Chlorinated,Septic Tank,0,607,Joya Talukdar,16,M,"abdominal cramps, severe dehydration",2025-09-26,1,0,Unknown,0,0,2,1,1
+AS-09-03-0006,Sunil Saikia,Cachar,Dholai,3,Tap,No facility,Uncovered,Filtered,Open Drain,0,608,Bhuban Chetia,56,F,,2025-09-25,0,0,Up-to-date,0,1,0,0,0
+AS-04-03-0009,Rupam Sharma,Jorhat,Mariani,3,Well,No facility,Covered,Filtered,Open Drain,0,609,Shanta Kalita,11,F,watery diarrhea,2025-09-29,1,0,None,1,1,1,1,1
+AS-02-01-0012,Pranjal Chetia,Dibrugarh,Nalapara,1,Well,Open,Uncovered,Filtered,Open Drain,0,610,Maya Dutta,56,M,headache,2025-08-22,0,0,Up-to-date,1,1,1,0,0
+AS-08-01-0013,Pabitra Gogoi,Nalbari,Nalbari Town,1,Well,Open,Uncovered,Filtered,Open Drain,0,611,Rina Gogoi,36,F,"abdominal cramps, nausea, severe dehydration",2025-08-19,0,0,Up-to-date,1,1,3,0,1
+AS-08-05-0006,Dipak Gogoi,Nalbari,Bhomoraguri,5,River,Toilet,Uncovered,None,Community Pit,0,612,Dipak Gogoi,67,F,,2025-09-26,0,0,Up-to-date,1,0,0,0,0
+AS-04-04-0007,Rupali Saikia,Jorhat,Dergaon,4,Tap,Toilet,Covered,None,Open Drain,1,613,Madan Pegu,78,F,"bloody diarrhea, fever",2025-09-08,0,1,None,0,0,2,1,1
+AS-07-05-0005,Rina Saikia,Barpeta,Bhawanipur,5,Pond,Community,Covered,Filtered,Septic Tank,1,614,Madhuri Borah,33,F,"abdominal cramps, jaundice, nausea",2025-08-13,0,0,Up-to-date,1,0,3,0,1
+AS-14-05-0007,Ranjit Pathak,Morigaon,Bhuragaon,5,Tap,Open,Uncovered,Boiled,Septic Tank,1,615,Kalyani Bora,89,F,"fever, severe dehydration",2025-08-26,1,0,Unknown,0,1,2,1,1
+AS-07-03-0009,Pabitra Borah,Barpeta,Chenga,3,Tap,Toilet,Covered,Chlorinated,Community Pit,1,616,Kalpana Borah,29,M,,2025-08-31,0,0,Up-to-date,0,0,0,0,0
+AS-05-01-0010,Chandana Gogoi,Sivasagar,Nazira,1,Tap,No facility,Covered,Boiled,Open Drain,1,617,Dipak Barua,46,M,,2025-09-26,0,0,Unknown,0,1,0,0,0
+AS-09-03-0007,Rohit Boro,Cachar,Dholai,3,Tap,Community,Covered,Boiled,Community Pit,0,618,Kalpana Chakraborty,34,F,"abdominal cramps, jaundice, nausea, watery diarrhea",2025-08-19,0,0,Partial,0,0,4,0,1
+AS-11-01-0006,Mitali Das,Sonitpur,Tezpur,1,Handpump,Community,Covered,None,Community Pit,1,619,Madhuri Saikia,50,F,,2025-08-03,1,0,Up-to-date,0,0,0,1,0
+AS-04-01-0014,Pradip Das,Jorhat,Titabor,1,Well,Toilet,Covered,None,Community Pit,1,620,Sangeeta Phukan,43,F,,2025-08-16,0,0,Unknown,1,0,0,0,0
+AS-07-02-0010,Pradip Barua,Barpeta,Pathsala,2,Tap,Toilet,Covered,None,Open Drain,0,621,Maya Barua,44,M,,2025-08-02,0,0,Unknown,0,0,0,0,0
+AS-02-05-0007,Bhuban Pegu,Dibrugarh,Lakwa,5,Well,Community,Covered,None,Open Drain,1,622,Rina Sharma,6,M,,2025-09-04,1,0,Up-to-date,1,0,0,1,0
+AS-02-04-0007,Pranjal Bora,Dibrugarh,Tinisukia Gaon,4,River,No facility,Uncovered,None,Septic Tank,0,623,Mrinmoyee Kalita,74,F,"bloody diarrhea, headache",2025-09-11,0,0,Up-to-date,1,1,2,0,1
+AS-10-04-0014,Madhuri Barua,Karimganj,Hasanpur,4,Tap,Toilet,Covered,Boiled,Septic Tank,0,624,Gopal Sharma,42,M,,2025-09-09,0,0,Unknown,0,0,0,0,0
+AS-01-05-0008,Lalita Talukdar,Kamrup,Hajo,5,Pond,Toilet,Covered,None,Open Drain,0,625,Lalita Talukdar,17,M,,2025-09-16,0,0,Unknown,1,0,0,0,0
+AS-12-05-0007,Pabitra Dutta,Lakhimpur,Ghilamara,5,Pond,Open,Covered,Filtered,Open Drain,0,626,Pabitra Dutta,58,M,"headache, vomiting, watery diarrhea",2025-08-22,0,0,Up-to-date,1,1,3,0,1
+AS-01-04-0007,Pradip Kalita,Kamrup,Mirza,4,Well,No facility,Uncovered,None,Community Pit,1,627,Nayan Barua,81,F,"fever, nausea, watery diarrhea",2025-08-19,0,0,None,1,1,3,0,1
+AS-13-04-0005,Rohit Roy,Dhubri,Golakganj,4,Well,Open,Covered,Filtered,Burning,1,628,Rupali Phukan,69,M,"abdominal cramps, fever, headache",2025-08-31,0,0,Partial,1,1,3,0,0
+AS-01-04-0008,Nayan Borah,Kamrup,Mirza,4,Well,Toilet,Covered,None,Community Pit,1,629,Nayan Borah,88,M,,2025-08-21,0,0,Partial,1,0,0,0,0
+AS-15-03-0007,Pradip Sharma,Hailakandi,Lala,3,River,Community,Covered,Filtered,Open Drain,1,630,Gopal Barua,5,M,,2025-09-07,1,0,Partial,1,0,0,1,0
+AS-08-04-0013,Hitesh Nath,Nalbari,Moriya,4,River,Toilet,Uncovered,None,Open Drain,1,631,Pranjal Saikia,73,F,,2025-09-12,0,0,Up-to-date,1,0,0,0,0
+AS-05-05-0012,Pradip Sharma,Sivasagar,Sivasagar Town,5,Handpump,Open,Covered,None,Community Pit,0,632,Nayan Kalita,60,F,,2025-09-19,0,0,Up-to-date,0,1,0,0,0
+AS-08-03-0012,Sangeeta Sharma,Nalbari,Banekuchi,3,Tap,Toilet,Uncovered,None,Burning,0,633,Namita Gogoi,15,F,,2025-09-11,1,1,None,0,0,0,1,0
+AS-02-04-0008,Sunil Dey,Dibrugarh,Tinisukia Gaon,4,Tap,Community,Covered,Filtered,Community Pit,1,634,Mrinmoyee Deka,15,M,,2025-09-06,0,0,Up-to-date,0,0,0,0,0
+AS-14-04-0010,Sunil Chakraborty,Morigaon,Mayong,4,Tap,Open,Uncovered,Boiled,Open Drain,0,635,Namita Pegu,44,F,"fever, nausea",2025-08-24,0,0,Up-to-date,0,1,2,0,0
+AS-01-04-0009,Joya Chetia,Kamrup,Mirza,4,Well,Open,Covered,Filtered,Septic Tank,1,636,Nayan Sharma,25,F,,2025-09-15,0,0,Partial,1,1,0,0,0
+AS-09-03-0008,Anjana Barua,Cachar,Dholai,3,River,Open,Covered,Chlorinated,Open Drain,0,637,Kamalika Boro,63,F,,2025-08-26,0,0,Partial,1,1,0,0,0
+AS-05-01-0011,Mitali Dutta,Sivasagar,Nazira,1,Well,Open,Uncovered,Boiled,Burning,0,638,Anjana Talukdar,16,F,,2025-08-06,1,0,None,1,1,0,1,0
+AS-09-05-0012,Lalita Pegu,Cachar,Hailakandi Town,5,Handpump,Toilet,Uncovered,Filtered,Community Pit,0,639,Kabita Chakraborty,39,M,,2025-08-26,0,0,Up-to-date,0,0,0,0,0
+AS-05-05-0013,Anjana Hazarika,Sivasagar,Sivasagar Town,5,River,Open,Covered,Boiled,Septic Tank,1,640,Nayan Devi,29,F,"abdominal cramps, fever, vomiting",2025-09-09,0,0,Up-to-date,1,1,3,0,1
+AS-09-01-0008,Nayan Sarma,Cachar,Silchar,1,River,Toilet,Covered,None,Open Drain,1,641,Madan Rajkhowa,24,M,nausea,2025-08-25,1,0,None,1,0,1,1,0
+AS-11-01-0007,Maya Pegu,Sonitpur,Tezpur,1,Handpump,Open,Covered,Boiled,Community Pit,0,642,Rohit Borah,27,M,,2025-09-12,0,0,Partial,0,1,0,0,0
+AS-02-05-0008,Lalita Kalita,Dibrugarh,Lakwa,5,Well,Toilet,Uncovered,Filtered,Open Drain,1,643,Nayan Roy,50,F,,2025-09-23,0,0,Unknown,1,0,0,0,0
+AS-02-05-0009,Lalita Dey,Dibrugarh,Lakwa,5,Tap,Toilet,Uncovered,None,Open Drain,1,644,Rohit Hazarika,63,M,,2025-09-22,0,0,Partial,0,0,0,0,0
+AS-03-05-0010,Mitali Phukan,Nagaon,Haibargaon,5,Tap,Open,Uncovered,Filtered,Open Drain,0,645,Ranjit Devi,23,M,,2025-09-12,0,0,Up-to-date,0,1,0,0,0
+AS-06-04-0010,Pranjal Sharma,Golaghat,Bokul,4,Well,Community,Covered,Filtered,Open Drain,1,646,Niranjan Rajkhowa,57,F,"fever, nausea, watery diarrhea",2025-08-04,0,0,Unknown,1,0,3,0,1
+AS-03-05-0011,Mrinmoyee Sharma,Nagaon,Haibargaon,5,Handpump,Community,Uncovered,None,Community Pit,0,647,Madan Medhi,58,M,,2025-09-30,1,0,Up-to-date,0,0,0,1,0
+AS-11-03-0011,Bhuban Boro,Sonitpur,Bhuragaon,3,River,No facility,Uncovered,Filtered,Septic Tank,1,648,Bhuban Boro,14,F,,2025-09-19,0,0,Up-to-date,1,1,0,0,0
+AS-06-02-0008,Pabitra Talukdar,Golaghat,Sarupathar,2,Pond,Open,Uncovered,Filtered,Open Drain,0,649,Pabitra Rajkhowa,47,M,"severe dehydration, vomiting, watery diarrhea",2025-09-06,0,1,None,1,1,3,1,1
+AS-05-04-0010,Malati Talukdar,Sivasagar,Rangajan,4,Well,Open,Covered,None,Open Drain,1,650,Pabitra Nath,31,M,,2025-09-27,0,0,None,1,1,0,0,0
+AS-04-01-0015,Rupam Hazarika,Jorhat,Titabor,1,Well,Toilet,Covered,Boiled,Open Drain,0,651,Kalyani Sharma,44,M,,2025-09-22,0,0,Up-to-date,1,0,0,0,0
+AS-06-02-0009,Dipak Borah,Golaghat,Sarupathar,2,Tap,Toilet,Covered,Filtered,Septic Tank,0,652,Dipak Borah,65,F,,2025-08-08,0,0,Up-to-date,0,0,0,0,0
+AS-12-03-0002,Jogen Sharma,Lakhimpur,Dhakuakhana,3,Handpump,Open,Uncovered,None,Open Drain,0,653,Pradip Pathak,19,M,,2025-09-21,1,0,Up-to-date,0,1,0,1,0
+AS-07-03-0010,Bhaskar Pegu,Barpeta,Chenga,3,River,Community,Covered,Filtered,Burning,0,654,Bhaskar Dutta,3,F,,2025-08-19,0,0,Partial,1,0,0,0,0
+AS-12-02-0006,Mrinmoyee Hazarika,Lakhimpur,Bihpuria,2,Handpump,Open,Uncovered,Filtered,Burning,0,655,Mrinmoyee Hazarika,69,F,bloody diarrhea,2025-09-11,0,0,Up-to-date,0,1,1,0,1
+AS-03-02-0007,Kamalika Borah,Nagaon,Samaguri,2,River,Open,Covered,Boiled,Open Drain,1,656,Manju Gogoi,50,M,,2025-08-14,0,0,Up-to-date,1,1,0,0,0
+AS-14-03-0008,Indira Pathak,Morigaon,Laharighat,3,Handpump,Toilet,Covered,None,Burning,0,657,Bhaskar Phukan,82,F,,2025-08-02,0,0,Partial,0,0,0,0,0
+AS-09-05-0013,Sangeeta Sharma,Cachar,Hailakandi Town,5,Well,Open,Uncovered,None,Open Drain,0,658,Bhaskar Das,10,F,abdominal cramps,2025-09-12,0,0,Up-to-date,1,1,1,0,0
+AS-07-03-0011,Rupam Hazarika,Barpeta,Chenga,3,Handpump,Open,Covered,None,Open Drain,0,659,Rupam Hazarika,17,F,,2025-09-08,0,0,Up-to-date,0,1,0,0,0
+AS-01-05-0009,Pabitra Rajkhowa,Kamrup,Hajo,5,River,Community,Covered,Chlorinated,Open Drain,0,660,Madhuri Borah,84,F,,2025-08-24,0,0,None,1,0,0,0,0
+AS-11-03-0012,Rupam Talukdar,Sonitpur,Bhuragaon,3,Handpump,Toilet,Covered,None,Community Pit,1,661,Mrinmoyee Medhi,76,F,,2025-09-19,0,0,Partial,0,0,0,0,0
+AS-03-02-0008,Kamal Devi,Nagaon,Samaguri,2,Well,Toilet,Uncovered,Filtered,Community Pit,0,662,Pabitra Deka,17,M,,2025-09-21,0,0,Up-to-date,1,0,0,0,0
+AS-04-02-0008,Bimal Sharma,Jorhat,Majuli,2,Well,No facility,Uncovered,None,Community Pit,0,663,Hemanta Saikia,9,M,watery diarrhea,2025-08-24,0,0,Up-to-date,1,1,1,0,1
+AS-02-03-0010,Rupali Rajkhowa,Dibrugarh,Dibrugarh Town,3,Well,Toilet,Covered,Chlorinated,Open Drain,0,664,Madhuri Devi,54,F,"headache, jaundice",2025-08-26,0,0,Up-to-date,1,0,2,0,1
+AS-11-01-0008,Rekha Gogoi,Sonitpur,Tezpur,1,Well,Toilet,Uncovered,Filtered,Community Pit,1,665,Madhuri Pegu,54,F,"fever, jaundice, nausea",2025-09-27,0,0,Partial,1,0,3,0,1
+AS-03-04-0007,Madhuri Nath,Nagaon,Hojai Town,4,Tap,Toilet,Covered,Filtered,Community Pit,1,666,Soma Roy,15,M,"abdominal cramps, watery diarrhea",2025-09-14,0,0,None,0,0,2,0,1
+AS-02-05-0010,Mitali Borah,Dibrugarh,Lakwa,5,Handpump,Open,Covered,None,Open Drain,0,667,Ranjit Saikia,27,M,vomiting,2025-08-01,0,0,Up-to-date,0,1,1,0,1
+AS-14-02-0013,Ranjit Bora,Morigaon,Jagiroad,2,Handpump,Toilet,Uncovered,Boiled,Septic Tank,1,668,Hemanta Das,77,F,,2025-09-21,0,0,Up-to-date,0,0,0,0,0
+AS-12-03-0003,Kabita Roy,Lakhimpur,Dhakuakhana,3,River,Toilet,Covered,Boiled,Open Drain,1,669,Bimal Hazarika,67,F,,2025-08-11,0,0,Up-to-date,1,0,0,0,0
+AS-01-03-0008,Pradip Barman,Kamrup,Jalukbari,3,Handpump,Open,Uncovered,Boiled,Community Pit,0,670,Namita Sharma,54,M,headache,2025-09-23,0,0,None,0,1,1,0,0
+AS-15-05-0013,Hitesh Pathak,Hailakandi,Haflong,5,Handpump,Toilet,Uncovered,Boiled,Open Drain,1,671,Niranjan Roy,61,M,headache,2025-08-28,0,0,Up-to-date,0,0,1,0,0
+AS-08-02-0007,Sushil Talukdar,Nalbari,Tihu,2,River,Toilet,Uncovered,None,Community Pit,0,672,Kalyani Roy,78,M,,2025-08-08,0,0,Up-to-date,1,0,0,0,0
+AS-01-02-0008,Lalita Sharma,Kamrup,Guwahati North,2,River,Open,Covered,Boiled,Open Drain,0,673,Kamal Hazarika,40,M,,2025-09-22,1,0,Up-to-date,1,1,0,1,0
+AS-14-02-0014,Pabitra Borah,Morigaon,Jagiroad,2,River,Toilet,Covered,Chlorinated,Community Pit,1,674,Madan Devi,80,F,,2025-08-28,1,0,None,1,0,0,1,0
+AS-13-04-0006,Rekha Barman,Dhubri,Golakganj,4,Pond,Toilet,Uncovered,Filtered,Burning,1,675,Pabitra Pathak,60,F,,2025-09-19,0,0,Up-to-date,1,0,0,0,0
+AS-15-05-0014,Gopal Kalita,Hailakandi,Haflong,5,River,Community,Uncovered,Boiled,Open Drain,0,676,Ranjit Deka,47,F,,2025-08-22,0,0,Up-to-date,1,0,0,0,0
+AS-09-03-0009,Anjana Barua,Cachar,Dholai,3,Handpump,Toilet,Covered,Boiled,Open Drain,0,677,Lalita Talukdar,75,M,,2025-08-31,1,1,Up-to-date,0,0,0,1,0
+AS-01-04-0010,Rina Borah,Kamrup,Mirza,4,Handpump,Toilet,Uncovered,Filtered,Open Drain,1,678,Amitabh Phukan,24,F,fever,2025-09-28,0,0,Partial,0,0,1,0,0
+AS-15-05-0015,Rupali Borah,Hailakandi,Haflong,5,Well,No facility,Covered,Filtered,Open Drain,0,679,Bhuban Chakraborty,59,M,severe dehydration,2025-08-13,0,0,None,1,1,1,0,1
+AS-15-04-0011,Anita Saikia,Hailakandi,Aunai,4,Tap,Toilet,Uncovered,Boiled,Community Pit,0,680,Kalyani Gogoi,71,M,,2025-09-03,1,0,Up-to-date,0,0,0,1,0
+AS-13-02-0005,Ranjit Nath,Dhubri,Gauripur,2,River,Toilet,Uncovered,None,Open Drain,1,681,Kamal Chetia,34,M,,2025-08-15,0,0,Up-to-date,1,0,0,0,0
+AS-15-03-0008,Rupam Sharma,Hailakandi,Lala,3,Handpump,Open,Uncovered,None,Open Drain,0,682,Rupam Sharma,67,F,"jaundice, severe dehydration, vomiting",2025-09-19,0,0,Up-to-date,0,1,3,0,1
+AS-08-05-0007,Dipak Dutta,Nalbari,Bhomoraguri,5,Tap,Community,Uncovered,Filtered,Open Drain,1,683,Sunil Saikia,57,F,,2025-09-22,0,0,Up-to-date,0,0,0,0,0
+AS-05-04-0011,Namita Bora,Sivasagar,Rangajan,4,Tap,Toilet,Covered,Filtered,Burning,0,684,Sunil Kalita,48,F,"nausea, watery diarrhea",2025-09-09,1,0,Partial,0,0,2,1,1
+AS-06-04-0011,Sangeeta Borah,Golaghat,Bokul,4,Handpump,Open,Uncovered,Boiled,Community Pit,1,685,Lalita Roy,50,M,,2025-08-26,0,0,Partial,0,1,0,0,0
+AS-03-02-0009,Lalita Boro,Nagaon,Samaguri,2,Handpump,Toilet,Covered,None,Community Pit,1,686,Lalita Boro,79,M,fever,2025-09-24,0,0,Partial,0,0,1,0,0
+AS-06-05-0008,Pabitra Saikia,Golaghat,Dergaon,5,Handpump,No facility,Covered,Filtered,Burning,1,687,Pranjal Dey,57,M,,2025-08-22,0,0,None,0,1,0,0,0
+AS-05-05-0014,Madhuri Phukan,Sivasagar,Sivasagar Town,5,Handpump,Community,Covered,None,Burning,1,688,Madhuri Phukan,27,M,watery diarrhea,2025-08-23,0,0,Up-to-date,0,0,1,0,1
+AS-05-01-0012,Anjana Boro,Sivasagar,Nazira,1,Well,Community,Uncovered,Boiled,Septic Tank,0,689,Soma Rajkhowa,57,M,,2025-09-26,0,0,Up-to-date,1,0,0,0,0
+AS-01-04-0011,Lalita Sarma,Kamrup,Mirza,4,River,Toilet,Covered,None,Burning,0,690,Lalita Sarma,73,M,,2025-08-30,0,0,Partial,1,0,0,0,0
+AS-12-03-0004,Rina Borah,Lakhimpur,Dhakuakhana,3,River,Toilet,Covered,Boiled,Open Drain,0,691,Kalyani Saikia,46,F,"jaundice, vomiting",2025-09-19,0,0,Up-to-date,1,0,2,0,1
+AS-13-01-0010,Rupali Boro,Dhubri,Dhubri Town,1,Pond,Community,Covered,None,Septic Tank,1,692,Rupali Boro,84,M,"abdominal cramps, fever",2025-08-08,0,0,Partial,1,0,2,0,0
+AS-09-01-0009,Kamalika Bora,Cachar,Silchar,1,Tap,Community,Covered,Filtered,Open Drain,1,693,Manju Dey,16,M,"fever, nausea, watery diarrhea",2025-08-22,1,0,Up-to-date,0,0,3,1,1
+AS-10-03-0014,Rina Dutta,Karimganj,Patharkandi,3,Tap,No facility,Covered,Filtered,Open Drain,1,694,Lalita Sharma,82,M,abdominal cramps,2025-09-30,0,0,Up-to-date,0,1,1,0,0
+AS-13-03-0009,Raju Saikia,Dhubri,Bilasipara,3,Tap,Toilet,Covered,Boiled,Open Drain,1,695,Sushil Medhi,84,F,,2025-09-30,0,0,Up-to-date,0,0,0,0,0
+AS-04-04-0008,Jogen Gogoi,Jorhat,Dergaon,4,Handpump,Toilet,Covered,None,Open Drain,1,696,Bimal Kalita,39,M,,2025-09-28,0,1,Up-to-date,0,0,0,1,0
+AS-13-02-0006,Lalita Nath,Dhubri,Gauripur,2,Tap,Toilet,Covered,Boiled,Open Drain,1,697,Dipak Gogoi,30,M,,2025-08-22,0,0,Up-to-date,0,0,0,0,0
+AS-08-02-0008,Bhuban Roy,Nalbari,Tihu,2,Tap,No facility,Covered,None,Open Drain,0,698,Deepak Borah,28,M,"fever, headache",2025-08-30,0,0,None,0,1,2,0,0
+AS-05-03-0010,Rohit Chakraborty,Sivasagar,Gogamukh,3,Pond,Open,Uncovered,None,Burning,1,699,Ranjit Gogoi,81,M,,2025-08-20,1,0,None,1,1,0,1,0
+AS-15-04-0012,Raju Devi,Hailakandi,Aunai,4,Tap,Community,Uncovered,None,Open Drain,1,700,Rupali Pathak,41,F,fever,2025-08-07,0,0,Up-to-date,0,0,1,0,0
+AS-14-02-0015,Joya Kalita,Morigaon,Jagiroad,2,Tap,Toilet,Covered,None,Open Drain,1,701,Joya Kalita,14,F,,2025-09-03,0,0,Partial,0,0,0,0,0
+AS-10-03-0015,Kabita Sharma,Karimganj,Patharkandi,3,Handpump,Open,Covered,Boiled,Community Pit,0,702,Sushil Saikia,11,F,jaundice,2025-08-03,0,0,Up-to-date,0,1,1,0,1
+AS-15-04-0013,Sangeeta Dutta,Hailakandi,Aunai,4,Handpump,Community,Covered,Filtered,Septic Tank,1,703,Anjana Saikia,62,M,,2025-09-23,1,0,Up-to-date,0,0,0,1,0
+AS-02-03-0011,Lalita Pathak,Dibrugarh,Dibrugarh Town,3,Well,Community,Covered,Boiled,Burning,1,704,Sangeeta Phukan,81,M,"abdominal cramps, nausea",2025-08-06,0,0,Up-to-date,1,0,2,0,0
+AS-03-05-0012,Joya Das,Nagaon,Haibargaon,5,Well,Toilet,Covered,Boiled,Community Pit,0,705,Bibhash Devi,39,F,,2025-08-11,0,0,Up-to-date,1,0,0,0,0
+AS-02-02-0008,Rekha Deka,Dibrugarh,Chabua,2,Handpump,Toilet,Uncovered,None,Open Drain,0,706,Anjana Dey,19,M,,2025-09-07,0,0,Up-to-date,0,0,0,0,0
+AS-05-04-0012,Raju Boro,Sivasagar,Rangajan,4,Handpump,Toilet,Uncovered,None,Community Pit,1,707,Jogen Gogoi,47,M,,2025-09-11,0,0,Up-to-date,0,0,0,0,0
+AS-03-01-0012,Kabita Phukan,Nagaon,Dighalipukhuri,1,Well,Open,Covered,Boiled,Open Drain,0,708,Sushil Barman,32,F,,2025-08-06,0,0,None,1,1,0,0,0
+AS-04-02-0009,Sushil Medhi,Jorhat,Majuli,2,Handpump,Community,Uncovered,Boiled,Community Pit,0,709,Amitabh Sharma,56,F,,2025-09-08,0,0,Up-to-date,0,0,0,0,0
+AS-13-03-0010,Kabita Dutta,Dhubri,Bilasipara,3,Handpump,Toilet,Covered,Boiled,Open Drain,1,710,Bibhash Pathak,37,M,,2025-09-18,0,0,Unknown,0,0,0,0,0
+AS-14-05-0008,Shanta Saikia,Morigaon,Bhuragaon,5,Handpump,Toilet,Uncovered,None,Open Drain,1,711,Rohit Kalita,45,M,,2025-08-14,0,0,None,0,0,0,0,0
+AS-02-05-0011,Jogen Deka,Dibrugarh,Lakwa,5,River,Toilet,Uncovered,None,Open Drain,0,712,Indira Boro,37,F,,2025-09-15,0,0,Up-to-date,1,0,0,0,0
+AS-01-03-0009,Pranjal Boro,Kamrup,Jalukbari,3,Well,Community,Covered,None,Open Drain,1,713,Hitesh Nath,18,M,,2025-08-17,1,0,Up-to-date,1,0,0,1,0
+AS-02-02-0009,Hemanta Sharma,Dibrugarh,Chabua,2,Well,Toilet,Uncovered,None,Open Drain,0,714,Rupam Barman,29,M,,2025-09-18,1,0,Up-to-date,1,0,0,1,0
+AS-14-02-0016,Rohit Das,Morigaon,Jagiroad,2,Tap,Toilet,Covered,Filtered,Community Pit,1,715,Madhuri Borah,77,M,"fever, headache, nausea",2025-09-03,0,0,Up-to-date,0,0,3,0,0
+AS-07-04-0005,Soma Kalita,Barpeta,Kalgachia,4,Handpump,Toilet,Covered,Filtered,Community Pit,1,716,Rupam Devi,67,F,,2025-08-12,0,0,Unknown,0,0,0,0,0
+AS-09-03-0010,Purnima Saikia,Cachar,Dholai,3,Handpump,Community,Covered,Chlorinated,Community Pit,0,717,Hitesh Talukdar,87,M,,2025-09-23,0,0,Up-to-date,0,0,0,0,0
+AS-13-04-0007,Bibhash Roy,Dhubri,Golakganj,4,Handpump,Open,Covered,Chlorinated,Community Pit,0,718,Anjana Gogoi,66,M,"fever, nausea, watery diarrhea",2025-08-03,0,0,Up-to-date,0,1,3,0,1
+AS-08-02-0009,Madhuri Sharma,Nalbari,Tihu,2,Tap,Toilet,Covered,Filtered,Community Pit,1,719,Rupali Nath,65,F,,2025-08-17,0,0,Partial,0,0,0,0,0
+AS-14-01-0006,Pranjal Barua,Morigaon,Morigaon Town,1,Handpump,Community,Uncovered,Boiled,Burning,1,720,Rupam Dey,86,F,"abdominal cramps, fever",2025-09-07,1,0,None,0,0,2,1,0
+AS-04-04-0009,Anita Hazarika,Jorhat,Dergaon,4,Handpump,Toilet,Covered,Boiled,Septic Tank,0,721,Maya Pegu,16,M,,2025-08-23,1,1,Unknown,0,0,0,1,0
+AS-15-04-0014,Madan Chakraborty,Hailakandi,Aunai,4,Pond,Toilet,Uncovered,Chlorinated,Septic Tank,1,722,Bimal Das,89,F,,2025-08-12,0,0,None,1,0,0,0,0
+AS-04-05-0005,Sushil Boro,Jorhat,Charaideo,5,River,Open,Covered,Boiled,Community Pit,0,723,Mitali Sarma,18,F,"nausea, vomiting",2025-08-04,1,0,Partial,1,1,2,1,1
+AS-15-01-0010,Rupali Sharma,Hailakandi,Hailakandi Town,1,Well,Community,Uncovered,None,Community Pit,0,724,Madhuri Kalita,75,M,,2025-08-30,0,1,None,1,0,0,1,0
+AS-15-04-0015,Pabitra Nath,Hailakandi,Aunai,4,Handpump,Toilet,Covered,Boiled,Community Pit,1,725,Pabitra Hazarika,73,M,"abdominal cramps, nausea, vomiting",2025-09-23,0,0,Up-to-date,0,0,3,0,1
+AS-12-01-0007,Namita Phukan,Lakhimpur,North Lakhimpur,1,River,No facility,Covered,Filtered,Open Drain,0,726,Kalyani Chetia,72,F,vomiting,2025-08-27,0,0,Unknown,1,1,1,0,1
+AS-05-01-0013,Shanta Dey,Sivasagar,Nazira,1,Tap,Community,Uncovered,None,Septic Tank,0,727,Pranjal Sharma,72,M,,2025-09-14,0,0,Up-to-date,0,0,0,0,0
+AS-13-05-0008,Rohit Phukan,Dhubri,Fakiragram,5,River,Community,Covered,Filtered,Open Drain,1,728,Bibhash Sharma,35,M,"abdominal cramps, watery diarrhea",2025-08-20,0,0,Up-to-date,1,0,2,0,1
+AS-10-05-0011,Bibhash Medhi,Karimganj,Barkhola,5,Tap,Toilet,Uncovered,None,Septic Tank,0,729,Maya Sharma,22,F,,2025-08-25,0,0,Partial,0,0,0,0,0
+AS-13-02-0007,Kamalika Barua,Dhubri,Gauripur,2,Handpump,No facility,Covered,Chlorinated,Community Pit,0,730,Kamalika Hazarika,29,M,"vomiting, watery diarrhea",2025-08-13,0,0,Unknown,0,1,2,0,1
+AS-05-01-0014,Mitali Rajkhowa,Sivasagar,Nazira,1,Tap,Community,Uncovered,Filtered,Open Drain,0,731,Rina Hazarika,8,F,"abdominal cramps, bloody diarrhea, watery diarrhea",2025-09-24,1,0,Unknown,0,0,3,1,1
+AS-06-04-0012,Amitabh Medhi,Golaghat,Bokul,4,Pond,No facility,Covered,Boiled,Open Drain,0,732,Rohit Dey,23,F,,2025-08-23,0,0,Up-to-date,1,1,0,0,0
+AS-02-03-0012,Indira Hazarika,Dibrugarh,Dibrugarh Town,3,Tap,Toilet,Covered,Filtered,Septic Tank,0,733,Mitali Dey,34,M,,2025-08-10,0,0,Up-to-date,0,0,0,0,0
+AS-01-01-0013,Bhuban Das,Kamrup,Borbari,1,Pond,No facility,Covered,None,Open Drain,1,734,Malati Sharma,63,F,,2025-09-17,1,0,Up-to-date,1,1,0,1,0
+AS-13-05-0009,Kamalika Pegu,Dhubri,Fakiragram,5,Well,Toilet,Uncovered,None,Septic Tank,0,735,Soma Bora,13,F,,2025-08-01,0,1,Up-to-date,1,0,0,1,0
+AS-11-02-0009,Hitesh Pathak,Sonitpur,Gohpur,2,Well,Open,Covered,Filtered,Septic Tank,1,736,Raju Gogoi,72,F,headache,2025-08-25,0,0,None,1,1,1,0,0
+AS-06-03-0015,Pradip Boro,Golaghat,Amritpur,3,Handpump,Community,Covered,Boiled,Community Pit,0,737,Sushil Dey,74,F,,2025-09-04,0,0,Up-to-date,0,0,0,0,0
+AS-03-05-0013,Pabitra Sharma,Nagaon,Haibargaon,5,River,Community,Uncovered,None,Septic Tank,0,738,Anjana Phukan,20,F,bloody diarrhea,2025-09-25,1,0,Unknown,1,0,1,1,1
+AS-14-04-0011,Pradip Borah,Morigaon,Mayong,4,Pond,Toilet,Uncovered,None,Community Pit,0,739,Rina Sarma,13,F,,2025-08-07,0,0,None,1,0,0,0,0
+AS-14-05-0009,Amitabh Chetia,Morigaon,Bhuragaon,5,River,Community,Covered,Filtered,Burning,0,740,Bhuban Gogoi,25,F,,2025-09-28,0,0,Up-to-date,1,0,0,0,0
+AS-01-04-0012,Kalyani Talukdar,Kamrup,Mirza,4,Handpump,Toilet,Uncovered,Filtered,Open Drain,0,741,Hitesh Gogoi,46,M,"fever, jaundice, nausea, watery diarrhea",2025-08-16,0,0,Up-to-date,0,0,4,0,1
+AS-01-04-0013,Maya Chetia,Kamrup,Mirza,4,Tap,Open,Uncovered,None,Open Drain,1,742,Madhuri Borah,26,F,,2025-08-29,0,0,Up-to-date,0,1,0,0,0
+AS-03-03-0011,Bhaskar Sharma,Nagaon,Kaliabor,3,Well,Toilet,Covered,Filtered,Open Drain,0,743,Bhaskar Sharma,63,M,"jaundice, watery diarrhea",2025-08-12,1,0,Partial,1,0,2,1,1
+AS-02-04-0009,Mitali Rajkhowa,Dibrugarh,Tinisukia Gaon,4,Pond,Toilet,Covered,Filtered,Septic Tank,1,744,Nayan Barua,79,F,,2025-08-09,0,0,Unknown,1,0,0,0,0
+AS-02-03-0013,Bhuban Barman,Dibrugarh,Dibrugarh Town,3,Well,Toilet,Covered,Filtered,Open Drain,1,745,Rohit Devi,40,M,,2025-09-17,0,0,Up-to-date,1,0,0,0,0
+AS-03-05-0014,Anita Chakraborty,Nagaon,Haibargaon,5,Handpump,Toilet,Covered,None,Septic Tank,1,746,Kabita Bora,18,F,vomiting,2025-08-04,1,0,Partial,0,0,1,1,1
+AS-12-04-0012,Anita Hazarika,Lakhimpur,Narayanpur,4,Tap,Toilet,Covered,None,Community Pit,0,747,Gopal Hazarika,16,F,jaundice,2025-08-18,1,0,Up-to-date,0,0,1,1,1
+AS-04-04-0010,Ranjit Barua,Jorhat,Dergaon,4,Well,Open,Uncovered,Filtered,Septic Tank,1,748,Jogen Barua,66,M,jaundice,2025-09-14,0,0,Up-to-date,1,1,1,0,1
+AS-02-01-0013,Jogen Das,Dibrugarh,Nalapara,1,Tap,Toilet,Covered,None,Community Pit,0,749,Gopal Talukdar,4,F,,2025-09-18,1,0,Up-to-date,0,0,0,1,0
+AS-08-04-0014,Dipak Devi,Nalbari,Moriya,4,Well,Community,Covered,Boiled,Open Drain,1,750,Dipak Devi,51,F,,2025-08-07,0,0,Up-to-date,1,0,0,0,0
+AS-10-04-0015,Sangeeta Hazarika,Karimganj,Hasanpur,4,Handpump,Toilet,Covered,Filtered,Open Drain,0,751,Madhuri Kalita,90,F,headache,2025-08-15,0,0,Up-to-date,0,0,1,0,0
+AS-02-04-0010,Amitabh Pathak,Dibrugarh,Tinisukia Gaon,4,Handpump,Community,Uncovered,Filtered,Open Drain,1,752,Raju Pathak,71,F,,2025-09-08,0,0,Up-to-date,0,0,0,0,0
+AS-09-05-0014,Mrinmoyee Bora,Cachar,Hailakandi Town,5,River,Toilet,Covered,Chlorinated,Community Pit,0,753,Malati Barman,32,M,severe dehydration,2025-08-23,0,1,Up-to-date,1,0,1,1,1
+AS-13-03-0011,Purnima Sarma,Dhubri,Bilasipara,3,Tap,Toilet,Covered,None,Open Drain,1,754,Mrinmoyee Gogoi,72,M,"jaundice, vomiting",2025-09-28,0,0,Partial,0,0,2,0,1
+AS-06-02-0010,Kalpana Chetia,Golaghat,Sarupathar,2,River,Open,Uncovered,None,Burning,0,755,Jogen Hazarika,10,M,,2025-08-22,1,0,None,1,1,0,1,0
+AS-04-05-0006,Maya Pegu,Jorhat,Charaideo,5,Handpump,No facility,Uncovered,None,Open Drain,0,756,Anita Sarma,56,F,"abdominal cramps, jaundice, nausea",2025-08-24,1,0,Up-to-date,0,1,3,1,1
+AS-07-01-0008,Shanta Gogoi,Barpeta,Barpeta Road,1,Tap,Community,Uncovered,Filtered,Septic Tank,0,757,Shanta Gogoi,68,M,,2025-09-05,0,0,None,0,0,0,0,0
+AS-05-02-0009,Manju Borah,Sivasagar,Amguri,2,Well,Community,Covered,Boiled,Community Pit,0,758,Anju Gogoi,41,M,,2025-09-28,0,0,Up-to-date,1,0,0,0,0
+AS-08-05-0008,Kalpana Saikia,Nalbari,Bhomoraguri,5,Handpump,No facility,Covered,None,Open Drain,1,759,Joya Gogoi,89,F,,2025-08-25,0,0,Up-to-date,0,1,0,0,0
+AS-12-02-0007,Malati Barman,Lakhimpur,Bihpuria,2,Pond,Open,Covered,Boiled,Open Drain,0,760,Malati Barman,60,M,,2025-09-28,1,1,Up-to-date,1,1,0,1,0
+AS-06-04-0013,Rupali Borah,Golaghat,Bokul,4,Tap,Community,Uncovered,Boiled,Burning,0,761,Gopal Saikia,28,M,"abdominal cramps, jaundice",2025-08-27,0,0,Up-to-date,0,0,2,0,1
+AS-13-04-0008,Bibhash Talukdar,Dhubri,Golakganj,4,Handpump,Toilet,Covered,Boiled,Burning,0,762,Lalita Saikia,40,M,,2025-08-31,0,0,Unknown,0,0,0,0,0
+AS-05-01-0015,Pradip Gogoi,Sivasagar,Nazira,1,Well,Community,Covered,None,Community Pit,0,763,Chandana Deka,87,F,,2025-08-25,1,0,None,1,0,0,1,0
+AS-01-04-0014,Sushil Phukan,Kamrup,Mirza,4,Well,Toilet,Covered,Boiled,Community Pit,1,764,Sushil Phukan,60,M,,2025-08-24,0,0,Partial,1,0,0,0,0
+AS-08-01-0014,Madhuri Hazarika,Nalbari,Nalbari Town,1,Well,Open,Covered,Chlorinated,Open Drain,1,765,Maya Dutta,13,F,,2025-08-22,1,0,Up-to-date,1,1,0,1,0
+AS-05-01-0016,Malati Sarma,Sivasagar,Nazira,1,Handpump,Open,Uncovered,None,Septic Tank,0,766,Madan Rajkhowa,29,F,"severe dehydration, watery diarrhea",2025-09-20,1,0,Partial,0,1,2,1,1
+AS-03-03-0012,Pabitra Roy,Nagaon,Kaliabor,3,Tap,Toilet,Covered,None,Open Drain,0,767,Sunil Sharma,77,F,,2025-09-15,0,0,None,0,0,0,0,0
+AS-06-01-0009,Malati Chetia,Golaghat,Golaghat Town,1,Well,Community,Covered,None,Community Pit,1,768,Hemanta Chakraborty,55,M,,2025-09-24,0,0,None,1,0,0,0,0
+AS-01-01-0014,Chandana Sharma,Kamrup,Borbari,1,Well,Toilet,Covered,None,Open Drain,1,769,Lalita Sarma,19,F,headache,2025-08-11,1,0,Partial,1,0,1,1,0
+AS-12-02-0008,Rohit Gogoi,Lakhimpur,Bihpuria,2,Tap,Toilet,Covered,Filtered,Septic Tank,0,770,Rohit Gogoi,31,M,,2025-09-22,0,0,Up-to-date,0,0,0,0,0
+AS-01-05-0010,Rina Saikia,Kamrup,Hajo,5,Pond,Toilet,Uncovered,Filtered,Community Pit,0,771,Madan Barua,44,F,"abdominal cramps, nausea",2025-09-18,0,0,None,1,0,2,0,0
+AS-13-05-0010,Madhuri Chakraborty,Dhubri,Fakiragram,5,Well,Community,Covered,None,Septic Tank,0,772,Kalyani Barman,49,M,"fever, jaundice",2025-09-16,1,0,None,1,0,2,1,1
+AS-15-01-0011,Indira Saikia,Hailakandi,Hailakandi Town,1,Tap,No facility,Uncovered,None,Open Drain,0,773,Bimal Roy,66,M,,2025-09-06,0,0,Up-to-date,0,1,0,0,0
+AS-07-01-0009,Madan Saikia,Barpeta,Barpeta Road,1,Handpump,Community,Covered,Boiled,Septic Tank,1,774,Madan Saikia,1,F,"abdominal cramps, vomiting",2025-08-18,1,0,Partial,0,0,2,1,1
+AS-11-01-0009,Pabitra Saikia,Sonitpur,Tezpur,1,Well,Open,Covered,Chlorinated,Septic Tank,0,775,Pabitra Saikia,20,M,"nausea, severe dehydration, watery diarrhea",2025-09-08,0,0,Up-to-date,1,1,3,0,1
+AS-01-03-0010,Dipak Gogoi,Kamrup,Jalukbari,3,River,Toilet,Covered,Boiled,Community Pit,0,776,Kamalika Gogoi,34,M,"abdominal cramps, severe dehydration, watery diarrhea",2025-09-22,0,0,Partial,1,0,3,0,1
+AS-05-03-0011,Kamal Kalita,Sivasagar,Gogamukh,3,Well,Community,Covered,Boiled,Burning,1,777,Kamal Gogoi,21,M,watery diarrhea,2025-09-02,1,0,Partial,1,0,1,1,1
+AS-06-05-0009,Bhuban Bora,Golaghat,Dergaon,5,Well,Toilet,Covered,Filtered,Open Drain,1,778,Indira Hazarika,60,F,,2025-08-04,0,0,Partial,1,0,0,0,0
+AS-03-04-0008,Joya Borah,Nagaon,Hojai Town,4,Handpump,Toilet,Covered,Filtered,Septic Tank,1,779,Pranjal Nath,53,M,,2025-09-27,0,0,Up-to-date,0,0,0,0,0
+AS-02-02-0010,Kamalika Chetia,Dibrugarh,Chabua,2,Handpump,Open,Covered,None,Open Drain,1,780,Jogen Dutta,87,M,abdominal cramps,2025-09-04,1,0,Up-to-date,0,1,1,1,0
+AS-13-02-0008,Madan Dey,Dhubri,Gauripur,2,Tap,Community,Covered,None,Community Pit,0,781,Dipak Kalita,31,M,"abdominal cramps, nausea",2025-08-10,0,0,Unknown,0,0,2,0,0
+AS-15-03-0009,Bhuban Devi,Hailakandi,Lala,3,Well,Toilet,Uncovered,None,Open Drain,1,782,Anjana Nath,18,M,,2025-08-24,0,0,Partial,1,0,0,0,0
+AS-13-02-0009,Purnima Deka,Dhubri,Gauripur,2,Well,Open,Covered,Filtered,Community Pit,1,783,Niranjan Gogoi,49,M,,2025-09-09,0,0,Up-to-date,1,1,0,0,0
+AS-01-05-0011,Namita Rajkhowa,Kamrup,Hajo,5,Tap,Toilet,Uncovered,Chlorinated,Community Pit,0,784,Manju Barman,35,F,jaundice,2025-08-06,0,0,Partial,0,0,1,0,1
+AS-11-03-0013,Sangeeta Medhi,Sonitpur,Bhuragaon,3,Handpump,Toilet,Covered,None,Burning,0,785,Niranjan Deka,4,F,nausea,2025-08-10,1,0,Up-to-date,0,0,1,1,0
+AS-13-01-0011,Kalpana Chetia,Dhubri,Dhubri Town,1,Tap,Toilet,Covered,Filtered,Open Drain,0,786,Gopal Medhi,58,F,,2025-08-07,0,0,Up-to-date,0,0,0,0,0
+AS-06-04-0014,Bhuban Roy,Golaghat,Bokul,4,River,Toilet,Covered,Chlorinated,Burning,0,787,Mrinmoyee Devi,48,F,loss of appetite,2025-08-09,0,0,Partial,1,0,1,0,0
+AS-03-01-0013,Hemanta Chetia,Nagaon,Dighalipukhuri,1,Handpump,Toilet,Uncovered,None,Community Pit,0,788,Bhuban Sarma,33,F,,2025-09-18,0,0,Unknown,0,0,0,0,0
+AS-05-02-0010,Bibhash Gogoi,Sivasagar,Amguri,2,River,Toilet,Covered,Filtered,Community Pit,1,789,Bibhash Gogoi,40,F,,2025-08-25,0,1,Up-to-date,1,0,0,1,0
+AS-10-03-0016,Sangeeta Chakraborty,Karimganj,Patharkandi,3,Well,Toilet,Covered,Filtered,Community Pit,0,790,Rohit Gogoi,89,F,,2025-08-26,0,0,Partial,1,0,0,0,0
+AS-02-02-0011,Sangeeta Phukan,Dibrugarh,Chabua,2,Handpump,Toilet,Covered,None,Open Drain,1,791,Malati Sharma,79,F,,2025-08-05,0,0,Partial,0,0,0,0,0
+AS-06-03-0016,Mitali Deka,Golaghat,Amritpur,3,Tap,Open,Covered,Boiled,Septic Tank,0,792,Ranjit Talukdar,13,F,"fever, watery diarrhea",2025-08-27,1,0,Up-to-date,0,1,2,1,1
+AS-07-02-0011,Raju Hazarika,Barpeta,Pathsala,2,Handpump,Open,Covered,Boiled,Community Pit,1,793,Rina Borah,60,M,,2025-08-29,0,1,Up-to-date,0,1,0,1,0
+AS-07-02-0012,Nayan Kalita,Barpeta,Pathsala,2,Tap,Toilet,Uncovered,Chlorinated,Burning,0,794,Anju Roy,38,F,"abdominal cramps, nausea",2025-08-14,0,0,Up-to-date,0,0,2,0,0
+AS-06-04-0015,Hemanta Saikia,Golaghat,Bokul,4,River,Toilet,Uncovered,None,Burning,1,795,Bibhash Dutta,45,M,watery diarrhea,2025-08-02,0,0,Unknown,1,0,1,0,1
+AS-03-02-0010,Kamal Rajkhowa,Nagaon,Samaguri,2,Handpump,Community,Covered,Boiled,Open Drain,0,796,Kamal Das,80,M,nausea,2025-09-27,0,0,None,0,0,1,0,0
+AS-09-02-0008,Soma Gogoi,Cachar,Lakhipur,2,Handpump,Toilet,Covered,Chlorinated,Open Drain,0,797,Sunil Pegu,55,M,,2025-09-04,1,0,Partial,0,0,0,1,0
+AS-03-03-0013,Shanta Saikia,Nagaon,Kaliabor,3,River,Toilet,Uncovered,Boiled,Septic Tank,0,798,Shanta Dey,63,F,,2025-08-29,1,0,Up-to-date,1,0,0,1,0
+AS-12-03-0005,Joya Sharma,Lakhimpur,Dhakuakhana,3,Handpump,Toilet,Uncovered,Chlorinated,Septic Tank,0,799,Joya Sharma,57,F,,2025-08-28,1,0,Unknown,0,0,0,1,0
+AS-08-05-0009,Bibhash Sharma,Nalbari,Bhomoraguri,5,Well,Open,Covered,Boiled,Community Pit,0,800,Nayan Pathak,62,F,,2025-08-12,0,0,Up-to-date,1,1,0,0,0
+AS-14-02-0017,Pranjal Gogoi,Morigaon,Jagiroad,2,Tap,Open,Covered,None,Open Drain,0,801,Pranjal Gogoi,34,M,"abdominal cramps, jaundice",2025-08-20,0,0,Up-to-date,0,1,2,0,1
+AS-15-04-0016,Mitali Dutta,Hailakandi,Aunai,4,Well,Community,Covered,Filtered,Septic Tank,0,802,Shanta Medhi,58,F,,2025-08-07,0,0,Up-to-date,1,0,0,0,0
+AS-11-03-0014,Kabita Nath,Sonitpur,Bhuragaon,3,Handpump,Toilet,Uncovered,None,Septic Tank,1,803,Soma Borah,35,F,,2025-08-08,0,0,Up-to-date,0,0,0,0,0
+AS-09-04-0007,Raju Pathak,Cachar,Katigorah,4,River,Toilet,Uncovered,Boiled,Open Drain,1,804,Niranjan Gogoi,12,M,,2025-08-10,1,0,None,1,0,0,1,0
+AS-10-04-0016,Rohit Dutta,Karimganj,Hasanpur,4,Tap,Community,Covered,Chlorinated,Community Pit,1,805,Namita Phukan,61,F,bloody diarrhea,2025-08-06,1,0,Up-to-date,0,0,1,1,1
+AS-06-04-0016,Namita Chetia,Golaghat,Bokul,4,Well,No facility,Uncovered,Chlorinated,Burning,1,806,Anju Gogoi,61,F,"fever, nausea, vomiting",2025-08-01,0,0,Up-to-date,1,1,3,0,1
+AS-01-03-0011,Pranjal Devi,Kamrup,Jalukbari,3,Tap,Toilet,Covered,Chlorinated,Septic Tank,0,807,Joya Das,53,F,,2025-08-02,0,0,Up-to-date,0,0,0,0,0
+AS-09-03-0011,Madhuri Gogoi,Cachar,Dholai,3,Handpump,No facility,Covered,None,Open Drain,0,808,Raju Medhi,65,F,"abdominal cramps, fever",2025-09-18,1,0,Partial,0,1,2,1,0
+AS-07-05-0006,Pabitra Saikia,Barpeta,Bhawanipur,5,Handpump,Toilet,Covered,Filtered,Open Drain,1,809,Rohit Sharma,39,F,"abdominal cramps, nausea",2025-09-04,1,0,Partial,0,0,2,1,0
+AS-01-04-0015,Pranjal Pathak,Kamrup,Mirza,4,Handpump,Toilet,Uncovered,None,Open Drain,0,810,Shanta Nath,51,F,,2025-09-09,1,0,Up-to-date,0,0,0,1,0
+AS-04-04-0011,Amitabh Bora,Jorhat,Dergaon,4,Handpump,Toilet,Covered,Chlorinated,Open Drain,1,811,Bibhash Saikia,57,M,,2025-08-22,0,0,None,0,0,0,0,0
+AS-03-03-0014,Purnima Medhi,Nagaon,Kaliabor,3,Handpump,Toilet,Uncovered,Filtered,Burning,1,812,Chandana Rajkhowa,86,M,nausea,2025-09-23,0,0,Up-to-date,0,0,1,0,0
+AS-14-05-0010,Anju Sarma,Morigaon,Bhuragaon,5,Well,No facility,Covered,Boiled,Community Pit,0,813,Rupam Dutta,13,M,,2025-09-06,0,0,Up-to-date,1,1,0,0,0
+AS-15-01-0012,Kamalika Pathak,Hailakandi,Hailakandi Town,1,Well,Toilet,Covered,Filtered,Burning,0,814,Mitali Pathak,77,F,,2025-08-31,0,0,Up-to-date,1,0,0,0,0
+AS-07-05-0007,Bibhash Dutta,Barpeta,Bhawanipur,5,River,Toilet,Uncovered,Boiled,Open Drain,0,815,Pranjal Gogoi,56,F,,2025-08-31,0,0,Partial,1,0,0,0,0
+AS-14-05-0011,Hemanta Sharma,Morigaon,Bhuragaon,5,Handpump,Toilet,Covered,None,Open Drain,0,816,Rupam Nath,3,F,"abdominal cramps, fever",2025-08-27,0,0,Partial,0,0,2,0,0
+AS-11-01-0010,Niranjan Saikia,Sonitpur,Tezpur,1,Well,Toilet,Covered,None,Burning,1,817,Joya Dey,56,F,,2025-08-05,0,0,Partial,1,0,0,0,0
+AS-07-03-0012,Hemanta Medhi,Barpeta,Chenga,3,River,Toilet,Covered,None,Community Pit,0,818,Amitabh Barman,77,F,,2025-09-12,0,0,Up-to-date,1,0,0,0,0
+AS-13-05-0011,Hemanta Borah,Dhubri,Fakiragram,5,Tap,Open,Covered,None,Community Pit,0,819,Rohit Saikia,56,M,,2025-08-13,0,0,Up-to-date,0,1,0,0,0
+AS-05-02-0011,Kalpana Barman,Sivasagar,Amguri,2,River,Toilet,Covered,None,Community Pit,1,820,Deepak Rajkhowa,81,M,,2025-09-18,0,0,Partial,1,0,0,0,0
+AS-01-04-0016,Ranjit Boro,Kamrup,Mirza,4,Handpump,Open,Covered,Boiled,Community Pit,0,821,Anita Pegu,10,F,,2025-09-28,0,0,Up-to-date,0,1,0,0,0
+AS-08-01-0015,Maya Nath,Nalbari,Nalbari Town,1,River,Open,Covered,Chlorinated,Burning,0,822,Pradip Pegu,86,F,fever,2025-09-30,0,0,Partial,1,1,1,0,0
+AS-01-05-0012,Namita Borah,Kamrup,Hajo,5,Handpump,Open,Uncovered,None,Open Drain,0,823,Pabitra Borah,36,F,,2025-09-07,0,0,Up-to-date,0,1,0,0,0
+AS-09-03-0012,Mitali Gogoi,Cachar,Dholai,3,Tap,No facility,Covered,Boiled,Community Pit,1,824,Mitali Gogoi,41,F,,2025-09-23,0,0,Up-to-date,0,1,0,0,0
+AS-10-02-0011,Bhuban Das,Karimganj,Badarpur,2,Tap,Toilet,Covered,Boiled,Burning,1,825,Rupam Pegu,15,F,,2025-08-04,0,0,Unknown,0,0,0,0,0
+AS-02-05-0012,Bimal Borah,Dibrugarh,Lakwa,5,Well,Toilet,Uncovered,Filtered,Burning,0,826,Rupam Chakraborty,81,M,vomiting,2025-08-20,0,1,Partial,1,0,1,1,1
+AS-11-04-0010,Rupali Gogoi,Sonitpur,Behali,4,Tap,Open,Covered,Boiled,Community Pit,0,827,Kabita Medhi,57,F,,2025-09-09,0,1,None,0,1,0,1,0
+AS-05-03-0012,Joya Borah,Sivasagar,Gogamukh,3,Handpump,Toilet,Covered,Boiled,Community Pit,1,828,Gopal Hazarika,41,F,,2025-09-03,0,0,None,0,0,0,0,0
+AS-01-01-0015,Mitali Nath,Kamrup,Borbari,1,Well,Toilet,Covered,Filtered,Burning,0,829,Bhuban Devi,73,F,nausea,2025-08-16,0,1,None,1,0,1,1,0
+AS-06-05-0010,Mitali Das,Golaghat,Dergaon,5,Well,Toilet,Uncovered,Boiled,Community Pit,1,830,Rina Nath,32,F,,2025-09-04,0,0,Up-to-date,1,0,0,0,0
+AS-01-01-0016,Maya Borah,Kamrup,Borbari,1,Tap,Open,Covered,None,Open Drain,0,831,Bhuban Deka,14,F,,2025-09-03,1,0,Unknown,0,1,0,1,0
+AS-06-02-0011,Bhuban Chakraborty,Golaghat,Sarupathar,2,Handpump,Toilet,Covered,None,Open Drain,1,832,Sangeeta Borah,30,F,"jaundice, watery diarrhea",2025-09-17,0,0,None,0,0,2,0,1
+AS-14-05-0012,Anjana Borah,Morigaon,Bhuragaon,5,Handpump,Toilet,Covered,Filtered,Septic Tank,0,833,Rupam Roy,20,M,,2025-08-04,1,0,None,0,0,0,1,0
+AS-14-03-0009,Kamalika Pegu,Morigaon,Laharighat,3,Well,Toilet,Covered,Filtered,Septic Tank,1,834,Kamalika Dutta,47,F,"fever, severe dehydration, vomiting",2025-08-26,0,0,Partial,1,0,3,0,1
+AS-09-03-0013,Mitali Chetia,Cachar,Dholai,3,Tap,Open,Uncovered,Boiled,Community Pit,1,835,Bibhash Gogoi,52,F,,2025-08-14,0,0,Up-to-date,0,1,0,0,0
+AS-02-04-0011,Malati Dutta,Dibrugarh,Tinisukia Gaon,4,River,Open,Covered,Boiled,Community Pit,1,836,Pradip Das,43,M,"bloody diarrhea, fever",2025-08-22,1,0,Partial,1,1,2,1,1
+AS-05-02-0012,Joya Dutta,Sivasagar,Amguri,2,Tap,Toilet,Uncovered,Filtered,Open Drain,1,837,Amitabh Borah,31,F,fever,2025-08-01,0,0,Up-to-date,0,0,1,0,0
+AS-02-05-0013,Mrinmoyee Saikia,Dibrugarh,Lakwa,5,Tap,Open,Covered,Filtered,Septic Tank,1,838,Namita Sarma,50,F,,2025-09-19,0,0,Up-to-date,0,1,0,0,0
+AS-05-01-0017,Namita Pathak,Sivasagar,Nazira,1,Tap,Toilet,Covered,None,Open Drain,0,839,Dipak Sharma,79,M,,2025-08-26,0,0,None,0,0,0,0,0
+AS-09-03-0014,Gopal Borah,Cachar,Dholai,3,Well,Open,Uncovered,None,Open Drain,0,840,Bhuban Sarma,12,F,,2025-09-20,1,0,Up-to-date,1,1,0,1,0
+AS-14-05-0013,Malati Roy,Morigaon,Bhuragaon,5,Handpump,Toilet,Uncovered,Boiled,Open Drain,0,841,Nayan Devi,36,F,,2025-08-14,0,0,Up-to-date,0,0,0,0,0
+AS-11-02-0010,Bhaskar Hazarika,Sonitpur,Gohpur,2,Tap,Open,Covered,Boiled,Septic Tank,0,842,Pabitra Borah,21,F,"nausea, vomiting",2025-08-15,1,0,Unknown,0,1,2,1,1
+AS-05-03-0013,Hitesh Bora,Sivasagar,Gogamukh,3,Well,Community,Covered,Filtered,Septic Tank,0,843,Kamalika Sharma,45,M,headache,2025-09-27,0,0,None,1,0,1,0,0
+AS-15-05-0016,Amitabh Pegu,Hailakandi,Haflong,5,Tap,Open,Covered,None,Septic Tank,1,844,Soma Borah,75,M,abdominal cramps,2025-09-10,0,0,Partial,0,1,1,0,0
+AS-11-02-0011,Kalpana Hazarika,Sonitpur,Gohpur,2,Tap,Community,Covered,Chlorinated,Open Drain,0,845,Pradip Borah,66,F,,2025-09-09,0,0,Up-to-date,0,0,0,0,0
+AS-13-03-0012,Bibhash Pegu,Dhubri,Bilasipara,3,Handpump,Toilet,Covered,Boiled,Community Pit,1,846,Manju Phukan,24,F,watery diarrhea,2025-08-31,0,0,Up-to-date,0,0,1,0,1
+AS-02-04-0012,Pabitra Dey,Dibrugarh,Tinisukia Gaon,4,Well,No facility,Uncovered,None,Septic Tank,0,847,Ranjit Hazarika,54,M,"abdominal cramps, fever",2025-09-11,0,0,Up-to-date,1,1,2,0,0
+AS-14-02-0018,Lalita Das,Morigaon,Jagiroad,2,Tap,Toilet,Uncovered,None,Septic Tank,0,848,Anita Sarma,59,F,"headache, loss of appetite",2025-09-20,0,0,Up-to-date,0,0,2,0,0
+AS-06-05-0011,Sushil Hazarika,Golaghat,Dergaon,5,Well,Open,Covered,None,Septic Tank,1,849,Bhuban Chakraborty,9,F,,2025-09-05,1,0,Up-to-date,1,1,0,1,0
+AS-03-05-0015,Sangeeta Medhi,Nagaon,Haibargaon,5,Handpump,Community,Covered,None,Community Pit,0,850,Anita Medhi,14,M,watery diarrhea,2025-08-29,0,0,Up-to-date,0,0,1,0,1
+AS-08-01-0016,Kalyani Medhi,Nalbari,Nalbari Town,1,Well,Community,Uncovered,Filtered,Community Pit,0,851,Dipak Boro,71,F,,2025-08-06,0,0,Unknown,1,0,0,0,0
+AS-14-02-0019,Chandana Roy,Morigaon,Jagiroad,2,Tap,Open,Covered,Boiled,Septic Tank,0,852,Chandana Roy,2,F,,2025-08-07,1,1,Unknown,0,1,0,1,0
+AS-08-01-0017,Raju Dey,Nalbari,Nalbari Town,1,Handpump,Toilet,Uncovered,Boiled,Open Drain,0,853,Chandana Chetia,63,F,"jaundice, nausea",2025-08-30,0,0,Up-to-date,0,0,2,0,1
+AS-10-02-0012,Rekha Pegu,Karimganj,Badarpur,2,Well,Community,Covered,None,Septic Tank,0,854,Deepak Talukdar,5,M,,2025-08-18,1,0,Up-to-date,1,0,0,1,0
+AS-11-01-0011,Rupali Pathak,Sonitpur,Tezpur,1,River,Toilet,Covered,None,Community Pit,1,855,Dipak Gogoi,71,F,,2025-09-29,0,0,Up-to-date,1,0,0,0,0
+AS-05-04-0013,Deepak Chakraborty,Sivasagar,Rangajan,4,Well,Community,Covered,None,Community Pit,0,856,Ranjit Borah,74,M,severe dehydration,2025-08-15,0,0,Up-to-date,1,0,1,0,1
+AS-14-04-0012,Shanta Barman,Morigaon,Mayong,4,Handpump,Toilet,Covered,Boiled,Septic Tank,0,857,Shanta Sharma,7,F,"fever, watery diarrhea",2025-08-16,0,0,Unknown,0,0,2,0,1
+AS-03-05-0016,Madan Chakraborty,Nagaon,Haibargaon,5,Tap,No facility,Covered,Filtered,Open Drain,0,858,Madan Chakraborty,40,M,"bloody diarrhea, vomiting, watery diarrhea",2025-08-18,0,0,Partial,0,1,3,0,1
+AS-08-04-0015,Bibhash Dutta,Nalbari,Moriya,4,Tap,No facility,Covered,None,Septic Tank,0,859,Hitesh Roy,77,M,,2025-08-09,0,0,Partial,0,1,0,0,0
+AS-01-03-0012,Bibhash Saikia,Kamrup,Jalukbari,3,Tap,No facility,Covered,Filtered,Septic Tank,1,860,Hitesh Phukan,74,M,,2025-08-23,0,0,Partial,0,1,0,0,0
+AS-09-04-0008,Kalpana Deka,Cachar,Katigorah,4,Handpump,Toilet,Covered,None,Septic Tank,1,861,Chandana Dutta,47,M,,2025-09-25,0,0,Up-to-date,0,0,0,0,0
+AS-15-04-0017,Rekha Devi,Hailakandi,Aunai,4,Well,Community,Covered,Boiled,Open Drain,1,862,Dipak Gogoi,56,F,,2025-08-21,0,1,Up-to-date,1,0,0,1,0
+AS-10-03-0017,Gopal Medhi,Karimganj,Patharkandi,3,Handpump,Toilet,Covered,Boiled,Septic Tank,1,863,Gopal Medhi,33,F,,2025-08-28,0,0,Up-to-date,0,0,0,0,0
+AS-15-05-0017,Pranjal Bora,Hailakandi,Haflong,5,Handpump,Open,Uncovered,Boiled,Open Drain,0,864,Pranjal Bora,38,M,,2025-09-16,0,1,Up-to-date,0,1,0,1,0
+AS-05-04-0014,Deepak Borah,Sivasagar,Rangajan,4,Handpump,Toilet,Covered,None,Community Pit,0,865,Deepak Chakraborty,39,F,,2025-08-11,0,0,Up-to-date,0,0,0,0,0
+AS-04-04-0012,Raju Chetia,Jorhat,Dergaon,4,Pond,Community,Covered,Boiled,Septic Tank,1,866,Raju Chetia,32,F,,2025-08-23,0,0,Partial,1,0,0,0,0
+AS-14-04-0013,Kabita Kalita,Morigaon,Mayong,4,Well,Open,Covered,Chlorinated,Open Drain,1,867,Bhaskar Nath,83,F,,2025-08-18,0,0,Up-to-date,1,1,0,0,0
+AS-04-04-0013,Anjana Kalita,Jorhat,Dergaon,4,Handpump,Open,Covered,Boiled,Open Drain,0,868,Kalpana Devi,12,M,,2025-08-26,1,0,Up-to-date,0,1,0,1,0
+AS-12-04-0013,Kalpana Chetia,Lakhimpur,Narayanpur,4,Well,Toilet,Covered,None,Community Pit,0,869,Chandana Nath,44,F,watery diarrhea,2025-09-19,0,0,Partial,1,0,1,0,1
+AS-05-03-0014,Deepak Dutta,Sivasagar,Gogamukh,3,Handpump,Toilet,Covered,Boiled,Open Drain,0,870,Sunil Das,25,M,nausea,2025-08-08,0,0,Partial,0,0,1,0,0
+AS-12-05-0008,Jogen Borah,Lakhimpur,Ghilamara,5,River,Community,Covered,Filtered,Community Pit,0,871,Jogen Borah,60,M,,2025-09-09,0,0,Partial,1,0,0,0,0
+AS-10-02-0013,Hemanta Deka,Karimganj,Badarpur,2,Well,Community,Covered,None,Open Drain,0,872,Rupali Barman,36,M,"fever, watery diarrhea",2025-08-08,0,0,Partial,1,0,2,0,1
+AS-05-02-0013,Indira Saikia,Sivasagar,Amguri,2,Tap,Toilet,Covered,Chlorinated,Burning,1,873,Namita Boro,26,M,headache,2025-08-27,0,0,Up-to-date,0,0,1,0,0
+AS-05-05-0015,Rupam Pegu,Sivasagar,Sivasagar Town,5,River,No facility,Covered,Chlorinated,Burning,0,874,Jogen Deka,60,M,,2025-09-05,0,0,None,1,1,0,0,0
+AS-02-04-0013,Maya Barua,Dibrugarh,Tinisukia Gaon,4,River,Open,Covered,Boiled,Community Pit,0,875,Maya Barua,20,F,watery diarrhea,2025-09-08,0,0,Up-to-date,1,1,1,0,1
+AS-07-01-0010,Sushil Gogoi,Barpeta,Barpeta Road,1,Well,Toilet,Uncovered,None,Septic Tank,0,876,Purnima Barua,15,M,,2025-08-19,0,0,Up-to-date,1,0,0,0,0
+AS-13-04-0009,Bimal Talukdar,Dhubri,Golakganj,4,River,No facility,Covered,Boiled,Open Drain,0,877,Nayan Dey,9,M,,2025-09-19,1,0,Up-to-date,1,1,0,1,0
+AS-02-02-0012,Mitali Chakraborty,Dibrugarh,Chabua,2,River,Toilet,Uncovered,Boiled,Septic Tank,0,878,Anju Gogoi,71,F,,2025-08-04,0,0,None,1,0,0,0,0
+AS-06-04-0017,Bimal Devi,Golaghat,Bokul,4,Well,Open,Covered,Chlorinated,Open Drain,1,879,Bhuban Sharma,71,M,"abdominal cramps, nausea",2025-09-04,1,0,Up-to-date,1,1,2,1,0
+AS-14-01-0007,Kalyani Kalita,Morigaon,Morigaon Town,1,Handpump,Open,Covered,Boiled,Open Drain,0,880,Bhaskar Borah,17,M,,2025-08-03,1,0,Up-to-date,0,1,0,1,0
+AS-14-03-0010,Pradip Talukdar,Morigaon,Laharighat,3,Tap,Community,Uncovered,Boiled,Community Pit,0,881,Dipak Barua,3,M,"jaundice, watery diarrhea",2025-09-21,1,0,Partial,0,0,2,1,1
+AS-09-04-0009,Sushil Chakraborty,Cachar,Katigorah,4,Handpump,Open,Covered,Boiled,Septic Tank,0,882,Jogen Roy,62,M,,2025-08-16,0,0,Unknown,0,1,0,0,0
+AS-07-01-0011,Kalyani Rajkhowa,Barpeta,Barpeta Road,1,Handpump,Toilet,Covered,Filtered,Community Pit,1,883,Rina Barua,34,M,nausea,2025-09-15,0,0,None,0,0,1,0,0
+AS-11-05-0011,Rekha Barman,Sonitpur,Bamungaon,5,River,Community,Covered,Boiled,Open Drain,1,884,Purnima Saikia,46,M,"abdominal cramps, nausea, watery diarrhea",2025-09-26,0,1,Up-to-date,1,0,3,1,1
+AS-11-04-0011,Amitabh Chakraborty,Sonitpur,Behali,4,Well,Toilet,Covered,None,Open Drain,1,885,Kalyani Gogoi,77,F,"bloody diarrhea, severe dehydration",2025-08-18,0,0,Partial,1,0,2,0,1
+AS-11-01-0012,Pranjal Pathak,Sonitpur,Tezpur,1,Handpump,Open,Covered,Filtered,Open Drain,0,886,Ranjit Nath,40,F,"fever, nausea, watery diarrhea",2025-08-07,0,0,Up-to-date,0,1,3,0,1
+AS-08-02-0010,Namita Pegu,Nalbari,Tihu,2,Tap,Community,Uncovered,Chlorinated,Open Drain,0,887,Chandana Sarma,7,F,,2025-09-20,0,0,Up-to-date,0,0,0,0,0
+AS-08-03-0013,Anjana Saikia,Nalbari,Banekuchi,3,Tap,No facility,Covered,Filtered,Community Pit,0,888,Sangeeta Barua,3,F,"nausea, watery diarrhea",2025-09-11,1,0,Up-to-date,0,1,2,1,1
+AS-14-03-0011,Kamal Sharma,Morigaon,Laharighat,3,Well,Toilet,Uncovered,Boiled,Septic Tank,0,889,Chandana Pathak,41,F,"fever, severe dehydration",2025-08-28,1,0,Up-to-date,1,0,2,1,1
+AS-08-01-0018,Anju Pegu,Nalbari,Nalbari Town,1,Well,Toilet,Uncovered,Filtered,Burning,0,890,Nayan Sarma,21,M,,2025-08-31,1,0,None,1,0,0,1,0
+AS-14-02-0020,Rohit Das,Morigaon,Jagiroad,2,Well,Toilet,Covered,None,Community Pit,1,891,Pabitra Das,67,F,,2025-08-21,0,0,Up-to-date,1,0,0,0,0
+AS-06-04-0018,Pradip Barua,Golaghat,Bokul,4,River,Toilet,Uncovered,Boiled,Community Pit,0,892,Bhuban Hazarika,10,M,"abdominal cramps, fever",2025-08-03,1,0,Partial,1,0,2,1,0
+AS-14-05-0014,Niranjan Phukan,Morigaon,Bhuragaon,5,River,Toilet,Covered,Boiled,Community Pit,0,893,Niranjan Phukan,48,F,jaundice,2025-08-27,0,0,Partial,1,0,1,0,1
+AS-09-05-0015,Niranjan Nath,Cachar,Hailakandi Town,5,Well,Toilet,Covered,Boiled,Open Drain,1,894,Rupam Rajkhowa,6,M,"vomiting, watery diarrhea",2025-08-04,0,0,Up-to-date,1,0,2,0,1
+AS-13-01-0012,Rupali Barman,Dhubri,Dhubri Town,1,Tap,Open,Covered,None,Open Drain,0,895,Pabitra Sharma,39,M,,2025-08-21,0,0,None,0,1,0,0,0
+AS-01-05-0013,Sangeeta Devi,Kamrup,Hajo,5,River,Toilet,Covered,Filtered,Community Pit,0,896,Anita Barua,38,F,,2025-08-12,0,0,Up-to-date,1,0,0,0,0
+AS-15-01-0013,Indira Borah,Hailakandi,Hailakandi Town,1,Tap,No facility,Covered,Boiled,Community Pit,0,897,Anju Saikia,54,M,,2025-08-07,0,0,Partial,0,1,0,0,0
+AS-04-05-0007,Anita Nath,Jorhat,Charaideo,5,Handpump,Toilet,Covered,Boiled,Community Pit,1,898,Rohit Nath,12,M,,2025-08-13,1,0,Up-to-date,0,0,0,1,0
+AS-03-01-0014,Manju Nath,Nagaon,Dighalipukhuri,1,Pond,Community,Covered,None,Open Drain,0,899,Indira Devi,29,M,,2025-08-13,0,0,Up-to-date,1,0,0,0,0
+AS-02-01-0014,Raju Deka,Dibrugarh,Nalapara,1,Well,Open,Covered,None,Open Drain,1,900,Shanta Deka,82,M,,2025-08-12,1,0,Unknown,1,1,0,1,0
+AS-13-01-0013,Mitali Sharma,Dhubri,Dhubri Town,1,Well,Open,Covered,None,Open Drain,0,901,Anju Pathak,15,F,"fatigue, jaundice",2025-09-04,0,0,Up-to-date,1,1,2,0,1
+AS-04-05-0008,Mrinmoyee Devi,Jorhat,Charaideo,5,Handpump,Community,Uncovered,None,Septic Tank,0,902,Madhuri Hazarika,27,F,"abdominal cramps, jaundice",2025-09-16,0,0,Partial,0,0,2,0,1
+AS-15-03-0010,Raju Rajkhowa,Hailakandi,Lala,3,Tap,Toilet,Covered,None,Open Drain,0,903,Chandana Roy,25,F,,2025-08-14,0,0,Up-to-date,0,0,0,0,0
+AS-05-05-0016,Mitali Borah,Sivasagar,Sivasagar Town,5,Pond,No facility,Uncovered,Boiled,Septic Tank,1,904,Anju Gogoi,44,M,,2025-09-04,0,0,Up-to-date,1,1,0,0,0
+AS-09-05-0016,Pabitra Chakraborty,Cachar,Hailakandi Town,5,Pond,Open,Uncovered,Chlorinated,Open Drain,0,905,Pabitra Chakraborty,56,M,"abdominal cramps, loss of appetite",2025-08-20,0,0,Up-to-date,1,1,2,0,0
+AS-07-02-0013,Raju Dutta,Barpeta,Pathsala,2,Well,Open,Covered,None,Community Pit,1,906,Anju Phukan,15,M,,2025-08-10,1,0,Up-to-date,1,1,0,1,0
+AS-14-03-0012,Ranjit Talukdar,Morigaon,Laharighat,3,Handpump,Community,Covered,None,Septic Tank,0,907,Indira Dutta,53,M,"jaundice, nausea",2025-08-19,0,0,None,0,0,2,0,1
+AS-02-05-0014,Madhuri Pathak,Dibrugarh,Lakwa,5,River,Toilet,Covered,None,Open Drain,1,908,Ranjit Pathak,60,F,,2025-08-23,0,0,Partial,1,0,0,0,0
+AS-13-05-0012,Niranjan Barman,Dhubri,Fakiragram,5,Handpump,Open,Uncovered,Boiled,Open Drain,0,909,Dipak Saikia,70,M,,2025-09-21,0,0,Up-to-date,0,1,0,0,0
+AS-10-05-0012,Joya Barua,Karimganj,Barkhola,5,Handpump,No facility,Covered,Boiled,Open Drain,1,910,Rina Barua,66,M,,2025-09-25,0,0,Partial,0,1,0,0,0
+AS-09-01-0010,Chandana Pegu,Cachar,Silchar,1,Handpump,Toilet,Covered,None,Septic Tank,0,911,Chandana Pegu,32,M,"bloody diarrhea, nausea",2025-08-10,0,0,Up-to-date,0,0,2,0,1
+AS-12-01-0008,Kamal Roy,Lakhimpur,North Lakhimpur,1,Tap,Open,Covered,Boiled,Community Pit,1,912,Jogen Medhi,48,F,,2025-08-29,0,0,Up-to-date,0,1,0,0,0
+AS-15-03-0011,Shanta Dutta,Hailakandi,Lala,3,Handpump,Community,Covered,None,Community Pit,1,913,Chandana Saikia,25,M,,2025-09-27,0,0,Up-to-date,0,0,0,0,0
+AS-05-02-0014,Rina Sharma,Sivasagar,Amguri,2,Tap,Community,Covered,None,Burning,0,914,Dipak Chetia,45,M,fever,2025-08-13,1,0,None,0,0,1,1,0
+AS-02-05-0015,Anita Chetia,Dibrugarh,Lakwa,5,Tap,Toilet,Covered,Chlorinated,Burning,0,915,Kamalika Nath,4,F,severe dehydration,2025-08-23,1,0,Unknown,0,0,1,1,1
+AS-09-05-0017,Lalita Barua,Cachar,Hailakandi Town,5,Tap,Toilet,Uncovered,None,Community Pit,0,916,Rupam Saikia,79,M,,2025-08-17,1,0,Up-to-date,0,0,0,1,0
+AS-12-01-0009,Nayan Hazarika,Lakhimpur,North Lakhimpur,1,Handpump,Toilet,Covered,Boiled,Open Drain,0,917,Nayan Hazarika,86,F,nausea,2025-09-20,0,1,Partial,0,0,1,1,0
+AS-06-04-0019,Pradip Dutta,Golaghat,Bokul,4,Tap,Toilet,Uncovered,Filtered,Open Drain,0,918,Sangeeta Phukan,38,M,,2025-09-24,0,0,Up-to-date,0,0,0,0,0
+AS-01-04-0017,Lalita Sharma,Kamrup,Mirza,4,Handpump,Toilet,Covered,None,Open Drain,0,919,Ranjit Gogoi,82,F,"nausea, watery diarrhea",2025-09-25,0,0,Up-to-date,0,0,2,0,1
+AS-05-05-0017,Niranjan Barua,Sivasagar,Sivasagar Town,5,Handpump,Toilet,Covered,Chlorinated,Community Pit,1,920,Mitali Rajkhowa,27,M,,2025-09-06,0,1,Up-to-date,0,0,0,1,0
+AS-08-04-0016,Kamal Dey,Nalbari,Moriya,4,Handpump,Community,Covered,None,Open Drain,1,921,Manju Das,63,M,,2025-09-21,0,0,Partial,0,0,0,0,0
+AS-03-04-0009,Rupali Sharma,Nagaon,Hojai Town,4,Well,Toilet,Covered,None,Septic Tank,0,922,Lalita Gogoi,1,F,"abdominal cramps, nausea",2025-09-04,0,0,Up-to-date,1,0,2,0,0
+AS-06-02-0012,Madhuri Phukan,Golaghat,Sarupathar,2,River,Community,Covered,None,Community Pit,0,923,Namita Deka,44,F,,2025-08-30,0,0,Partial,1,0,0,0,0
+AS-08-03-0014,Rina Gogoi,Nalbari,Banekuchi,3,Tap,Community,Uncovered,Chlorinated,Open Drain,0,924,Rina Gogoi,89,M,,2025-08-25,0,0,Up-to-date,0,0,0,0,0
+AS-13-01-0014,Hemanta Pathak,Dhubri,Dhubri Town,1,Well,Community,Covered,None,Open Drain,1,925,Anita Pegu,59,F,"abdominal cramps, fever, loss of appetite",2025-09-24,0,0,Partial,1,0,3,0,0
+AS-10-04-0017,Soma Sarma,Karimganj,Hasanpur,4,River,Open,Covered,Filtered,Burning,1,926,Anjana Rajkhowa,77,M,"abdominal cramps, fever, severe dehydration",2025-08-08,0,0,Up-to-date,1,1,3,0,1
+AS-11-03-0015,Madan Bora,Sonitpur,Bhuragaon,3,Tap,No facility,Covered,Chlorinated,Community Pit,1,927,Madan Saikia,36,F,,2025-09-24,0,0,Partial,0,1,0,0,0
+AS-15-03-0012,Anjana Kalita,Hailakandi,Lala,3,Tap,Toilet,Uncovered,Filtered,Septic Tank,1,928,Kabita Chakraborty,53,F,"headache, jaundice, severe dehydration",2025-08-07,0,0,Partial,0,0,3,0,1
+AS-12-04-0014,Nayan Hazarika,Lakhimpur,Narayanpur,4,Well,Toilet,Covered,None,Community Pit,0,929,Rupali Das,37,M,"abdominal cramps, watery diarrhea",2025-09-19,0,0,Up-to-date,1,0,2,0,1
+AS-09-04-0010,Chandana Dutta,Cachar,Katigorah,4,Handpump,Open,Covered,Boiled,Septic Tank,0,930,Amitabh Barua,24,M,,2025-09-26,1,1,Partial,0,1,0,1,0
+AS-15-04-0018,Namita Hazarika,Hailakandi,Aunai,4,Well,Toilet,Covered,None,Open Drain,0,931,Rupam Gogoi,31,F,,2025-09-09,1,0,Partial,1,0,0,1,0
+AS-14-04-0014,Shanta Phukan,Morigaon,Mayong,4,Tap,Community,Covered,Filtered,Open Drain,0,932,Shanta Phukan,62,F,,2025-08-11,0,0,Partial,0,0,0,0,0
+AS-12-05-0009,Bibhash Pegu,Lakhimpur,Ghilamara,5,River,Community,Uncovered,Boiled,Community Pit,1,933,Niranjan Roy,15,M,"abdominal cramps, fever",2025-08-11,0,0,Up-to-date,1,0,2,0,0
+AS-07-01-0012,Dipak Roy,Barpeta,Barpeta Road,1,Well,Toilet,Uncovered,None,Open Drain,0,934,Dipak Talukdar,21,M,"abdominal cramps, bloody diarrhea",2025-08-23,1,0,None,1,0,2,1,1
+AS-05-03-0015,Lalita Saikia,Sivasagar,Gogamukh,3,Well,Toilet,Covered,Chlorinated,Community Pit,1,935,Chandana Roy,14,M,"fatigue, jaundice",2025-08-23,0,0,Unknown,1,0,2,0,1
+AS-03-03-0015,Kalpana Phukan,Nagaon,Kaliabor,3,Well,Toilet,Covered,None,Septic Tank,0,936,Namita Barua,18,F,,2025-08-05,1,0,Unknown,1,0,0,1,0
+AS-12-05-0010,Bibhash Chetia,Lakhimpur,Ghilamara,5,Well,No facility,Covered,None,Burning,0,937,Amitabh Sharma,52,F,,2025-08-02,0,0,Up-to-date,1,1,0,0,0
+AS-04-01-0016,Sangeeta Dutta,Jorhat,Titabor,1,Well,Toilet,Covered,None,Septic Tank,0,938,Raju Deka,50,F,"abdominal cramps, bloody diarrhea",2025-08-06,0,0,None,1,0,2,0,1
+AS-10-04-0018,Kabita Talukdar,Karimganj,Hasanpur,4,Tap,Open,Covered,None,Community Pit,0,939,Malati Dutta,51,M,"abdominal cramps, jaundice",2025-09-08,0,0,Up-to-date,0,1,2,0,1
+AS-15-03-0013,Mitali Barman,Hailakandi,Lala,3,Pond,Open,Uncovered,None,Open Drain,0,940,Madhuri Chakraborty,56,M,"fever, loss of appetite",2025-09-24,0,0,Up-to-date,1,1,2,0,0
+AS-09-04-0011,Sunil Sharma,Cachar,Katigorah,4,Well,Open,Covered,None,Community Pit,0,941,Manju Barua,68,F,"abdominal cramps, severe dehydration, vomiting",2025-08-04,0,0,Partial,1,1,3,0,1
+AS-14-05-0015,Nayan Chetia,Morigaon,Bhuragaon,5,Handpump,Community,Uncovered,None,Septic Tank,1,942,Sangeeta Sharma,33,F,,2025-08-25,1,0,Up-to-date,0,0,0,1,0
+AS-04-02-0010,Soma Kalita,Jorhat,Majuli,2,Well,Toilet,Uncovered,None,Open Drain,1,943,Raju Hazarika,67,M,"abdominal cramps, bloody diarrhea, severe dehydration",2025-08-22,0,1,Partial,1,0,3,1,1
+AS-12-02-0009,Madan Talukdar,Lakhimpur,Bihpuria,2,River,Toilet,Uncovered,Boiled,Open Drain,0,944,Purnima Deka,73,M,"fever, vomiting, watery diarrhea",2025-09-27,0,0,Partial,1,0,3,0,1
+AS-05-03-0016,Kalyani Rajkhowa,Sivasagar,Gogamukh,3,River,Open,Uncovered,Boiled,Open Drain,0,945,Ranjit Phukan,49,M,,2025-09-05,0,0,Up-to-date,1,1,0,0,0
+AS-14-04-0015,Namita Gogoi,Morigaon,Mayong,4,Handpump,Toilet,Uncovered,Boiled,Community Pit,0,946,Gopal Phukan,80,M,,2025-08-24,0,0,Up-to-date,0,0,0,0,0
+AS-15-02-0011,Pabitra Dutta,Hailakandi,Katlicherra,2,Well,Toilet,Uncovered,Filtered,Open Drain,1,947,Hemanta Saikia,66,F,,2025-08-08,0,0,None,1,0,0,0,0
+AS-15-05-0018,Purnima Gogoi,Hailakandi,Haflong,5,Tap,Toilet,Covered,Filtered,Open Drain,1,948,Kabita Sharma,34,M,headache,2025-09-23,0,0,Up-to-date,0,0,1,0,0
+AS-09-03-0015,Gopal Chetia,Cachar,Dholai,3,Handpump,Open,Uncovered,None,Septic Tank,1,949,Pradip Borah,37,M,"fatigue, jaundice",2025-08-04,0,0,Unknown,0,1,2,0,1
+AS-02-02-0013,Ranjit Sharma,Dibrugarh,Chabua,2,Handpump,Open,Covered,Filtered,Community Pit,0,950,Ranjit Sharma,25,M,"headache, vomiting",2025-08-28,0,0,Up-to-date,0,1,2,0,1
+AS-15-05-0019,Joya Nath,Hailakandi,Haflong,5,Tap,Toilet,Covered,Boiled,Septic Tank,0,951,Niranjan Medhi,21,F,,2025-09-02,0,0,Up-to-date,0,0,0,0,0
+AS-09-01-0011,Rupam Dutta,Cachar,Silchar,1,Handpump,Toilet,Covered,None,Community Pit,0,952,Lalita Chetia,1,M,"fever, vomiting",2025-08-23,1,0,None,0,0,2,1,1
+AS-13-04-0010,Rohit Boro,Dhubri,Golakganj,4,Well,Community,Uncovered,Filtered,Community Pit,0,953,Bibhash Sharma,18,M,nausea,2025-09-16,1,0,Up-to-date,1,0,1,1,0
+AS-01-05-0014,Anjana Saikia,Kamrup,Hajo,5,Tap,Open,Uncovered,Filtered,Open Drain,1,954,Rupali Saikia,70,M,"abdominal cramps, watery diarrhea",2025-09-07,0,0,Partial,0,1,2,0,1
+AS-15-01-0014,Anjana Barman,Hailakandi,Hailakandi Town,1,Handpump,Community,Covered,Filtered,Burning,0,955,Kabita Gogoi,12,F,,2025-09-24,1,0,Up-to-date,0,0,0,1,0
+AS-07-03-0013,Anjana Sarma,Barpeta,Chenga,3,Tap,Open,Covered,Boiled,Burning,0,956,Rupam Gogoi,84,M,"fever, loss of appetite",2025-09-07,0,0,Partial,0,1,2,0,0
+AS-12-05-0011,Pabitra Phukan,Lakhimpur,Ghilamara,5,River,No facility,Uncovered,None,Septic Tank,0,957,Anjana Rajkhowa,30,M,,2025-08-18,0,0,Up-to-date,1,1,0,0,0
+AS-02-03-0014,Dipak Saikia,Dibrugarh,Dibrugarh Town,3,Handpump,Toilet,Covered,None,Septic Tank,1,958,Manju Boro,9,M,,2025-09-04,1,0,Partial,0,0,0,1,0
+AS-09-03-0016,Kalyani Dey,Cachar,Dholai,3,Handpump,Open,Uncovered,Filtered,Open Drain,1,959,Rekha Chetia,47,M,jaundice,2025-08-07,0,0,Partial,0,1,1,0,1
+AS-11-04-0012,Namita Chakraborty,Sonitpur,Behali,4,River,No facility,Uncovered,Chlorinated,Community Pit,0,960,Namita Chakraborty,51,F,"nausea, watery diarrhea",2025-09-20,0,0,Up-to-date,1,1,2,0,1
+AS-03-05-0017,Jogen Pegu,Nagaon,Haibargaon,5,River,Toilet,Covered,Chlorinated,Septic Tank,0,961,Kamal Devi,77,F,nausea,2025-09-27,0,0,None,1,0,1,0,0
+AS-04-01-0017,Madhuri Talukdar,Jorhat,Titabor,1,Handpump,Toilet,Covered,None,Community Pit,1,962,Dipak Barman,80,F,"nausea, severe dehydration",2025-08-14,0,0,Up-to-date,0,0,2,0,1
+AS-05-02-0015,Rupam Borah,Sivasagar,Amguri,2,Handpump,Toilet,Covered,Boiled,Open Drain,0,963,Anju Gogoi,79,F,,2025-08-28,0,0,Up-to-date,0,0,0,0,0
+AS-08-02-0011,Jogen Phukan,Nalbari,Tihu,2,Handpump,Toilet,Covered,Boiled,Septic Tank,0,964,Raju Gogoi,28,M,,2025-08-24,0,0,None,0,0,0,0,0
+AS-02-05-0016,Rina Das,Dibrugarh,Lakwa,5,Tap,Open,Covered,Boiled,Open Drain,0,965,Hitesh Kalita,73,M,,2025-08-31,0,0,Partial,0,1,0,0,0
+AS-05-04-0015,Pabitra Borah,Sivasagar,Rangajan,4,Handpump,Toilet,Covered,Boiled,Open Drain,1,966,Madan Chakraborty,35,F,,2025-08-22,0,0,Up-to-date,0,0,0,0,0
+AS-14-05-0016,Pradip Boro,Morigaon,Bhuragaon,5,River,Toilet,Uncovered,None,Septic Tank,1,967,Jogen Pegu,67,M,,2025-09-19,1,0,Up-to-date,1,0,0,1,0
+AS-08-01-0019,Sunil Devi,Nalbari,Nalbari Town,1,River,Community,Covered,Boiled,Open Drain,0,968,Rupam Borah,73,F,,2025-08-29,0,1,Up-to-date,1,0,0,1,0
+AS-09-05-0018,Amitabh Kalita,Cachar,Hailakandi Town,5,Tap,No facility,Covered,None,Open Drain,0,969,Namita Chakraborty,69,F,,2025-08-24,0,0,None,0,1,0,0,0
+AS-13-04-0011,Rupam Phukan,Dhubri,Golakganj,4,Well,Toilet,Covered,None,Septic Tank,0,970,Rupali Borah,22,M,abdominal cramps,2025-08-16,1,0,Up-to-date,1,0,1,1,0
+AS-10-05-0013,Soma Hazarika,Karimganj,Barkhola,5,Pond,Toilet,Covered,Filtered,Community Pit,1,971,Namita Chetia,27,M,,2025-08-26,0,0,Up-to-date,1,0,0,0,0
+AS-06-02-0013,Sushil Devi,Golaghat,Sarupathar,2,River,Toilet,Uncovered,Boiled,Septic Tank,1,972,Mrinmoyee Kalita,13,M,"bloody diarrhea, jaundice, nausea",2025-09-29,0,0,Partial,1,0,3,0,1
+AS-06-02-0014,Mitali Saikia,Golaghat,Sarupathar,2,Well,Open,Covered,None,Septic Tank,1,973,Manju Borah,2,M,"headache, nausea, watery diarrhea",2025-08-19,1,0,Partial,1,1,3,1,1
+AS-15-04-0019,Kamal Barua,Hailakandi,Aunai,4,Handpump,Toilet,Covered,Boiled,Open Drain,0,974,Hemanta Sharma,50,F,,2025-08-17,0,0,Unknown,0,0,0,0,0
+AS-11-02-0012,Bimal Saikia,Sonitpur,Gohpur,2,Pond,Toilet,Covered,None,Open Drain,1,975,Joya Roy,57,M,,2025-09-13,1,0,Partial,1,0,0,1,0
+AS-15-03-0014,Bhaskar Deka,Hailakandi,Lala,3,Well,Community,Uncovered,None,Open Drain,0,976,Purnima Devi,31,M,,2025-08-18,0,0,Up-to-date,1,0,0,0,0
+AS-02-05-0017,Mitali Pegu,Dibrugarh,Lakwa,5,Handpump,Open,Uncovered,Boiled,Septic Tank,0,977,Namita Gogoi,90,M,,2025-09-01,0,0,Partial,0,1,0,0,0
+AS-10-01-0010,Namita Dutta,Karimganj,Karimganj Town,1,Tap,Toilet,Covered,Chlorinated,Community Pit,1,978,Madan Talukdar,37,M,watery diarrhea,2025-09-17,0,0,Up-to-date,0,0,1,0,1
+AS-08-01-0020,Indira Borah,Nalbari,Nalbari Town,1,Handpump,No facility,Covered,Boiled,Community Pit,0,979,Anita Talukdar,52,M,abdominal cramps,2025-08-04,0,0,Up-to-date,0,1,1,0,0
+AS-04-04-0014,Madhuri Barman,Jorhat,Dergaon,4,Handpump,Toilet,Uncovered,None,Septic Tank,1,980,Mitali Saikia,25,M,,2025-09-06,0,0,Up-to-date,0,0,0,0,0
+AS-05-05-0018,Hemanta Kalita,Sivasagar,Sivasagar Town,5,Pond,Community,Covered,Boiled,Open Drain,0,981,Raju Gogoi,74,M,,2025-08-13,0,0,Up-to-date,1,0,0,0,0
+AS-08-01-0021,Kamal Kalita,Nalbari,Nalbari Town,1,Handpump,Toilet,Uncovered,None,Open Drain,0,982,Hemanta Sharma,42,M,,2025-08-15,0,0,Up-to-date,0,0,0,0,0
+AS-11-04-0013,Indira Pegu,Sonitpur,Behali,4,Handpump,Open,Covered,Filtered,Open Drain,0,983,Bimal Boro,85,M,"abdominal cramps, fever, severe dehydration",2025-08-13,0,0,Unknown,0,1,3,0,1
+AS-10-02-0014,Namita Roy,Karimganj,Badarpur,2,Tap,Community,Covered,Filtered,Open Drain,0,984,Soma Hazarika,72,F,,2025-08-14,0,0,Up-to-date,0,0,0,0,0
+AS-10-03-0018,Sangeeta Dey,Karimganj,Patharkandi,3,Well,No facility,Covered,Filtered,Open Drain,0,985,Deepak Sharma,55,M,,2025-09-20,0,0,Unknown,1,1,0,0,0
+AS-07-02-0014,Indira Sharma,Barpeta,Pathsala,2,Handpump,Toilet,Covered,Chlorinated,Burning,0,986,Malati Talukdar,59,M,headache,2025-08-25,0,0,Partial,0,0,1,0,0
+AS-03-01-0015,Pranjal Dey,Nagaon,Dighalipukhuri,1,Tap,No facility,Covered,Boiled,Open Drain,1,987,Anjana Dey,46,F,"fever, jaundice, nausea",2025-09-08,0,0,None,0,1,3,0,1
+AS-01-01-0017,Gopal Sharma,Kamrup,Borbari,1,Handpump,Toilet,Covered,Boiled,Open Drain,1,988,Kalyani Gogoi,74,M,,2025-08-25,0,1,Up-to-date,0,0,0,1,0
+AS-07-01-0013,Anita Sarma,Barpeta,Barpeta Road,1,Handpump,Open,Covered,None,Burning,0,989,Niranjan Gogoi,66,F,,2025-08-03,0,0,None,0,1,0,0,0
+AS-01-01-0018,Kamal Hazarika,Kamrup,Borbari,1,Handpump,Open,Uncovered,Boiled,Open Drain,1,990,Bhaskar Chetia,26,F,,2025-09-17,0,0,Partial,0,1,0,0,0
+AS-08-04-0017,Soma Hazarika,Nalbari,Moriya,4,River,Open,Uncovered,None,Septic Tank,1,991,Deepak Saikia,8,M,,2025-09-03,1,0,Up-to-date,1,1,0,1,0
+AS-14-03-0013,Joya Sarma,Morigaon,Laharighat,3,Tap,Open,Uncovered,None,Community Pit,1,992,Rekha Phukan,82,F,,2025-08-24,0,1,Unknown,0,1,0,1,0
+AS-15-01-0015,Rupam Bora,Hailakandi,Hailakandi Town,1,Tap,Community,Covered,Filtered,Open Drain,1,993,Anita Chetia,62,M,,2025-09-18,0,0,Up-to-date,0,0,0,0,0
+AS-07-01-0014,Kabita Barua,Barpeta,Barpeta Road,1,Handpump,Toilet,Uncovered,None,Open Drain,0,994,Kabita Phukan,68,F,,2025-09-21,0,0,Up-to-date,0,0,0,0,0
+AS-09-04-0012,Kalyani Dey,Cachar,Katigorah,4,Tap,Toilet,Covered,None,Open Drain,0,995,Kabita Gogoi,46,M,"nausea, vomiting",2025-09-09,0,0,Up-to-date,0,0,2,0,1
+AS-04-01-0018,Bhuban Chakraborty,Jorhat,Titabor,1,River,Toilet,Covered,Filtered,Open Drain,0,996,Lalita Hazarika,87,M,,2025-09-03,0,1,Up-to-date,1,0,0,1,0
+AS-03-04-0010,Rupam Dey,Nagaon,Hojai Town,4,Handpump,Open,Covered,None,Open Drain,1,997,Kalyani Deka,88,M,,2025-09-25,1,0,Partial,0,1,0,1,0
+AS-02-04-0014,Joya Phukan,Dibrugarh,Tinisukia Gaon,4,Well,Open,Uncovered,Chlorinated,Community Pit,0,998,Gopal Sharma,22,F,nausea,2025-09-06,1,0,Up-to-date,1,1,1,1,0
+AS-13-01-0015,Sunil Roy,Dhubri,Dhubri Town,1,Pond,Toilet,Uncovered,Filtered,Septic Tank,1,999,Chandana Saikia,7,F,jaundice,2025-08-24,0,0,Partial,1,0,1,0,1
+AS-12-03-0006,Pradip Dutta,Lakhimpur,Dhakuakhana,3,Tap,Toilet,Covered,Filtered,Open Drain,0,1000,Pradip Dutta,29,F,,2025-09-25,0,0,Up-to-date,0,0,0,0,0
